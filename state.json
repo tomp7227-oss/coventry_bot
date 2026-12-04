@@ -135,7 +135,10 @@
   "https://www.skysports.com/football/live-blog/11661/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
   "https://www.skysports.com/football/live-blog/11661/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
   "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+  "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko#0",
+  "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo#1",
+  "https://www.bbc.co.uk/sounds/play/m00352d9#5"
  ],
  "results": [
   560542,
@@ -177,5 +180,10 @@
  "titles": [
   "Who has made Troy's Premier League team of the week?",
   "What are the actual chances of Man Utd getting relegated?"
- ]
+ ],
+ "stats_done": [],
+ "stats_last": null,
+ "rubric_last": {},
+ "names": {},
+ "fact_kind": null
 }
