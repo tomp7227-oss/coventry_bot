@@ -1,5 +1,6 @@
-"""Бот канала про Ковентри Сити. Этап 1: красивые анонсы и результаты.
+"""Бот канала про Ковентри Сити. Этап 2: новости по расписанию.
 Запускается по расписанию в GitHub Actions. Состояние хранится в state.json."""
+import html as html_lib
 import json, os, random, re, sys, time
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -15,11 +16,18 @@ GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 
 TEAM_NAME = "Coventry"
 COMPETITION = "PL"
+# (название источника, ссылка, нужен ли фильтр по слову "coventry")
 FEEDS = [
-    "https://feeds.bbci.co.uk/sport/football/teams/coventry-city/rss.xml",
-    "https://www.coventrytelegraph.net/sport/football/coventry-city-fc/?service=rss",
+    ("Coventry Live", "https://www.coventrytelegraph.net/sport/football/coventry-city-fc/?service=rss", False),
+    ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/teams/coventry-city/rss.xml", False),
+    ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml", True),
+    ("Sky Sports", "https://www.skysports.com/rss/11095", True),
+    ("Sky Sports", "https://www.skysports.com/rss/11661", True),
 ]
-MAX_NEWS_PER_RUN = 3
+NEWS_SLOTS = [10, 15, 20]     # во сколько (часы по Киеву) выходит новость
+SLOT_WINDOW_HOURS = 3         # если запуск опоздал, новость ещё выйдет в течение этого окна
+MAX_AGE_HOURS = 36            # новости старше не публикуются
+UA = "Mozilla/5.0 (compatible; CoventryChannelBot/1.0)"
 STATE_FILE = "state.json"
 FD = "https://api.football-data.org/v4"
 
@@ -116,15 +124,22 @@ def parse_dt(s):
 def load_state():
     try:
         with open(STATE_FILE, encoding="utf-8") as f:
-            return json.load(f)
+            s = json.load(f)
     except FileNotFoundError:
-        return {"news": [], "results": [], "previews": [], "team_id": None, "init": False}
+        s = {}
+    defaults = {"news": [], "results": [], "previews": [], "team_id": None, "init": False,
+                "queue": [], "slots_done": [], "titles": []}
+    for k, v in defaults.items():
+        s.setdefault(k, v)
+    return s
 
 
 def save_state(s):
-    s["news"] = s["news"][-300:]
+    s["news"] = s["news"][-600:]
     s["results"] = s["results"][-100:]
     s["previews"] = s["previews"][-100:]
+    s["slots_done"] = s["slots_done"][-20:]
+    s["titles"] = s["titles"][-150:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(s, f, ensure_ascii=False, indent=1)
 
@@ -147,61 +162,158 @@ def fd_get(path):
     return r.json()
 
 
-def gemini(prompt):
+def gemini(prompt, as_json=False):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
-    r = requests.post(url, params={"key": GEMINI_KEY},
-                      json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=60)
+    body = {"contents": [{"parts": [{"text": prompt}]}]}
+    if as_json:
+        body["generationConfig"] = {"responseMimeType": "application/json"}
+    r = requests.post(url, params={"key": GEMINI_KEY}, json=body, timeout=60)
     r.raise_for_status()
-    return r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+    text = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+    if as_json:
+        text = re.sub(r"^```(?:json)?|```$", "", text).strip()
+        return json.loads(text)
+    return text
 
 
-# ---------- Новости (пока без изменений) ----------
-def do_news(state):
+# ---------- Новости: очередь и публикация по расписанию ----------
+def entry_time(e):
+    t = e.get("published_parsed") or e.get("updated_parsed")
+    if t:
+        return datetime(*t[:6], tzinfo=timezone.utc)
+    return datetime.now(timezone.utc)
+
+
+def title_words(title):
+    return set(re.findall(r"\w{4,}", title.lower()))
+
+
+def similar(a, b):
+    wa, wb = title_words(a), title_words(b)
+    return bool(wa and wb) and len(wa & wb) / len(wa | wb) >= 0.6
+
+
+def collect_news(state):
+    """Забирает свежие статьи из лент и кладёт подходящие в очередь."""
     seen = set(state["news"])
-    fresh = []
-    for url in FEEDS:
+    now = datetime.now(timezone.utc)
+    for source, url, need_filter in FEEDS:
         try:
-            feed = feedparser.parse(url)
-        except Exception as e:
-            print("feed error", url, e)
+            feed = feedparser.parse(url, agent=UA)
+        except Exception as ex:
+            print("feed error", url, ex)
             continue
+        print(f"Лента {source}: {len(feed.entries)} записей ({url})")
         for e in feed.entries:
             key = e.get("id") or e.get("link")
             if not key or key in seen:
                 continue
-            text = (e.get("title", "") + " " + e.get("summary", "")).lower()
-            if "coventry" not in text:
-                continue
-            fresh.append((key, e))
-
-    if not state["init"]:
-        state["news"] += [k for k, _ in fresh]
-        return
-
-    posted = 0
-    for key, e in fresh:
-        if posted >= MAX_NEWS_PER_RUN:
-            break
-        title = e.get("title", "")
-        summary = re.sub(r"<[^>]+>", "", e.get("summary", ""))
-        try:
-            ru = gemini(
-                "Ты редактор русскоязычного Telegram-канала о футбольном клубе Ковентри Сити. "
-                "Перескажи новость по-русски своими словами в 2-3 предложениях. "
-                "Не выдумывай фактов, используй только то, что есть в тексте. "
-                "Ответь в формате: первая строка - короткий заголовок, дальше пересказ. "
-                "Без markdown и без эмодзи.\n\n"
-                f"Заголовок: {title}\nТекст: {summary}"
-            )
-        except Exception as ex:
-            print("gemini error", ex)
-            continue
-        head, _, body = ru.partition("\n")
-        msg = f"📰 <b>{esc(head.strip())}</b>\n\n{esc(body.strip())}\n\n<a href=\"{e.link}\">Источник</a>"
-        if tg_send(msg):
+            seen.add(key)
             state["news"].append(key)
-            posted += 1
-        time.sleep(3)
+            title = e.get("title", "").strip()
+            summary = html_lib.unescape(re.sub(r"<[^>]+>", "", e.get("summary", ""))).strip()
+            if need_filter and "coventry" not in (title + " " + summary).lower():
+                continue
+            ts = entry_time(e)
+            if now - ts > timedelta(hours=MAX_AGE_HOURS):
+                continue
+            if any(similar(title, t) for t in state["titles"]):
+                continue
+            state["titles"].append(title)
+            state["queue"].append({"title": title, "summary": summary[:600],
+                                   "link": e.get("link", ""), "source": source,
+                                   "ts": ts.isoformat()})
+
+
+def fetch_article(url):
+    """Пытается достать текст статьи. Если сайт не пускает, возвращает пустую строку."""
+    try:
+        r = requests.get(url, headers={"User-Agent": UA}, timeout=20)
+        if not r.ok:
+            return ""
+        page = re.sub(r"(?is)<(script|style|noscript).*?</\1>", " ", r.text)
+        paras = re.findall(r"(?is)<p[^>]*>(.*?)</p>", page)
+        text = " ".join(html_lib.unescape(re.sub(r"<[^>]+>", "", p)).strip() for p in paras)
+        return re.sub(r"\s+", " ", text)[:3000]
+    except Exception as ex:
+        print("article fetch error", ex)
+        return ""
+
+
+def post_one_news(state):
+    """Возвращает 'posted', 'none' (подходящего нет) или 'error' (повторить позже)."""
+    queue = state["queue"]
+    if not queue:
+        return "none"
+    cands = sorted(queue, key=lambda q: q["ts"], reverse=True)[:8]
+    listing = "\n".join(f"{i}. [{c['source']}] {c['title']} - {c['summary'][:200]}"
+                        for i, c in enumerate(cands))
+    try:
+        choice = gemini(
+            "Вот список свежих футбольных новостей.\n" + listing + "\n\n"
+            "Выбери ОДНУ самую интересную для болельщиков футбольного клуба Ковентри Сити "
+            "(мужская первая команда, Премьер-лига). Новости про другие клубы, регби, хоккей и другие "
+            "команды с названием Ковентри не подходят. Если подходящих нет, pick = -1. "
+            "В drop перечисли номера других новостей, которые рассказывают о том же событии. "
+            'Ответь только JSON: {"pick": число, "drop": [числа]}',
+            as_json=True)
+        pick = int(choice["pick"])
+        drop = [int(x) for x in choice.get("drop", [])]
+    except Exception as ex:
+        print("gemini choose error", ex)
+        return "error"
+
+    def remove(items):
+        gone = {id(x) for x in items}
+        state["queue"] = [q for q in state["queue"] if id(q) not in gone]
+
+    if pick < 0 or pick >= len(cands):
+        remove(cands)
+        return "none"
+    item = cands[pick]
+    article = fetch_article(item["link"]) or item["summary"]
+    try:
+        out = gemini(
+            "Ты ведёшь русскоязычный Telegram-канал о футбольном клубе Ковентри Сити. "
+            "Напиши пост по новости ниже.\n"
+            "Правила:\n"
+            "- Пиши как увлечённый болельщик-редактор: живо, просто, без канцелярита и штампов "
+            "(не используй 'стоит отметить', 'важно подчеркнуть', 'в свою очередь').\n"
+            "- 2-3 коротких предложения. Заголовок до 8 слов.\n"
+            "- Используй только факты из текста. Ничего не выдумывай и не добавляй от себя.\n"
+            "- Слова тренера или игрока передавай своими словами ('Лэмпард сказал, что...'), "
+            "без кавычек. Не копируй фразы из оригинала.\n"
+            "- Имена пиши по-русски. Без эмодзи и без markdown.\n"
+            'Ответь только JSON: {"headline": "...", "body": "..."}\n\n'
+            f"Заголовок оригинала: {item['title']}\nТекст: {article}",
+            as_json=True)
+        headline, body = out["headline"].strip(), out["body"].strip()
+    except Exception as ex:
+        print("gemini write error", ex)
+        return "error"
+    msg = (f"📰 <b>{esc(headline)}</b>\n\n{esc(body)}\n\n"
+           f"🔗 <a href=\"{item['link']}\">{esc(item['source'])}</a>")
+    if not tg_send(msg):
+        return "error"
+    remove([item] + [cands[i] for i in drop if 0 <= i < len(cands)])
+    return "posted"
+
+
+def do_news(state):
+    collect_news(state)
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=MAX_AGE_HOURS)
+    state["queue"] = [q for q in state["queue"] if parse_dt(q["ts"]) > cutoff][-30:]
+    now_k = datetime.now(KYIV)
+    for hour in NEWS_SLOTS:
+        slot = now_k.replace(hour=hour, minute=0, second=0, microsecond=0)
+        key = f"{slot:%Y-%m-%d}-{hour}"
+        if key in state["slots_done"] or not (slot <= now_k < slot + timedelta(hours=SLOT_WINDOW_HOURS)):
+            continue
+        result = post_one_news(state)
+        print(f"Слот {key}: {result}")
+        if result != "error":
+            state["slots_done"].append(key)
+        break
 
 
 # ---------- Матчи: оформление постов ----------
