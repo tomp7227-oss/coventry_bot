@@ -1,6 +1,6 @@
-"""Бот канала про Ковентри Сити: новости, анонсы матчей, результаты и таблица.
+"""Бот канала про Ковентри Сити. Этап 1: красивые анонсы и результаты.
 Запускается по расписанию в GitHub Actions. Состояние хранится в state.json."""
-import json, os, re, sys, time
+import json, os, random, re, sys, time
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -24,6 +24,95 @@ STATE_FILE = "state.json"
 FD = "https://api.football-data.org/v4"
 
 
+# ---------- Часовые пояса ----------
+def tz(*names):
+    for n in names:
+        try:
+            return ZoneInfo(n)
+        except Exception:
+            pass
+    return timezone.utc
+
+
+LONDON = tz("Europe/London")
+KYIV = tz("Europe/Kyiv", "Europe/Kiev")
+MOSCOW = tz("Europe/Moscow")
+
+# ---------- Клубы: русское название и цвет ----------
+CLUBS = {
+    "arsenal": ("Арсенал", "🔴"),
+    "aston villa": ("Астон Вилла", "🟣"),
+    "bournemouth": ("Борнмут", "🔴"),
+    "brentford": ("Брентфорд", "🔴"),
+    "brighton and hove albion": ("Брайтон", "🔵"),
+    "burnley": ("Бёрнли", "🟣"),
+    "chelsea": ("Челси", "🔵"),
+    "coventry city": ("Ковентри Сити", "🔵"),
+    "crystal palace": ("Кристал Пэлас", "🔵"),
+    "everton": ("Эвертон", "🔵"),
+    "fulham": ("Фулхэм", "⚪"),
+    "hull city": ("Халл Сити", "🟠"),
+    "ipswich town": ("Ипсвич", "🔵"),
+    "leeds united": ("Лидс Юнайтед", "⚪"),
+    "leicester city": ("Лестер", "🔵"),
+    "liverpool": ("Ливерпуль", "🔴"),
+    "manchester city": ("Манчестер Сити", "🔵"),
+    "manchester united": ("Манчестер Юнайтед", "🔴"),
+    "middlesbrough": ("Мидлсбро", "🔴"),
+    "millwall": ("Миллуолл", "🔵"),
+    "newcastle united": ("Ньюкасл", "⚫"),
+    "norwich city": ("Норвич", "🟡"),
+    "nottingham forest": ("Ноттингем Форест", "🔴"),
+    "southampton": ("Саутгемптон", "🔴"),
+    "sunderland": ("Сандерленд", "🔴"),
+    "tottenham hotspur": ("Тоттенхэм", "⚪"),
+    "west ham united": ("Вест Хэм", "🟣"),
+    "wolverhampton wanderers": ("Вулверхэмптон", "🟠"),
+}
+COMPETITIONS = {
+    "premier league": "Премьер-лига",
+    "championship": "Чемпионшип",
+    "fa cup": "Кубок Англии",
+    "efl cup": "Кубок лиги",
+}
+
+
+def norm(name):
+    n = name.lower().replace("&", "and")
+    n = re.sub(r"\b(afc|fc)\b", "", n)
+    return re.sub(r"\s+", " ", n).strip()
+
+
+def club(name):
+    """Возвращает (русское название, цветной кружок)."""
+    if norm(name) in CLUBS:
+        return CLUBS[norm(name)]
+    print("Нет в словаре клубов:", name)
+    return re.sub(r"\b(AFC|FC)\b", "", name).strip(), "⚪"
+
+
+def comp_ru(name):
+    return COMPETITIONS.get(name.lower(), name)
+
+
+def plural(n, forms):
+    n = abs(n)
+    if n % 10 == 1 and n % 100 != 11:
+        return forms[0]
+    if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14:
+        return forms[1]
+    return forms[2]
+
+
+def esc(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def parse_dt(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+# ---------- Состояние, Telegram, API ----------
 def load_state():
     try:
         with open(STATE_FILE, encoding="utf-8") as f:
@@ -66,11 +155,7 @@ def gemini(prompt):
     return r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
 
 
-def esc(t):
-    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-
-
-# ---------- Новости ----------
+# ---------- Новости (пока без изменений) ----------
 def do_news(state):
     seen = set(state["news"])
     fresh = []
@@ -89,7 +174,6 @@ def do_news(state):
                 continue
             fresh.append((key, e))
 
-    # Первый запуск: просто запоминаем старое, чтобы не завалить канал
     if not state["init"]:
         state["news"] += [k for k, _ in fresh]
         return
@@ -120,7 +204,7 @@ def do_news(state):
         time.sleep(3)
 
 
-# ---------- Матчи и таблица ----------
+# ---------- Матчи: оформление постов ----------
 def get_team_id(state):
     if state["team_id"]:
         return state["team_id"]
@@ -131,56 +215,122 @@ def get_team_id(state):
     raise RuntimeError("Команда не найдена в турнире")
 
 
-def standings_line(team_id):
+def standings_text(team_id):
     try:
         table = fd_get(f"/competitions/{COMPETITION}/standings")["standings"][0]["table"]
-        for row in table:
-            if row["team"]["id"] == team_id:
-                return (f"📊 Сейчас: {row['position']}-е место, {row['points']} очк. "
-                        f"({row['playedGames']} игр: {row['won']}В {row['draw']}Н {row['playedGames']-row['won']-row['draw']}П, "
-                        f"разница мячей {row['goalDifference']:+d})")
+        for r in table:
+            if r["team"]["id"] == team_id:
+                p = r["playedGames"]
+                return (
+                    f"📊 Сейчас команда на {r['position']}-м месте: "
+                    f"{r['points']} {plural(r['points'], ('очко', 'очка', 'очков'))} "
+                    f"после {p} {'матча' if p % 10 == 1 and p % 100 != 11 else 'матчей'} "
+                    f"({r['won']} {plural(r['won'], ('победа', 'победы', 'побед'))}, "
+                    f"{r['draw']} {plural(r['draw'], ('ничья', 'ничьи', 'ничьих'))}, "
+                    f"{r['lost']} {plural(r['lost'], ('поражение', 'поражения', 'поражений'))}), "
+                    f"разница мячей {r['goalDifference']:+d}."
+                )
     except Exception as ex:
         print("standings error", ex)
     return ""
 
 
+def times_text(when):
+    k, m, l = when.astimezone(KYIV), when.astimezone(MOSCOW), when.astimezone(LONDON)
+    return (f"🕐 {k:%d.%m}, {k:%H:%M} по Киеву · {m:%H:%M} по Москве "
+            f"· {l:%H:%M} по Лондону")
+
+
+def preview_head(when, now):
+    hours = (when - now).total_seconds() / 3600
+    if hours <= 3:
+        return random.choice(["⚽ Матч уже совсем скоро", "⚽ Скоро в бой"])
+    if when.astimezone(KYIV).date() == now.astimezone(KYIV).date():
+        return random.choice(["⚽ Сегодня играем", "⚽ Матч сегодня"])
+    return random.choice(["⚽ Уже завтра", "⚽ Завтра на поле"])
+
+
+def preview_post(m, team_id, when, now):
+    rh, ch = club(m["homeTeam"]["name"])
+    ra, ca = club(m["awayTeam"]["name"])
+    return (f"<b>{preview_head(when, now)}</b>\n\n"
+            f"{ch} {esc(rh)} — {esc(ra)} {ca}\n"
+            f"🏆 {esc(comp_ru(m['competition']['name']))}\n"
+            f"{times_text(when)}\n\n{standings_text(team_id)}").strip()
+
+
+def scorers_text(match_id, team_id):
+    """Авторы голов. Если API не отдаёт их на бесплатном тарифе, строка пропускается."""
+    try:
+        goals = fd_get(f"/matches/{match_id}").get("goals") or []
+    except Exception as ex:
+        print("goals error", ex)
+        return ""
+    ours, theirs = [], []
+    for g in goals:
+        name = ((g.get("scorer") or {}).get("name") or "").split(" ")[-1]
+        if not name:
+            continue
+        if g.get("type") == "OWN":
+            name += " (а/г)"
+        item = f"{esc(name)} {g.get('minute', '')}'"
+        (ours if (g.get("team") or {}).get("id") == team_id else theirs).append(item)
+    lines = []
+    if ours:
+        lines.append("⚽ Ковентри: " + ", ".join(ours))
+    if theirs:
+        lines.append("⚽ Соперник: " + ", ".join(theirs))
+    return "\n".join(lines)
+
+
+def result_post(m, team_id):
+    rh, ch = club(m["homeTeam"]["name"])
+    ra, ca = club(m["awayTeam"]["name"])
+    sh, sa = m["score"]["fullTime"]["home"], m["score"]["fullTime"]["away"]
+    is_home = m["homeTeam"]["id"] == team_id
+    ours, theirs = (sh, sa) if is_home else (sa, sh)
+    if ours > theirs:
+        head = random.choice(["🔥 Победа!", "💙 Победа «Ковентри»!"])
+    elif ours == theirs:
+        head = random.choice(["🤝 Ничья", "🤝 Очко в копилку"])
+    else:
+        head = random.choice(["😔 Поражение", "❌ Проигрыш"])
+    parts = [
+        f"<b>{head}</b>",
+        f"{ch} <b>{esc(rh)} {sh}:{sa} {esc(ra)}</b> {ca}\n🏆 {esc(comp_ru(m['competition']['name']))}",
+    ]
+    sc = scorers_text(m["id"], team_id)
+    if sc:
+        parts.append(sc)
+    st = standings_text(team_id)
+    if st:
+        parts.append(st)
+    return "\n\n".join(parts)
+
+
 def do_matches(state):
     team_id = get_team_id(state)
     now = datetime.now(timezone.utc)
-    london = ZoneInfo("Europe/London")
 
     # Результаты
-    finished = fd_get(f"/teams/{team_id}/matches?status=FINISHED")["matches"]
-    for m in finished:
+    for m in fd_get(f"/teams/{team_id}/matches?status=FINISHED")["matches"]:
         if m["id"] in state["results"]:
             continue
-        when = datetime.fromisoformat(m["utcDate"].replace("Z", "+00:00"))
-        if now - when > timedelta(days=3) or not state["init"]:
-            state["results"].append(m["id"])   # старые не публикуем
+        # Старые матчи и первый запуск: просто запоминаем, не публикуем
+        if now - parse_dt(m["utcDate"]) > timedelta(days=3) or not state["init"]:
+            state["results"].append(m["id"])
             continue
-        h, a = m["homeTeam"]["name"], m["awayTeam"]["name"]
-        sh, sa = m["score"]["fullTime"]["home"], m["score"]["fullTime"]["away"]
-        is_home = m["homeTeam"]["id"] == team_id
-        ours, theirs = (sh, sa) if is_home else (sa, sh)
-        mark = "✅ Победа" if ours > theirs else "🤝 Ничья" if ours == theirs else "❌ Поражение"
-        msg = (f"🏁 <b>Финальный свисток</b>\n\n{esc(h)} {sh}:{sa} {esc(a)}\n"
-               f"{mark} • {esc(m['competition']['name'])}\n\n{standings_line(team_id)}")
-        if tg_send(msg):
+        if tg_send(result_post(m, team_id)):
             state["results"].append(m["id"])
 
-    # Анонсы (за ~24 часа до матча)
-    upcoming = fd_get(f"/teams/{team_id}/matches?status=SCHEDULED,TIMED")["matches"]
-    for m in upcoming:
+    # Анонсы за 24 часа до матча
+    for m in fd_get(f"/teams/{team_id}/matches?status=SCHEDULED,TIMED")["matches"]:
         if m["id"] in state["previews"]:
             continue
-        when = datetime.fromisoformat(m["utcDate"].replace("Z", "+00:00"))
-        if not (timedelta(0) < when - now <= timedelta(hours=24)):
-            continue
-        t = when.astimezone(london).strftime("%d.%m в %H:%M")
-        msg = (f"⚽ <b>Скоро матч</b>\n\n{esc(m['homeTeam']['name'])} — {esc(m['awayTeam']['name'])}\n"
-               f"🏆 {esc(m['competition']['name'])}\n🕐 {t} (по Лондону)\n\n{standings_line(team_id)}")
-        if tg_send(msg):
-            state["previews"].append(m["id"])
+        when = parse_dt(m["utcDate"])
+        if timedelta(0) < when - now <= timedelta(hours=24):
+            if tg_send(preview_post(m, team_id, when, now)):
+                state["previews"].append(m["id"])
 
 
 def main():
