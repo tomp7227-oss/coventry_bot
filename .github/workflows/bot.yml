@@ -2,7 +2,7 @@ name: coventry-bot
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # каждые 30 минут
+    - cron: "*/10 * * * *"   # каждые 30 минут
   workflow_dispatch:          # кнопка ручного запуска
 
 permissions:
