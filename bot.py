@@ -1,8 +1,8 @@
-"""Бот канала про Ковентри Сити. Этап 2: новости по расписанию.
+"""Бот канала про Ковентри Сити. Этап 3: статистические рубрики.
 Запускается по расписанию в GitHub Actions. Состояние хранится в state.json."""
 import html as html_lib
 import json, os, random, re, sys, time
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import feedparser
@@ -29,6 +29,9 @@ SLOT_WINDOW_HOURS = 3         # если запуск опоздал, новос
 MAX_AGE_HOURS = 36            # новости старше не публикуются
 UA = "Mozilla/5.0 (compatible; CoventryChannelBot/1.0)"
 STATE_FILE = "state.json"
+STATS_HOUR = 13               # во сколько (час по Киеву) выходит статистика
+NAMES = {}                    # кэш русских фамилий игроков
+_CACHE = {}                   # кэш ответов football-data в пределах одного запуска
 FD = "https://api.football-data.org/v4"
 
 
@@ -112,6 +115,25 @@ def plural(n, forms):
     return forms[2]
 
 
+def ru_name(full):
+    """Фамилия игрока по-русски (через Gemini, с кэшем). Если не вышло, латиница."""
+    full = full.strip()
+    if full in NAMES:
+        return NAMES[full]
+    fallback = full.split(" ")[-1]
+    try:
+        out = gemini(
+            "Как фамилия этого футболиста пишется по-русски в российской спортивной прессе? "
+            f"Имя: {full}. Ответь только фамилией по-русски, без пояснений."
+        ).strip().split("\n")[0].strip(" .\"'«»")
+        if re.fullmatch(r"[А-Яа-яЁё\- ]{2,30}", out):
+            NAMES[full] = out
+            return out
+    except Exception as ex:
+        print("name error", ex)
+    return fallback
+
+
 def esc(t):
     return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
@@ -128,7 +150,8 @@ def load_state():
     except FileNotFoundError:
         s = {}
     defaults = {"news": [], "results": [], "previews": [], "team_id": None, "init": False,
-                "queue": [], "slots_done": [], "titles": []}
+                "queue": [], "slots_done": [], "titles": [],
+                "stats_done": [], "stats_last": None, "rubric_last": {}, "names": {}, "fact_kind": None}
     for k, v in defaults.items():
         s.setdefault(k, v)
     return s
@@ -140,6 +163,7 @@ def save_state(s):
     s["previews"] = s["previews"][-100:]
     s["slots_done"] = s["slots_done"][-20:]
     s["titles"] = s["titles"][-150:]
+    s["stats_done"] = s["stats_done"][-20:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(s, f, ensure_ascii=False, indent=1)
 
@@ -157,9 +181,15 @@ def tg_send(text):
 
 
 def fd_get(path):
+    if path in _CACHE:
+        return _CACHE[path]
     r = requests.get(FD + path, headers={"X-Auth-Token": FD_KEY}, timeout=30)
+    if r.status_code == 429:          # лимит запросов: ждём и пробуем ещё раз
+        time.sleep(30)
+        r = requests.get(FD + path, headers={"X-Auth-Token": FD_KEY}, timeout=30)
     r.raise_for_status()
-    return r.json()
+    _CACHE[path] = r.json()
+    return _CACHE[path]
 
 
 def gemini(prompt, as_json=False):
@@ -368,7 +398,7 @@ def preview_post(m, team_id, when, now):
     return (f"<b>{preview_head(when, now)}</b>\n\n"
             f"{ch} {esc(rh)} — {esc(ra)} {ca}\n"
             f"🏆 {esc(comp_ru(m['competition']['name']))}\n"
-            f"{times_text(when)}\n\n{standings_text(team_id)}").strip()
+            f"{times_text(when)}\n\n{form_line(team_id)}{standings_text(team_id)}").strip()
 
 
 def scorers_text(match_id, team_id):
@@ -380,9 +410,10 @@ def scorers_text(match_id, team_id):
         return ""
     ours, theirs = [], []
     for g in goals:
-        name = ((g.get("scorer") or {}).get("name") or "").split(" ")[-1]
-        if not name:
+        full = ((g.get("scorer") or {}).get("name") or "").strip()
+        if not full:
             continue
+        name = ru_name(full)
         if g.get("type") == "OWN":
             name += " (а/г)"
         item = f"{esc(name)} {g.get('minute', '')}'"
@@ -445,13 +476,243 @@ def do_matches(state):
                 state["previews"].append(m["id"])
 
 
+# ---------- Статистические рубрики (на следующий день после матча) ----------
+EMO = {"W": "✅", "D": "🤝", "L": "❌"}
+
+
+def season_start():
+    n = datetime.now(timezone.utc)
+    return datetime(n.year if n.month >= 7 else n.year - 1, 7, 1, tzinfo=timezone.utc)
+
+
+def season_finished(team_id):
+    ms = fd_get(f"/teams/{team_id}/matches?status=FINISHED")["matches"]
+    ms = [m for m in ms if parse_dt(m["utcDate"]) >= season_start()
+          and m["score"]["fullTime"]["home"] is not None]
+    return sorted(ms, key=lambda m: m["utcDate"])
+
+
+def gf_ga(m, team_id):
+    h, a = m["score"]["fullTime"]["home"], m["score"]["fullTime"]["away"]
+    return (h, a) if m["homeTeam"]["id"] == team_id else (a, h)
+
+
+def outcome(m, team_id):
+    gf, ga = gf_ga(m, team_id)
+    return "W" if gf > ga else "D" if gf == ga else "L"
+
+
+def form_line(team_id):
+    try:
+        ms = season_finished(team_id)[-5:]
+    except Exception:
+        return ""
+    if len(ms) < 3:
+        return ""
+    return "📈 Последние матчи: " + "".join(EMO[outcome(m, team_id)] for m in ms) + "\n"
+
+
+def n_matches(n):
+    return f"{n} {plural(n, ('матч', 'матча', 'матчей'))}"
+
+
+def rubric_scorers(team_id, state):
+    data = fd_get(f"/competitions/{COMPETITION}/scorers?limit=100")["scorers"]
+    mine = [s for s in data if s["team"]["id"] == team_id]
+    for s in mine:
+        s["_c"] = (s.get("goals") or 0) + (s.get("assists") or 0)
+    mine = sorted((s for s in mine if s["_c"] > 0),
+                  key=lambda s: (s["_c"], s.get("goals") or 0), reverse=True)[:3]
+    if len(mine) < 2:
+        return None
+    nums = ["1️⃣", "2️⃣", "3️⃣"]
+    lines = []
+    for i, s in enumerate(mine):
+        g, a = s.get("goals") or 0, s.get("assists") or 0
+        parts = []
+        if g:
+            parts.append(f"{g} {plural(g, ('гол', 'гола', 'голов'))}")
+        if a:
+            parts.append(f"{a} {plural(a, ('голевая передача', 'голевые передачи', 'голевых передач'))}")
+        lines.append(f"{nums[i]} — {esc(ru_name(s['player']['name']))} ({', '.join(parts)})")
+    head = random.choice(["🔢 Голевые действия сезона", "🎯 Кто делает результат"])
+    return f"<b>{head}</b>\n\nТоп-3 по голам и передачам вместе:\n\n" + "\n".join(lines)
+
+
+def rubric_form(team_id, state):
+    allm = season_finished(team_id)
+    ms = allm[-5:]
+    if len(ms) < 3:
+        return None
+    lines, w, d, l, gf, ga = [], 0, 0, 0, 0, 0
+    for m in ms:
+        o = outcome(m, team_id)
+        w, d, l = w + (o == "W"), d + (o == "D"), l + (o == "L")
+        a, b = gf_ga(m, team_id)
+        gf, ga = gf + a, ga + b
+        rh, _ = club(m["homeTeam"]["name"])
+        ra, _ = club(m["awayTeam"]["name"])
+        sh, sa = m["score"]["fullTime"]["home"], m["score"]["fullTime"]["away"]
+        lines.append(f"{EMO[o]} {esc(rh)} {sh}:{sa} {esc(ra)}")
+    text = (f"<b>📈 Форма «Ковентри»</b>\n\nПоследние {len(ms)} матчей:\n\n" + "\n".join(lines) +
+            f"\n\nИтого: {w} {plural(w, ('победа', 'победы', 'побед'))}, "
+            f"{d} {plural(d, ('ничья', 'ничьи', 'ничьих'))}, "
+            f"{l} {plural(l, ('поражение', 'поражения', 'поражений'))}. Мячи {gf}:{ga}.")
+    # серии
+    unbeaten = winless = 0
+    for m in reversed(allm):
+        if outcome(m, team_id) != "L":
+            unbeaten += 1
+        else:
+            break
+    for m in reversed(allm):
+        if outcome(m, team_id) != "W":
+            winless += 1
+        else:
+            break
+    if unbeaten >= 3:
+        text += f"\n\n🔥 Серия без поражений: {n_matches(unbeaten)}."
+    elif winless >= 3:
+        text += f"\n\n⚠️ Серия без побед: {n_matches(winless)}."
+    return text
+
+
+def rubric_homeaway(team_id, state):
+    tables = {t["type"]: t["table"] for t in fd_get(f"/competitions/{COMPETITION}/standings")["standings"]}
+
+    def row(kind):
+        return next(r for r in tables[kind] if r["team"]["id"] == team_id)
+
+    home, away = row("HOME"), row("AWAY")
+    if not home["playedGames"] or not away["playedGames"]:
+        return None
+
+    def line(icon, label, r):
+        return (f"{icon} {label}: {n_matches(r['playedGames'])}, {r['won']} {plural(r['won'], ('победа', 'победы', 'побед'))}, "
+                f"{r['draw']} {plural(r['draw'], ('ничья', 'ничьи', 'ничьих'))}, "
+                f"{r['lost']} {plural(r['lost'], ('поражение', 'поражения', 'поражений'))}, "
+                f"мячи {r['goalsFor']}:{r['goalsAgainst']}, "
+                f"{r['points']} {plural(r['points'], ('очко', 'очка', 'очков'))}")
+
+    diff = home["points"] / home["playedGames"] - away["points"] / away["playedGames"]
+    if diff > 0.5:
+        verdict = "Дома «Ковентри» заметно сильнее, чем в гостях."
+    elif diff < -0.5:
+        verdict = "В гостях «Ковентри» набирает больше, чем дома."
+    else:
+        verdict = "Дома и в гостях результаты примерно одинаковые."
+    return ("<b>🏟 Дома и в гостях</b>\n\n" + line("🏠", "Дома", home) + "\n\n" +
+            line("✈️", "В гостях", away) + "\n\n" + verdict)
+
+
+def rubric_fact(team_id, state):
+    ms = season_finished(team_id)
+    n = len(ms)
+    if n < 3:
+        return None
+    gf = sum(gf_ga(m, team_id)[0] for m in ms)
+    ga = sum(gf_ga(m, team_id)[1] for m in ms)
+    facts = [
+        ("cs", f"🧱 «На ноль» «Ковентри» сыграл {sum(1 for m in ms if gf_ga(m, team_id)[1] == 0)} "
+               f"из {n} матчей в этом сезоне."),
+        ("avg", f"⚽ В среднем команда забивает {gf / n:.1f} и пропускает {ga / n:.1f} гола за матч."),
+    ]
+    second = total = 0
+    for m in ms:
+        ht = (m["score"].get("halfTime") or {})
+        if ht.get("home") is None:
+            continue
+        mine_ft = gf_ga(m, team_id)[0]
+        mine_ht = ht["home"] if m["homeTeam"]["id"] == team_id else ht["away"]
+        second += mine_ft - mine_ht
+        total += mine_ft
+    if total >= 5:
+        facts.append(("half", f"⏱ {second} из {total} своих голов «Ковентри» забил во втором тайме."))
+    wins = [m for m in ms if outcome(m, team_id) == "W"]
+    if wins:
+        best = max(wins, key=lambda m: gf_ga(m, team_id)[0] - gf_ga(m, team_id)[1])
+        a, b = gf_ga(best, team_id)
+        rh, _ = club(best["homeTeam"]["name"])
+        ra, _ = club(best["awayTeam"]["name"])
+        sh, sa = best["score"]["fullTime"]["home"], best["score"]["fullTime"]["away"]
+        facts.append(("win", f"💪 Самая крупная победа сезона: {esc(rh)} {sh}:{sa} {esc(ra)}."))
+    pool = [f for f in facts if f[0] != state.get("fact_kind")] or facts
+    kind, text = random.choice(pool)
+    state["fact_kind"] = kind
+    return f"<b>💡 Цифра дня</b>\n\n{text}"
+
+
+RUBRICS = {"scorers": rubric_scorers, "form": rubric_form,
+           "homeaway": rubric_homeaway, "fact": rubric_fact}
+
+
+def do_stats(state):
+    now_k = datetime.now(KYIV)
+    slot = now_k.replace(hour=STATS_HOUR, minute=0, second=0, microsecond=0)
+    key = f"{slot:%Y-%m-%d}"
+    if key in state["stats_done"] or not (slot <= now_k < slot + timedelta(hours=3)):
+        return
+    team_id = get_team_id(state)
+    today = now_k.date()
+    ms = season_finished(team_id)
+    if not ms:
+        return
+    last_day = max(parse_dt(m["utcDate"]).astimezone(KYIV).date() for m in ms)
+
+    def skip():
+        state["stats_done"].append(key)
+
+    # в день матча статистику не публикуем
+    upcoming = fd_get(f"/teams/{team_id}/matches?status=SCHEDULED,TIMED")["matches"]
+    if any(parse_dt(m["utcDate"]).astimezone(KYIV).date() == today for m in upcoming):
+        return skip()
+    day_after = (today - last_day).days == 1
+    last_post = state.get("stats_last")
+    gap_ok = last_post is None or (today - date.fromisoformat(last_post)).days >= 2
+    if not (day_after or gap_ok):
+        return skip()
+
+    def eligible(name):
+        d = state["rubric_last"].get(name)
+        if d is None:
+            return True
+        d = date.fromisoformat(d)
+        if name == "fact":
+            return (today - d).days >= 4
+        return last_day > d          # данные обновились: после поста был новый матч
+
+    failed = posted = False
+    for name in ("scorers", "form", "homeaway", "fact"):
+        if not eligible(name):
+            continue
+        try:
+            text = RUBRICS[name](team_id, state)
+        except Exception as ex:
+            print(f"rubric {name} error:", ex)
+            failed = True
+            continue
+        if not text:
+            continue
+        if tg_send(text):
+            state["rubric_last"][name] = str(today)
+            state["stats_last"] = str(today)
+            print("Рубрика опубликована:", name)
+            posted = True
+            break
+        failed = True
+    if posted or not failed:
+        skip()
+
+
 def main():
     state = load_state()
-    for step in (do_matches, do_news):
+    NAMES.update(state.get("names", {}))
+    for step in (do_matches, do_stats, do_news):
         try:
             step(state)
         except Exception as ex:
             print(f"{step.__name__} failed:", ex, file=sys.stderr)
+    state["names"] = dict(list(NAMES.items())[-400:])
     state["init"] = True
     save_state(state)
 
