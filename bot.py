@@ -1,4 +1,4 @@
-"""Бот канала про Ковентри Сити. Этап 4+: слова тренера и игроков, составы.
+"""Бот канала про Ковентри Сити. Этап 5: история и ежедневная статистика.
 Запускается по расписанию в GitHub Actions. Состояние хранится в state.json."""
 import html as html_lib
 import json, os, random, re, sys, time
@@ -24,7 +24,7 @@ FEEDS = [
     ("Sky Sports", "https://www.skysports.com/rss/11095", True),
     ("Sky Sports", "https://www.skysports.com/rss/11661", True),
 ]
-NEWS_SLOTS = [10, 15, 20]     # во сколько (часы по Киеву) выходит новость
+NEWS_SLOTS = [10, 20]         # во сколько (часы по Киеву) выходит новость
 SLOT_WINDOW_HOURS = 3         # если запуск опоздал, новость ещё выйдет в течение этого окна
 MAX_AGE_HOURS = 36            # новости старше не публикуются
 UA = "Mozilla/5.0 (compatible; CoventryChannelBot/1.0)"
@@ -32,7 +32,9 @@ UA = "Mozilla/5.0 (compatible; CoventryChannelBot/1.0)"
 QUOTE_RE = re.compile(r"\b(says?|admits?|reacts?|reaction|insists?|speaks?|post-match|press conference|"
                       r"hails?|praises?|delighted|disappointed|frustrated|explains?|responds?|reveals?|told)\b", re.I)
 STATE_FILE = "state.json"
-STATS_HOUR = 13               # во сколько (час по Киеву) выходит статистика
+STATS_HOUR = 16               # во сколько (час по Киеву) выходит статистика
+HISTORY_HOUR = 13             # во сколько (час по Киеву) выходит исторический пост
+FACTS_FILE = "facts.json"     # база проверенных исторических фактов
 NAMES = {}                    # кэш русских фамилий игроков
 _CACHE = {}                   # кэш ответов football-data в пределах одного запуска
 FD = "https://api.football-data.org/v4"
@@ -154,7 +156,8 @@ def load_state():
         s = {}
     defaults = {"news": [], "results": [], "previews": [], "team_id": None, "init": False,
                 "queue": [], "slots_done": [], "titles": [],
-                "stats_done": [], "stats_last": None, "rubric_last": {}, "names": {}, "fact_kind": None, "quote_last": None, "lineups": []}
+                "stats_done": [], "stats_last": None, "rubric_last": {}, "names": {}, "fact_kind": None, "quote_last": None, "lineups": [],
+                "history_used": {}, "history_done": [], "rubric_key": {}}
     for k, v in defaults.items():
         s.setdefault(k, v)
     return s
@@ -168,6 +171,7 @@ def save_state(s):
     s["titles"] = s["titles"][-150:]
     s["stats_done"] = s["stats_done"][-20:]
     s["lineups"] = s["lineups"][-50:]
+    s["history_done"] = s["history_done"][-20:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(s, f, ensure_ascii=False, indent=1)
 
@@ -744,8 +748,165 @@ def rubric_fact(team_id, state):
     return f"<b>💡 Цифра дня</b>\n\n{text}"
 
 
-RUBRICS = {"scorers": rubric_scorers, "form": rubric_form,
-           "homeaway": rubric_homeaway, "fact": rubric_fact}
+def next_matches(team_id):
+    ups = fd_get(f"/teams/{team_id}/matches?status=SCHEDULED,TIMED")["matches"]
+    return sorted(ups, key=lambda m: m["utcDate"])
+
+
+def has_match_today(team_id, now_k):
+    today = now_k.date()
+    for m in next_matches(team_id) + season_finished(team_id):
+        if parse_dt(m["utcDate"]).astimezone(KYIV).date() == today:
+            return True
+    return False
+
+
+def rubric_calendar(team_id, state):
+    ups = next_matches(team_id)[:4]
+    if not ups:
+        return None
+    lines = []
+    for m in ups:
+        k = parse_dt(m["utcDate"]).astimezone(KYIV)
+        home = m["homeTeam"]["id"] == team_id
+        r, c = club((m["awayTeam"] if home else m["homeTeam"])["name"])
+        t = f", {k:%H:%M}" if m.get("status") == "TIMED" else ""
+        lines.append(f"{'🏠' if home else '✈️'} {k:%d.%m}{t} — {c} {esc(r)}")
+    return "<b>📅 Ближайшие матчи «Ковентри»</b>\n(время по Киеву)\n\n" + "\n".join(lines)
+
+
+def rubric_table(team_id, state):
+    tables = {t["type"]: t["table"] for t in fd_get(f"/competitions/{COMPETITION}/standings")["standings"]}
+    table = tables["TOTAL"]
+    idx = next(i for i, r in enumerate(table) if r["team"]["id"] == team_id)
+    lines = []
+    for r in table[max(0, idx - 2):min(len(table), idx + 3)]:
+        name, _ = club(r["team"]["name"])
+        row = f"{r['position']}. {esc(name)} — {r['points']}"
+        lines.append(f"<b>{row}</b>" if r["team"]["id"] == team_id else row)
+    text = "<b>📊 Таблица Премьер-лиги</b>\n\nВокруг «Ковентри»:\n\n" + "\n".join(lines)
+    z = len(table) - 3                      # индекс первого места в зоне вылета
+    if len(table) >= 18:
+        mine = table[idx]["points"]
+        if idx < z:
+            gap = mine - table[z]["points"]
+            text += f"\n\nОтрыв от зоны вылета: {gap} {plural(gap, ('очко', 'очка', 'очков'))}."
+        else:
+            gap = table[z - 1]["points"] - mine
+            text += f"\n\nДо безопасной зоны: {gap} {plural(gap, ('очко', 'очка', 'очков'))}."
+    return text
+
+
+def form_emojis(team_id):
+    try:
+        ms = season_finished(team_id)[-5:]
+        return "".join(EMO[outcome(m, team_id)] for m in ms) if len(ms) >= 3 else ""
+    except Exception as ex:
+        print("form error", ex)
+        return ""
+
+
+def rubric_opponent(team_id, state):
+    ups = next_matches(team_id)
+    if not ups:
+        return None
+    m = ups[0]
+    when = parse_dt(m["utcDate"])
+    if when - datetime.now(timezone.utc) > timedelta(days=4):
+        return None
+    home = m["homeTeam"]["id"] == team_id
+    opp = m["awayTeam"] if home else m["homeTeam"]
+    rows = {r["team"]["id"]: r for r in
+            next(t for t in fd_get(f"/competitions/{COMPETITION}/standings")["standings"]
+                 if t["type"] == "TOTAL")["table"]}
+    rh, ch = club(m["homeTeam"]["name"])
+    ra, ca = club(m["awayTeam"]["name"])
+
+    def line(name, tid):
+        r = rows.get(tid)
+        if not r:
+            return ""
+        s = f"{name}: {r['position']}-е место, {r['points']} {plural(r['points'], ('очко', 'очка', 'очков'))}"
+        f = form_emojis(tid)
+        return s + (f", форма {f}" if f else "")
+
+    state["rubric_key"]["opponent"] = m["id"]
+    parts = ["<b>🔎 Следующий соперник</b>",
+             f"{ch} {esc(rh)} — {esc(ra)} {ca}\n🏆 {esc(comp_ru(m['competition']['name']))}\n{times_text(when)}",
+             "\n".join(x for x in (line("Ковентри", team_id), line(club(opp["name"])[0], opp["id"])) if x)]
+    return "\n\n".join(p for p in parts if p)
+
+
+RUBRICS = {"scorers": rubric_scorers, "form": rubric_form, "homeaway": rubric_homeaway,
+           "fact": rubric_fact, "calendar": rubric_calendar, "table": rubric_table,
+           "opponent": rubric_opponent}
+
+
+# ---------- История клуба: один пост в день без матча ----------
+def load_facts():
+    try:
+        with open(FACTS_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception as ex:
+        print("facts.json не загрузился:", ex)
+        return []
+
+
+def write_history(fact):
+    details = "\n".join(f"- {d}" for d in fact["details"])
+    return gemini(
+        "Ты ведёшь русскоязычный Telegram-канал о футбольном клубе Ковентри Сити и пишешь как преданный "
+        "болельщик, который отлично знает историю клуба.\n"
+        "Напиши исторический пост по фактам ниже.\n"
+        "Правила:\n"
+        "- Используй ТОЛЬКО факты из списка. Ничего не добавляй от себя: ни дат, ни счётов, ни имён, "
+        "ни цитат, ни подробностей, которых в списке нет.\n"
+        "- Объём 100-150 слов, 3-4 коротких абзаца: контекст, ход событий, чем запомнилось, что это значило "
+        "для клуба (если в фактах есть на что опереться). Если фактов мало, пиши короче, не растягивай.\n"
+        "- Живо и просто, без канцелярита и штампов. Не злоупотребляй громкими словами вроде 'легендарный'.\n"
+        "- Заголовок до 10 слов, без эмодзи.\n"
+        "- Названия клубов и имена пиши по-русски, как принято в российской спортивной прессе.\n"
+        "- Без markdown и без эмодзи в тексте. Абзацы разделяй пустой строкой.\n"
+        'Ответь только JSON: {"headline": "...", "body": "..."}\n\n'
+        f"Тема: {fact['title']}\nФакты:\n{details}", as_json=True)
+
+
+def do_history(state):
+    now_k = datetime.now(KYIV)
+    slot = now_k.replace(hour=HISTORY_HOUR, minute=0, second=0, microsecond=0)
+    key = f"{slot:%Y-%m-%d}"
+    if key in state["history_done"] or not (slot <= now_k < slot + timedelta(hours=3)):
+        return
+    team_id = get_team_id(state)
+    if has_match_today(team_id, now_k):
+        state["history_done"].append(key)        # в день матча история не выходит
+        return
+    facts = load_facts()
+    used, today = state["history_used"], now_k.date()
+
+    def free(f, days):
+        d = used.get(f["id"])
+        return d is None or (today - date.fromisoformat(d)).days >= days
+
+    todays = [f for f in facts if f.get("date") == f"{now_k:%m-%d}" and free(f, 300)]
+    on_this_day = bool(todays)
+    pool = todays or [f for f in facts if f["id"] not in used] or [f for f in facts if free(f, 60)]
+    if not pool:
+        print("История: база фактов исчерпана, нужны новые факты")
+        state["history_done"].append(key)
+        return
+    fact = random.choice(pool)
+    try:
+        out = write_history(fact)
+        headline, body = out["headline"].strip(), out["body"].strip()
+    except Exception as ex:
+        print("history error", ex)
+        return
+    head = f"📅 <i>В этот день, {fact['year']} год</i>\n" if on_this_day and fact.get("year") else ""
+    if tg_send(f"{head}{fact['emoji']} <b>{esc(headline)}</b>\n\n{esc(body)}"):
+        used[fact["id"]] = str(today)
+        state["history_done"].append(key)
+        print("История опубликована:", fact["id"])
 
 
 def do_stats(state):
@@ -760,31 +921,28 @@ def do_stats(state):
     if not ms:
         return
     last_day = max(parse_dt(m["utcDate"]).astimezone(KYIV).date() for m in ms)
+    ups = next_matches(team_id)
+    next_id = ups[0]["id"] if ups else None
+    next_soon = bool(ups) and parse_dt(ups[0]["utcDate"]) - datetime.now(timezone.utc) <= timedelta(days=4)
 
-    def skip():
+    if has_match_today(team_id, now_k):          # в день матча статистика не выходит
         state["stats_done"].append(key)
-
-    # в день матча статистику не публикуем
-    upcoming = fd_get(f"/teams/{team_id}/matches?status=SCHEDULED,TIMED")["matches"]
-    if any(parse_dt(m["utcDate"]).astimezone(KYIV).date() == today for m in upcoming):
-        return skip()
+        return
     day_after = (today - last_day).days == 1
-    last_post = state.get("stats_last")
-    gap_ok = last_post is None or (today - date.fromisoformat(last_post)).days >= 2
-    if not (day_after or gap_ok):
-        return skip()
 
     def eligible(name):
         d = state["rubric_last"].get(name)
-        if d is None:
-            return True
-        d = date.fromisoformat(d)
-        if name == "fact":
-            return (today - d).days >= 4
-        return last_day > d          # данные обновились: после поста был новый матч
+        age = None if d is None else (today - date.fromisoformat(d)).days
+        if name in ("scorers", "form", "homeaway"):
+            return d is None or last_day > date.fromisoformat(d)   # после поста был новый матч
+        if name == "opponent":
+            return next_soon and state["rubric_key"].get("opponent") != next_id
+        return age is None or age >= 4                              # calendar, table, fact
 
+    base = ["scorers", "form", "homeaway", "opponent", "calendar", "table", "fact"]
+    order = base if day_after else ["opponent"] + [n for n in base if n != "opponent"]
     failed = posted = False
-    for name in ("scorers", "form", "homeaway", "fact"):
+    for name in order:
         if not eligible(name):
             continue
         try:
@@ -797,19 +955,18 @@ def do_stats(state):
             continue
         if tg_send(text):
             state["rubric_last"][name] = str(today)
-            state["stats_last"] = str(today)
             print("Рубрика опубликована:", name)
             posted = True
             break
         failed = True
     if posted or not failed:
-        skip()
+        state["stats_done"].append(key)
 
 
 def main():
     state = load_state()
     NAMES.update(state.get("names", {}))
-    for step in (do_matches, do_lineups, do_stats, do_news):
+    for step in (do_matches, do_lineups, do_history, do_stats, do_news):
         try:
             step(state)
         except Exception as ex:
