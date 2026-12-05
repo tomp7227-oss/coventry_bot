@@ -299,7 +299,19 @@
   "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po#6",
   "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
   "https://www.skysports.com/football/brentford-vs-manchester-city/live/559576",
-  "https://www.skysports.com/watch/video/13620237/mauricio-pochettino-remonstrates-with-protesters-as-man-utd-team-bus-blocked-at-carrington-training-ground"
+  "https://www.skysports.com/watch/video/13620237/mauricio-pochettino-remonstrates-with-protesters-as-man-utd-team-bus-blocked-at-carrington-training-ground",
+  "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o#0",
+  "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o#2",
+  "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro#3",
+  "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o#4",
+  "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#6",
+  "https://www.bbc.co.uk/iplayer/episode/m0035cpr#15",
+  "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o#16",
+  "https://www.skysports.com/watch/video/13620534/manchester-united-3-1-coventry-premier-league-highlights",
+  "https://www.skysports.com/football/england-women-vs-ukraine-women/report/578867",
+  "https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/report/559582",
+  "https://www.skysports.com/football/live-blog/11661/13568761/watch-premier-league-goals-and-highlights-free-online-for-every-match-in-2026-27-season"
  ],
  "results": [
   560542,
@@ -385,6 +397,22 @@
    "source": "Sky Sports",
    "ts": "2026-12-05T17:00:00+00:00",
    "quote": false
+  },
+  {
+   "title": "Pochettino credits players after 'tough' day",
+   "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-05T19:40:41+00:00",
+   "quote": false
+  },
+  {
+   "title": "Man Utd claim first PL win since August after dramatic delays",
+   "summary": "FREE TO WATCH: Highlights from Manchester United’s match against Coventry in the Premier League.",
+   "link": "https://www.skysports.com/watch/video/13620534/manchester-united-3-1-coventry-premier-league-highlights",
+   "source": "Sky Sports",
+   "ts": "2026-12-05T18:45:00+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -397,7 +425,9 @@
   "Protest at Manchester United's training ground",
   "The scenes at Carrington as Manchester United fans protest against the club's ownership",
   "Coventry latest: Club poke fun at Man Utd protests with new discount code",
-  "Man Utd earn first win under Pochettino after protests delay game against Coventry"
+  "Man Utd earn first win under Pochettino after protests delay game against Coventry",
+  "Pochettino credits players after 'tough' day",
+  "Man Utd claim first PL win since August after dramatic delays"
  ],
  "stats_done": [
   "2026-12-05"
