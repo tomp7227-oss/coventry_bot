@@ -173,7 +173,18 @@
   "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do#3",
   "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo#16",
   "https://www.skysports.com/football/news/11095/13618717/kim-hellberg-interview-middlesbrough-boss-on-his-year-at-the-riverside-and-will-lankshear",
-  "https://www.skysports.com/football/news/11095/13619979/lucy-bronze-world-cup-qualification-a-higher-priority-than-150th-england-cap"
+  "https://www.skysports.com/football/news/11095/13619979/lucy-bronze-world-cup-qualification-a-higher-priority-than-150th-england-cap",
+  "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo#0",
+  "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro#1",
+  "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o#1",
+  "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo#3",
+  "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o#5",
+  "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo#16",
+  "https://www.skysports.com/football/chelsea-vs-liverpool/live/559577",
+  "https://www.skysports.com/football/news/11661/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on"
  ],
  "results": [
   560542,
@@ -216,7 +227,9 @@
   "Who has made Troy's Premier League team of the week?",
   "What are the actual chances of Man Utd getting relegated?"
  ],
- "stats_done": [],
+ "stats_done": [
+  "2026-12-05"
+ ],
  "stats_last": null,
  "rubric_last": {},
  "names": {},
