@@ -184,7 +184,17 @@
   "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo#5",
   "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo#16",
   "https://www.skysports.com/football/chelsea-vs-liverpool/live/559577",
-  "https://www.skysports.com/football/news/11661/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on"
+  "https://www.skysports.com/football/news/11661/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
+  "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o#1",
+  "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo#1",
+  "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po#5",
+  "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo#5",
+  "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o#5",
+  "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm#15",
+  "https://www.bbc.co.uk/sounds/play/p0prh6tq#15",
+  "https://www.skysports.com/football/middlesbrough-vs-derby-county/live/560719"
  ],
  "results": [
   560542,
@@ -207,13 +217,6 @@
  "team_id": 1076,
  "init": true,
  "queue": [
-  {
-   "title": "Who has made Troy's Premier League team of the week?",
-   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-04T00:04:54+00:00"
-  },
   {
    "title": "What are the actual chances of Man Utd getting relegated?",
    "summary": "Is the once unthinkable prospect of relegation becoming a reality for Manchester United? Defeat to Coventry on Saturday would cause alarm bells to ring louder around Old Trafford.",
