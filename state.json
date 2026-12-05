@@ -321,7 +321,21 @@
   "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo#15",
   "https://www.skysports.com/football/news/11095/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses",
   "https://www.skysports.com/football/news/11095/13619847/england-verdict-200-days-until-the-start-of-world-cup-2027-in-brazil-how-are-the-lionesses-shaping-up",
-  "https://www.skysports.com/football/news/11661/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses"
+  "https://www.skysports.com/football/news/11661/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses",
+  "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo#0",
+  "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro#4",
+  "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o#4",
+  "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o#6",
+  "https://www.bbc.co.uk/sport/football/articles/cq4gnjmkz9edo#6",
+  "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do#15",
+  "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o#15",
+  "https://www.bbc.co.uk/sounds/play/p0prqcvk#16",
+  "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro#16",
+  "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do#16",
+  "https://www.skysports.com/football/news/11095/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership",
+  "https://www.skysports.com/football/news/11661/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership"
  ],
  "results": [
   560542,
@@ -423,6 +437,14 @@
    "source": "Sky Sports",
    "ts": "2026-12-05T18:45:00+00:00",
    "quote": false
+  },
+  {
+   "title": "Coventry fan believes 'antics' before the game didn't help",
+   "summary": "Coventry City fan Conna Chahal reacts to his side's 3-1 defeat to Manchester United.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-05T20:50:37+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -437,7 +459,8 @@
   "Coventry latest: Club poke fun at Man Utd protests with new discount code",
   "Man Utd earn first win under Pochettino after protests delay game against Coventry",
   "Pochettino credits players after 'tough' day",
-  "Man Utd claim first PL win since August after dramatic delays"
+  "Man Utd claim first PL win since August after dramatic delays",
+  "Coventry fan believes 'antics' before the game didn't help"
  ],
  "stats_done": [
   "2026-12-05"
