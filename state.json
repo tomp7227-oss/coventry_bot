@@ -275,7 +275,31 @@
   "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo#6",
   "https://www.skysports.com/football/aston-villa-vs-crystal-palace/report/559574",
   "https://www.skysports.com/watch/video/13620476/aston-villa-3-3-crystal-palace-premier-league-highlights",
-  "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/report/560725"
+  "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/report/560725",
+  "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o#0",
+  "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo#1",
+  "https://www.bbc.co.uk/sport/football/videos/cm742wp33013o#1",
+  "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro#1",
+  "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o#2",
+  "https://www.bbc.co.uk/sport/football/videos/cq4gnr1dzprno#3",
+  "https://www.bbc.co.uk/sport/football/videos/cwlym13xzx93o#3",
+  "https://www.bbc.co.uk/sport/football/videos/cq4gnl170gz8o#3",
+  "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo#3",
+  "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo#3",
+  "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o#3",
+  "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko#4",
+  "https://www.bbc.co.uk/sport/football/articles/cq4gnjmkz9edo#4",
+  "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#4",
+  "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#4",
+  "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro#6",
+  "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do#6",
+  "https://www.bbc.co.ukundefined/#6",
+  "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo#6",
+  "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po#6",
+  "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
+  "https://www.skysports.com/football/brentford-vs-manchester-city/live/559576",
+  "https://www.skysports.com/watch/video/13620237/mauricio-pochettino-remonstrates-with-protesters-as-man-utd-team-bus-blocked-at-carrington-training-ground"
  ],
  "results": [
   560542,
@@ -290,7 +314,8 @@
   560634,
   560650,
   560652,
-  560668
+  560668,
+  560673
  ],
  "previews": [
   560673
@@ -352,6 +377,14 @@
    "source": "Sky Sports",
    "ts": "2026-12-05T15:40:00+00:00",
    "quote": false
+  },
+  {
+   "title": "Man Utd earn first win under Pochettino after protests delay game against Coventry",
+   "summary": "Manchester United ended their 11-game winless run with a 3-1 victory over Coventry at Old Trafford despite fan protests delaying the kick-off time.",
+   "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
+   "source": "Sky Sports",
+   "ts": "2026-12-05T17:00:00+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -363,7 +396,8 @@
   "Poch remonstrates with protesters as team bus blocked at Carrington",
   "Protest at Manchester United's training ground",
   "The scenes at Carrington as Manchester United fans protest against the club's ownership",
-  "Coventry latest: Club poke fun at Man Utd protests with new discount code"
+  "Coventry latest: Club poke fun at Man Utd protests with new discount code",
+  "Man Utd earn first win under Pochettino after protests delay game against Coventry"
  ],
  "stats_done": [
   "2026-12-05"
