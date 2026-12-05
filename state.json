@@ -205,7 +205,9 @@
   "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579",
   "https://www.skysports.com/football/aston-villa-vs-crystal-palace/live/559574",
   "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
-  "https://www.skysports.com/football/news/11661/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off"
+  "https://www.skysports.com/football/news/11661/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+  "https://www.skysports.com/football/bournemouth-vs-hull-city/live/559575",
+  "https://www.skysports.com/football/celtic-vs-st-johnstone/live/558430"
  ],
  "results": [
   560542,
@@ -266,5 +268,6 @@
  "rubric_last": {},
  "names": {},
  "fact_kind": null,
- "quote_last": null
+ "quote_last": null,
+ "lineups": []
 }
