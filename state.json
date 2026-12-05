@@ -417,7 +417,25 @@
   "https://www.bbc.co.uk/sport/football/articles/cp3rl709p7xo#18",
   "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o#18",
   "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o#18",
-  "https://www.bbc.co.uk/sport/football/articles/cx2jpgj24vlo#18"
+  "https://www.bbc.co.uk/sport/football/articles/cx2jpgj24vlo#18",
+  "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo#0",
+  "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno#2",
+  "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo#2",
+  "https://www.bbc.co.uk/sport/football/videos/cm742wp33013o#2",
+  "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo#2",
+  "https://www.bbc.co.uk/sport/football/videos/cwj05nlp0nvvo#2",
+  "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o#3",
+  "https://www.bbc.co.uk/sport/football/videos/cwdd1g8639n1o#4",
+  "https://www.bbc.co.uk/sport/football/videos/cqgm3401ye7mo#4",
+  "https://www.bbc.co.uk/sport/football/videos/c6kg7vlnr9mjo#4",
+  "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o#4",
+  "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro#4",
+  "https://www.bbc.co.uk/sport/football/videos/cmx2rx3e4kkno#4",
+  "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o#5",
+  "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro#7",
+  "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o#7",
+  "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro#10",
+  "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest"
  ],
  "results": [
   560542,
@@ -441,13 +459,6 @@
  "team_id": 1076,
  "init": true,
  "queue": [
-  {
-   "title": "What are the actual chances of Man Utd getting relegated?",
-   "summary": "Is the once unthinkable prospect of relegation becoming a reality for Manchester United? Defeat to Coventry on Saturday would cause alarm bells to ring louder around Old Trafford.",
-   "link": "https://www.skysports.com/football/news/11095/13619517/will-man-utd-be-relegated-opta-and-sky-sports-supercomputers-rate-probability-of-going-down-before-coventry-clash",
-   "source": "Sky Sports",
-   "ts": "2026-12-04T11:00:00+00:00"
-  },
   {
    "title": "Protesters block Man Utd team bus departing for Coventry game",
    "summary": "Manchester United's team bus has been delayed from leaving its Carrington training base by a group of protesters attempting to get their 3pm kick-off with Coventry called off.",
@@ -551,6 +562,14 @@
    "source": "BBC Sport",
    "ts": "2026-12-05T22:31:04+00:00",
    "quote": false
+  },
+  {
+   "title": "Chaos, confusion and a game that nearly didn't happen",
+   "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-05T22:58:35+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -569,7 +588,8 @@
   "Coventry fan believes 'antics' before the game didn't help",
   "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
   "Poch vows to build bridges with fans after latest chapter in Man Utd chaos",
-  "Man Utd claim first win under Pochettino against Coventry"
+  "Man Utd claim first win under Pochettino against Coventry",
+  "Chaos, confusion and a game that nearly didn't happen"
  ],
  "stats_done": [
   "2026-12-05"
