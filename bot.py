@@ -1,4 +1,4 @@
-"""Бот канала про Ковентри Сити. Этап 4: слова тренера и игроков.
+"""Бот канала про Ковентри Сити. Этап 4+: слова тренера и игроков, составы.
 Запускается по расписанию в GitHub Actions. Состояние хранится в state.json."""
 import html as html_lib
 import json, os, random, re, sys, time
@@ -154,7 +154,7 @@ def load_state():
         s = {}
     defaults = {"news": [], "results": [], "previews": [], "team_id": None, "init": False,
                 "queue": [], "slots_done": [], "titles": [],
-                "stats_done": [], "stats_last": None, "rubric_last": {}, "names": {}, "fact_kind": None, "quote_last": None}
+                "stats_done": [], "stats_last": None, "rubric_last": {}, "names": {}, "fact_kind": None, "quote_last": None, "lineups": []}
     for k, v in defaults.items():
         s.setdefault(k, v)
     return s
@@ -167,6 +167,7 @@ def save_state(s):
     s["slots_done"] = s["slots_done"][-20:]
     s["titles"] = s["titles"][-150:]
     s["stats_done"] = s["stats_done"][-20:]
+    s["lineups"] = s["lineups"][-50:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(s, f, ensure_ascii=False, indent=1)
 
@@ -497,6 +498,86 @@ def do_matches(state):
                 state["previews"].append(m["id"])
 
 
+# ---------- Стартовые составы ----------
+def ru_names(fulls):
+    """Русские фамилии списком, одним запросом к Gemini (с кэшем)."""
+    todo = [f for f in fulls if f not in NAMES]
+    if todo:
+        try:
+            out = gemini(
+                "Напиши фамилии футболистов по-русски, как принято в российской спортивной прессе. "
+                "Список: " + "; ".join(todo) + '. Ответь только JSON-объектом вида '
+                '{"имя из списка": "фамилия по-русски"}', as_json=True)
+            for k, v in out.items():
+                if k in todo and re.fullmatch(r"[А-Яа-яЁё\- ]{2,30}", str(v)):
+                    NAMES[k] = str(v)
+        except Exception as ex:
+            print("names error", ex)
+    return {f: NAMES.get(f, f.split(" ")[-1]) for f in fulls}
+
+
+def position_group(pos):
+    p = (pos or "").lower()
+    if "keeper" in p:
+        return 0
+    if "midfield" in p:
+        return 2
+    if "back" in p or "defen" in p:
+        return 1
+    if any(w in p for w in ("winger", "forward", "striker", "offence", "attack")):
+        return 3
+    return None
+
+
+def lineup_post(m, team_id):
+    """Пост со стартовым составом или None, если API его не отдаёт."""
+    side = m["homeTeam"] if m["homeTeam"]["id"] == team_id else m["awayTeam"]
+    start = side.get("lineup") or []
+    if len(start) < 11:
+        return None
+    bench = side.get("bench") or []
+    ru = ru_names([p["name"] for p in start + bench])
+    rh, ch = club(m["homeTeam"]["name"])
+    ra, ca = club(m["awayTeam"]["name"])
+    lines = [f"<b>📋 Стартовый состав «Ковентри»</b>",
+             f"{ch} {esc(rh)} — {esc(ra)} {ca}\n🏆 {esc(comp_ru(m['competition']['name']))}"]
+    if side.get("formation"):
+        lines.append(f"Схема: {esc(str(side['formation']))}")
+    groups = {0: [], 1: [], 2: [], 3: []}
+    unknown = 0
+    for p in start:
+        g = position_group(p.get("position"))
+        if g is None:
+            unknown += 1
+        else:
+            groups[g].append(esc(ru[p["name"]]))
+    if unknown > 2:                                   # позиции не пришли: простой список
+        lines.append("Состав: " + ", ".join(esc(ru[p["name"]]) for p in start))
+    else:
+        titles = {0: "🧤 Вратарь", 1: "🛡 Защита", 2: "⚙️ Полузащита", 3: "⚡ Нападение"}
+        lines.append("\n".join(f"{titles[g]}: {', '.join(v)}" for g, v in groups.items() if v))
+    if bench:
+        lines.append("🔁 Запасные: " + ", ".join(esc(ru[p["name"]]) for p in bench))
+    return "\n\n".join(lines)
+
+
+def do_lineups(state):
+    team_id = get_team_id(state)
+    now = datetime.now(timezone.utc)
+    for m in fd_get(f"/teams/{team_id}/matches?status=SCHEDULED,TIMED")["matches"]:
+        when = parse_dt(m["utcDate"])
+        if m["id"] in state["lineups"] or not (timedelta(0) < when - now <= timedelta(minutes=100)):
+            continue
+        full = fd_get(f"/matches/{m['id']}")
+        text = lineup_post(full, team_id)
+        if not text:
+            print(f"Состав матча {m['id']}: пока пусто (или бесплатный тариф его не отдаёт)")
+            continue
+        if tg_send(text):
+            state["lineups"].append(m["id"])
+            print("Состав опубликован:", m["id"])
+
+
 # ---------- Статистические рубрики (на следующий день после матча) ----------
 EMO = {"W": "✅", "D": "🤝", "L": "❌"}
 
@@ -728,7 +809,7 @@ def do_stats(state):
 def main():
     state = load_state()
     NAMES.update(state.get("names", {}))
-    for step in (do_matches, do_stats, do_news):
+    for step in (do_matches, do_lineups, do_stats, do_news):
         try:
             step(state)
         except Exception as ex:
