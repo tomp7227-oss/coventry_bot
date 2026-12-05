@@ -1,4 +1,4 @@
-"""Бот канала про Ковентри Сити. Этап 3: статистические рубрики.
+"""Бот канала про Ковентри Сити. Этап 4: слова тренера и игроков.
 Запускается по расписанию в GitHub Actions. Состояние хранится в state.json."""
 import html as html_lib
 import json, os, random, re, sys, time
@@ -28,6 +28,9 @@ NEWS_SLOTS = [10, 15, 20]     # во сколько (часы по Киеву) �
 SLOT_WINDOW_HOURS = 3         # если запуск опоздал, новость ещё выйдет в течение этого окна
 MAX_AGE_HOURS = 36            # новости старше не публикуются
 UA = "Mozilla/5.0 (compatible; CoventryChannelBot/1.0)"
+# заголовки, похожие на слова тренера или игрока (окончательно решает Gemini)
+QUOTE_RE = re.compile(r"\b(says?|admits?|reacts?|reaction|insists?|speaks?|post-match|press conference|"
+                      r"hails?|praises?|delighted|disappointed|frustrated|explains?|responds?|reveals?|told)\b", re.I)
 STATE_FILE = "state.json"
 STATS_HOUR = 13               # во сколько (час по Киеву) выходит статистика
 NAMES = {}                    # кэш русских фамилий игроков
@@ -151,7 +154,7 @@ def load_state():
         s = {}
     defaults = {"news": [], "results": [], "previews": [], "team_id": None, "init": False,
                 "queue": [], "slots_done": [], "titles": [],
-                "stats_done": [], "stats_last": None, "rubric_last": {}, "names": {}, "fact_kind": None}
+                "stats_done": [], "stats_last": None, "rubric_last": {}, "names": {}, "fact_kind": None, "quote_last": None}
     for k, v in defaults.items():
         s.setdefault(k, v)
     return s
@@ -252,7 +255,7 @@ def collect_news(state):
             state["titles"].append(title)
             state["queue"].append({"title": title, "summary": summary[:600],
                                    "link": e.get("link", ""), "source": source,
-                                   "ts": ts.isoformat()})
+                                   "ts": ts.isoformat(), "quote": bool(QUOTE_RE.search(title))})
 
 
 def fetch_article(url):
@@ -275,15 +278,23 @@ def post_one_news(state):
     queue = state["queue"]
     if not queue:
         return "none"
-    cands = sorted(queue, key=lambda q: q["ts"], reverse=True)[:8]
-    listing = "\n".join(f"{i}. [{c['source']}] {c['title']} - {c['summary'][:200]}"
-                        for i, c in enumerate(cands))
+    today = datetime.now(KYIV).date().isoformat()
+    quote_ok = state.get("quote_last") != today        # слова тренера: не больше одного поста в день
+    cands = sorted(queue, key=lambda q: q["ts"], reverse=True)
+    if quote_ok:
+        cands.sort(key=lambda q: not q.get("quote"))   # такие новости идут первыми
+    cands = cands[:8]
+    listing = "\n".join(
+        f"{i}. [{c['source']}]{' (возможно, слова тренера/игрока)' if c.get('quote') else ''} "
+        f"{c['title']} - {c['summary'][:200]}" for i, c in enumerate(cands))
+    quote_hint = ("Если среди новостей есть слова тренера или игроков Ковентри Сити (пресс-конференция, "
+                  "реакция на матч), выбери именно такую новость. " if quote_ok else "")
     try:
         choice = gemini(
             "Вот список свежих футбольных новостей.\n" + listing + "\n\n"
             "Выбери ОДНУ самую интересную для болельщиков футбольного клуба Ковентри Сити "
             "(мужская первая команда, Премьер-лига). Новости про другие клубы, регби, хоккей и другие "
-            "команды с названием Ковентри не подходят. Если подходящих нет, pick = -1. "
+            "команды с названием Ковентри не подходят. Если подходящих нет, pick = -1. " + quote_hint +
             "В drop перечисли номера других новостей, которые рассказывают о том же событии. "
             'Ответь только JSON: {"pick": число, "drop": [числа]}',
             as_json=True)
@@ -301,7 +312,13 @@ def post_one_news(state):
         remove(cands)
         return "none"
     item = cands[pick]
+    quote_mode = bool(item.get("quote")) and quote_ok
     article = fetch_article(item["link"]) or item["summary"]
+    quote_rules = (
+        "- Это слова тренера или игрока. В заголовке назови, кто говорит: 'Лэмпард о ...' или "
+        "'Лэмпард после матча: ...'. В тексте передай главную мысль и о чём шла речь "
+        "(матч, игрок, ситуация). Не пиши, что это было до или после матча, если из текста не ясно.\n"
+        if quote_mode else "")
     try:
         out = gemini(
             "Ты ведёшь русскоязычный Telegram-канал о футбольном клубе Ковентри Сити. "
@@ -313,6 +330,7 @@ def post_one_news(state):
             "- Используй только факты из текста. Ничего не выдумывай и не добавляй от себя.\n"
             "- Слова тренера или игрока передавай своими словами ('Лэмпард сказал, что...'), "
             "без кавычек. Не копируй фразы из оригинала.\n"
+            + quote_rules +
             "- Имена пиши по-русски. Без эмодзи и без markdown.\n"
             'Ответь только JSON: {"headline": "...", "body": "..."}\n\n'
             f"Заголовок оригинала: {item['title']}\nТекст: {article}",
@@ -321,10 +339,13 @@ def post_one_news(state):
     except Exception as ex:
         print("gemini write error", ex)
         return "error"
-    msg = (f"📰 <b>{esc(headline)}</b>\n\n{esc(body)}\n\n"
+    icon = "🎙" if quote_mode else "📰"
+    msg = (f"{icon} <b>{esc(headline)}</b>\n\n{esc(body)}\n\n"
            f"🔗 <a href=\"{item['link']}\">{esc(item['source'])}</a>")
     if not tg_send(msg):
         return "error"
+    if quote_mode:
+        state["quote_last"] = today
     remove([item] + [cands[i] for i in drop if 0 <= i < len(cands)])
     return "posted"
 
