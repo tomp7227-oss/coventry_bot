@@ -335,7 +335,20 @@
   "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro#16",
   "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do#16",
   "https://www.skysports.com/football/news/11095/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership",
-  "https://www.skysports.com/football/news/11661/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership"
+  "https://www.skysports.com/football/news/11661/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership",
+  "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o#0",
+  "https://www.bbc.co.uk/sport/football/videos/cxr5g7y68v5zo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo#2",
+  "https://www.bbc.co.uk/sport/football/videos/cwdd1g8639n1o#3",
+  "https://www.bbc.co.uk/sport/football/videos/c6kg7vlnr9mjo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko#6",
+  "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#9",
+  "https://www.skysports.com/football/news/11095/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
+  "https://www.skysports.com/watch/video/13620614/goal-i-thiago-88-brentford-1-1-manchester-city",
+  "https://www.skysports.com/football/brentford-vs-manchester-city/report/559576",
+  "https://www.skysports.com/football/news/11661/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
+  "https://www.skysports.com/football/live-blog/11661/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.skysports.com/football/live-blog/11661/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
  ],
  "results": [
   560542,
@@ -445,6 +458,22 @@
    "source": "BBC Sport",
    "ts": "2026-12-05T20:50:37+00:00",
    "quote": false
+  },
+  {
+   "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+   "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-05T19:27:35+00:00",
+   "quote": false
+  },
+  {
+   "title": "Poch vows to build bridges with fans after latest chapter in Man Utd chaos",
+   "summary": "Mauricio Pochettino has said it's his job to build bridges between the club's hierarchy and fans in response to the protests that delayed Manchester United's 3-1 win over Coventry.",
+   "link": "https://www.skysports.com/football/news/11095/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
+   "source": "Sky Sports",
+   "ts": "2026-12-05T20:07:00+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -460,7 +489,9 @@
   "Man Utd earn first win under Pochettino after protests delay game against Coventry",
   "Pochettino credits players after 'tough' day",
   "Man Utd claim first PL win since August after dramatic delays",
-  "Coventry fan believes 'antics' before the game didn't help"
+  "Coventry fan believes 'antics' before the game didn't help",
+  "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+  "Poch vows to build bridges with fans after latest chapter in Man Utd chaos"
  ],
  "stats_done": [
   "2026-12-05"
