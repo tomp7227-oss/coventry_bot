@@ -235,7 +235,13 @@
   "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
   "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/live/560725",
   "https://www.skysports.com/football/middlesbrough-vs-derby-county/report/560719",
-  "https://www.skysports.com/football/bolton-wanderers-vs-blackburn-rovers/report/560714"
+  "https://www.skysports.com/football/bolton-wanderers-vs-blackburn-rovers/report/560714",
+  "https://www.bbc.co.uk/sport/football/videos/c5x2w4j3xgjro#0",
+  "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo#2",
+  "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o#6",
+  "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.skysports.com/football/watford-vs-millwall/report/560724",
+  "https://www.skysports.com/football/bristol-city-vs-swansea-city/report/560715"
  ],
  "results": [
   560542,
@@ -296,6 +302,22 @@
    "source": "BBC Sport",
    "ts": "2026-12-05T14:49:33+00:00",
    "quote": false
+  },
+  {
+   "title": "The scenes at Carrington as Manchester United fans protest against the club's ownership",
+   "summary": "BBC Sport's Patrick Gearey reports on the scenes at Carrington, where the Manchester United team bus has been prevented from leaving the ground by fans protesting against the club's ownership.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5x2w4j3xgjro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-05T15:11:19+00:00",
+   "quote": false
+  },
+  {
+   "title": "Coventry latest: Club poke fun at Man Utd protests with new discount code",
+   "summary": "",
+   "link": "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "source": "Sky Sports",
+   "ts": "2026-12-05T15:40:00+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -305,7 +327,9 @@
   "Protesters block Man Utd team bus departing for Coventry game",
   "Man Utd's game vs Coventry in jeopardy due to fan protests LIVE!",
   "Poch remonstrates with protesters as team bus blocked at Carrington",
-  "Protest at Manchester United's training ground"
+  "Protest at Manchester United's training ground",
+  "The scenes at Carrington as Manchester United fans protest against the club's ownership",
+  "Coventry latest: Club poke fun at Man Utd protests with new discount code"
  ],
  "stats_done": [
   "2026-12-05"
