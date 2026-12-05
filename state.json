@@ -194,7 +194,18 @@
   "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o#5",
   "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm#15",
   "https://www.bbc.co.uk/sounds/play/p0prh6tq#15",
-  "https://www.skysports.com/football/middlesbrough-vs-derby-county/live/560719"
+  "https://www.skysports.com/football/middlesbrough-vs-derby-county/live/560719",
+  "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o#1",
+  "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo#3",
+  "https://www.bbc.co.uk/sounds/play/p0prl521#3",
+  "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o#5",
+  "https://www.skysports.com/football/news/11095/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+  "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579",
+  "https://www.skysports.com/football/aston-villa-vs-crystal-palace/live/559574",
+  "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
+  "https://www.skysports.com/football/news/11661/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off"
  ],
  "results": [
   560542,
@@ -223,12 +234,30 @@
    "link": "https://www.skysports.com/football/news/11095/13619517/will-man-utd-be-relegated-opta-and-sky-sports-supercomputers-rate-probability-of-going-down-before-coventry-clash",
    "source": "Sky Sports",
    "ts": "2026-12-04T11:00:00+00:00"
+  },
+  {
+   "title": "Protesters block Man Utd team bus departing for Coventry game",
+   "summary": "Manchester United's team bus has been delayed from leaving its Carrington training base by a group of protesters attempting to get their 3pm kick-off with Coventry called off.",
+   "link": "https://www.skysports.com/football/news/11095/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+   "source": "Sky Sports",
+   "ts": "2026-12-05T12:54:00+00:00",
+   "quote": false
+  },
+  {
+   "title": "Man Utd's game vs Coventry in jeopardy due to fan protests LIVE!",
+   "summary": "",
+   "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
+   "source": "Sky Sports",
+   "ts": "2026-12-05T13:00:00+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
-  "What are the actual chances of Man Utd getting relegated?"
+  "What are the actual chances of Man Utd getting relegated?",
+  "Protesters block Man Utd team bus departing for Coventry game",
+  "Man Utd's game vs Coventry in jeopardy due to fan protests LIVE!"
  ],
  "stats_done": [
   "2026-12-05"
