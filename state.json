@@ -348,7 +348,17 @@
   "https://www.skysports.com/football/brentford-vs-manchester-city/report/559576",
   "https://www.skysports.com/football/news/11661/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
   "https://www.skysports.com/football/live-blog/11661/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "https://www.skysports.com/football/live-blog/11661/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+  "https://www.skysports.com/football/live-blog/11661/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo#0",
+  "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo#1",
+  "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o#2",
+  "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo#3",
+  "https://www.bbc.co.uk/sport/football/videos/cxr5g7y68v5zo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o#4",
+  "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#6",
+  "https://www.skysports.com/watch/video/13620619/brentford-1-1-manchester-city-premier-league-highlights"
  ],
  "results": [
   560542,
@@ -474,6 +484,14 @@
    "source": "Sky Sports",
    "ts": "2026-12-05T20:07:00+00:00",
    "quote": false
+  },
+  {
+   "title": "Man Utd claim first win under Pochettino against Coventry",
+   "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-05T22:31:04+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -491,7 +509,8 @@
   "Man Utd claim first PL win since August after dramatic delays",
   "Coventry fan believes 'antics' before the game didn't help",
   "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
-  "Poch vows to build bridges with fans after latest chapter in Man Utd chaos"
+  "Poch vows to build bridges with fans after latest chapter in Man Utd chaos",
+  "Man Utd claim first win under Pochettino against Coventry"
  ],
  "stats_done": [
   "2026-12-05"
@@ -501,5 +520,8 @@
  "names": {},
  "fact_kind": null,
  "quote_last": null,
- "lineups": []
+ "lineups": [],
+ "history_used": {},
+ "history_done": [],
+ "rubric_key": {}
 }
