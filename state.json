@@ -207,7 +207,14 @@
   "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
   "https://www.skysports.com/football/news/11661/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
   "https://www.skysports.com/football/bournemouth-vs-hull-city/live/559575",
-  "https://www.skysports.com/football/celtic-vs-st-johnstone/live/558430"
+  "https://www.skysports.com/football/celtic-vs-st-johnstone/live/558430",
+  "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o#2",
+  "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro#3",
+  "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo#3",
+  "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o#3",
+  "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do#5",
+  "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o#6",
+  "https://www.skysports.com/watch/video/13620237/poch-remonstrates-with-protesters-as-team-bus-blocked-at-carrington"
  ],
  "results": [
   560542,
@@ -252,6 +259,14 @@
    "source": "Sky Sports",
    "ts": "2026-12-05T13:00:00+00:00",
    "quote": false
+  },
+  {
+   "title": "Poch remonstrates with protesters as team bus blocked at Carrington",
+   "summary": "A group of protesters have gathered outside the club's Carrington training ground in an attempt to prevent a bus from leaving ahead of Saturday's Premier League match against Coventry.",
+   "link": "https://www.skysports.com/watch/video/13620237/poch-remonstrates-with-protesters-as-team-bus-blocked-at-carrington",
+   "source": "Sky Sports",
+   "ts": "2026-12-05T12:45:00+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -259,7 +274,8 @@
   "Who has made Troy's Premier League team of the week?",
   "What are the actual chances of Man Utd getting relegated?",
   "Protesters block Man Utd team bus departing for Coventry game",
-  "Man Utd's game vs Coventry in jeopardy due to fan protests LIVE!"
+  "Man Utd's game vs Coventry in jeopardy due to fan protests LIVE!",
+  "Poch remonstrates with protesters as team bus blocked at Carrington"
  ],
  "stats_done": [
   "2026-12-05"
