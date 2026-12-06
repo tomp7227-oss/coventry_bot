@@ -12,7 +12,10 @@ TG_TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHANNEL = os.environ["CHANNEL_ID"]            # например @coventry_ru
 FD_KEY = os.environ["FOOTBALL_API_KEY"]       # football-data.org
 GEMINI_KEY = os.environ["GEMINI_API_KEY"]
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+# модели пробуются по очереди: если первая недоступна (404/403), берётся следующая
+GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash-lite",
+                             "gemini-3.8-flash", "gemini-3.1-flash-lite") if m]
+_GOOD_MODEL = []                # запоминаем рабочую модель на время запуска
 
 TEAM_NAME = "Coventry"
 COMPETITION = "PL"
@@ -201,17 +204,29 @@ def fd_get(path):
 
 
 def gemini(prompt, as_json=False):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
     body = {"contents": [{"parts": [{"text": prompt}]}]}
     if as_json:
         body["generationConfig"] = {"responseMimeType": "application/json"}
-    r = requests.post(url, params={"key": GEMINI_KEY}, json=body, timeout=60)
-    r.raise_for_status()
-    text = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-    if as_json:
-        text = re.sub(r"^```(?:json)?|```$", "", text).strip()
-        return json.loads(text)
-    return text
+    models = _GOOD_MODEL + [m for m in GEMINI_MODELS if m not in _GOOD_MODEL]
+    last = None
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        r = requests.post(url, params={"key": GEMINI_KEY}, json=body, timeout=60)
+        if r.status_code in (403, 404):          # модель отключена или недоступна: пробуем следующую
+            print(f"Gemini: модель {model} недоступна ({r.status_code}), пробую другую")
+            last = r
+            continue
+        r.raise_for_status()
+        if model not in _GOOD_MODEL:
+            _GOOD_MODEL[:] = [model]
+            print("Gemini: работает модель", model)
+        text = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+        if as_json:
+            text = re.sub(r"^```(?:json)?|```$", "", text).strip()
+            return json.loads(text)
+        return text
+    last.raise_for_status()
+    raise RuntimeError("Ни одна модель Gemini не доступна")
 
 
 # ---------- Новости: очередь и публикация по расписанию ----------
