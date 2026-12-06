@@ -473,7 +473,18 @@
   "https://www.skysports.com/football/news/11095/13619611/arsenals-recent-issues-are-not-just-in-attack-mikel-artetas-side-are-too-sloppy-and-chaotic-at-the-other-end-too",
   "https://www.skysports.com/football/news/11095/13620661/xxxx-paper-talk",
   "https://www.skysports.com/football/news/11095/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
-  "https://www.skysports.com/football/news/11661/13620661/xxxx-paper-talk"
+  "https://www.skysports.com/football/news/11661/13620661/xxxx-paper-talk",
+  "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno#0",
+  "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo#3",
+  "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o#3",
+  "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o#5",
+  "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o#16",
+  "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm#16",
+  "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o#17",
+  "https://www.skysports.com/football/burnley-vs-preston-north-end/live/560716"
  ],
  "results": [
   560542,
@@ -624,6 +635,14 @@
    "source": "Sky Sports",
    "ts": "2026-12-06T08:00:00+00:00",
    "quote": false
+  },
+  {
+   "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+   "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-06T11:59:19+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -645,7 +664,8 @@
   "Man Utd claim first win under Pochettino against Coventry",
   "Chaos, confusion and a game that nearly didn't happen",
   "Did protest delay help Man Utd 'play angry' against Coventry?",
-  "Inside the Man Utd protests: What happened at Carrington?"
+  "Inside the Man Utd protests: What happened at Carrington?",
+  "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?"
  ],
  "stats_done": [
   "2026-12-05"
