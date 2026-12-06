@@ -435,7 +435,15 @@
   "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro#7",
   "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o#7",
   "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro#10",
-  "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest"
+  "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+  "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro#0",
+  "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo#2",
+  "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o#3",
+  "https://www.bbc.co.uk/sport/football/videos/cwj05nlp0nvvo#4",
+  "https://www.bbc.co.uk/sport/football/videos/cr868ye3vnqjo#4",
+  "https://www.skysports.com/football/live-blog/11095/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
  ],
  "results": [
   560542,
@@ -570,6 +578,14 @@
    "source": "BBC Sport",
    "ts": "2026-12-05T22:58:35+00:00",
    "quote": false
+  },
+  {
+   "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
+   "summary": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-05T23:55:17+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -589,7 +605,8 @@
   "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
   "Poch vows to build bridges with fans after latest chapter in Man Utd chaos",
   "Man Utd claim first win under Pochettino against Coventry",
-  "Chaos, confusion and a game that nearly didn't happen"
+  "Chaos, confusion and a game that nearly didn't happen",
+  "Did protest delay help Man Utd 'play angry' against Coventry?"
  ],
  "stats_done": [
   "2026-12-05"
