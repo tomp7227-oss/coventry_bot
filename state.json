@@ -452,7 +452,15 @@
   "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o#0",
   "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo#3",
   "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o#5",
-  "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po#10"
+  "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po#10",
+  "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo#3",
+  "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do#3",
+  "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o#7",
+  "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o#16",
+  "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo#17",
+  "https://www.skysports.com/football/news/11095/13619524/inside-the-manchester-united-protests-what-really-happened-at-carrington-training-ground-to-force-the-delay-to-the-coventry-game",
+  "https://www.skysports.com/football/news/11661/13619524/inside-the-manchester-united-protests-what-really-happened-at-carrington-training-ground-to-force-the-delay-to-the-coventry-game"
  ],
  "results": [
   560542,
@@ -595,6 +603,14 @@
    "source": "BBC Sport",
    "ts": "2026-12-05T23:55:17+00:00",
    "quote": false
+  },
+  {
+   "title": "Inside the Man Utd protests: What happened at Carrington?",
+   "summary": "The stated aim of the protesters was to force the postponement of Manchester United's Premier League game against Coventry City. But the real motivation was to make the world take notice of their frustrations. In that sense at least, this protest worked.",
+   "link": "https://www.skysports.com/football/news/11095/13619524/inside-the-manchester-united-protests-what-really-happened-at-carrington-training-ground-to-force-the-delay-to-the-coventry-game",
+   "source": "Sky Sports",
+   "ts": "2026-12-06T08:00:00+00:00",
+   "quote": false
   }
  ],
  "slots_done": [],
@@ -615,7 +631,8 @@
   "Poch vows to build bridges with fans after latest chapter in Man Utd chaos",
   "Man Utd claim first win under Pochettino against Coventry",
   "Chaos, confusion and a game that nearly didn't happen",
-  "Did protest delay help Man Utd 'play angry' against Coventry?"
+  "Did protest delay help Man Utd 'play angry' against Coventry?",
+  "Inside the Man Utd protests: What happened at Carrington?"
  ],
  "stats_done": [
   "2026-12-05"
