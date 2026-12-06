@@ -490,7 +490,13 @@
   "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo#5",
   "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do#5",
   "https://www.skysports.com/football/everton-vs-fulham/live/559578",
-  "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581"
+  "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581",
+  "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo#5",
+  "https://www.skysports.com/football/live-blog/11095/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
+  "https://www.skysports.com/football/news/11095/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement",
+  "https://www.skysports.com/football/news/11661/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement",
+  "https://www.skysports.com/football/live-blog/11661/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission"
  ],
  "results": [
   560542,
@@ -674,11 +680,18 @@
   "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?"
  ],
  "stats_done": [
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
  "stats_last": null,
- "rubric_last": {},
- "names": {},
+ "rubric_last": {
+  "scorers": "2026-12-06"
+ },
+ "names": {
+  "Jack Rudoni": "Рудони",
+  "Brandon Thomas-Asante": "Томас-Асанте",
+  "Tatsuhiro Sakamoto": "Сакамото"
+ },
  "fact_kind": null,
  "quote_last": null,
  "lineups": [],
