@@ -540,7 +540,19 @@
   "https://www.skysports.com/watch/video/13620861/newcastle-0-1-sunderland-premier-league-highlights",
   "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o#7",
   "https://www.skysports.com/watch/video/13620893/goal-m-kudus-37-tottenham-hotspur-1-0-arsenal",
-  "https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+  "https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o#0",
+  "https://www.bbc.co.uk/iplayer/episode/m0035b8l#0",
+  "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo#2",
+  "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo#4",
+  "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o#16",
+  "https://www.skysports.com/watch/video/13620920/goal-gabriel-74-tottenham-hotspur-1-1-arsenal",
+  "https://www.skysports.com/football/news/11095/13620212/euro-2028-qualifying-draw-england-scotland-wales-northern-ireland-and-republic-of-ireland-discover-opponents",
+  "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -621,27 +633,11 @@
    "quote": false
   },
   {
-   "title": "Pochettino credits players after 'tough' day",
-   "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-05T19:40:41+00:00",
-   "quote": false
-  },
-  {
    "title": "Man Utd claim first PL win since August after dramatic delays",
    "summary": "FREE TO WATCH: Highlights from Manchester United’s match against Coventry in the Premier League.",
    "link": "https://www.skysports.com/watch/video/13620534/manchester-united-3-1-coventry-premier-league-highlights",
    "source": "Sky Sports",
    "ts": "2026-12-05T18:45:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Coventry fan believes 'antics' before the game didn't help",
-   "summary": "Coventry City fan Conna Chahal reacts to his side's 3-1 defeat to Manchester United.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-05T20:50:37+00:00",
    "quote": false
   },
   {
@@ -651,57 +647,11 @@
    "source": "BBC Sport",
    "ts": "2026-12-05T19:27:35+00:00",
    "quote": false
-  },
-  {
-   "title": "Poch vows to build bridges with fans after latest chapter in Man Utd chaos",
-   "summary": "Mauricio Pochettino has said it's his job to build bridges between the club's hierarchy and fans in response to the protests that delayed Manchester United's 3-1 win over Coventry.",
-   "link": "https://www.skysports.com/football/news/11095/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
-   "source": "Sky Sports",
-   "ts": "2026-12-05T20:07:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Man Utd claim first win under Pochettino against Coventry",
-   "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-05T22:31:04+00:00",
-   "quote": false
-  },
-  {
-   "title": "Chaos, confusion and a game that nearly didn't happen",
-   "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-05T22:58:35+00:00",
-   "quote": false
-  },
-  {
-   "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
-   "summary": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-05T23:55:17+00:00",
-   "quote": false
-  },
-  {
-   "title": "Inside the Man Utd protests: What happened at Carrington?",
-   "summary": "The stated aim of the protesters was to force the postponement of Manchester United's Premier League game against Coventry City. But the real motivation was to make the world take notice of their frustrations. In that sense at least, this protest worked.",
-   "link": "https://www.skysports.com/football/news/11095/13619524/inside-the-manchester-united-protests-what-really-happened-at-carrington-training-ground-to-force-the-delay-to-the-coventry-game",
-   "source": "Sky Sports",
-   "ts": "2026-12-06T08:00:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
-   "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-06T11:59:19+00:00",
-   "quote": false
   }
  ],
- "slots_done": [],
+ "slots_done": [
+  "2026-12-06-20"
+ ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
   "What are the actual chances of Man Utd getting relegated?",
