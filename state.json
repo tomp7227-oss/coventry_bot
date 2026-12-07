@@ -1,24 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do#1",
-  "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo#2",
-  "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko#3",
-  "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#3",
-  "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo#3",
-  "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o#3",
-  "https://www.bbc.co.ukundefined/#5",
-  "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo#5",
-  "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo#5",
-  "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o#5",
-  "https://www.bbc.co.uk/sounds/play/p0prl521#5",
-  "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o#5",
-  "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo#6",
-  "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
-  "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/live/560725",
-  "https://www.skysports.com/football/middlesbrough-vs-derby-county/report/560719",
-  "https://www.skysports.com/football/bolton-wanderers-vs-blackburn-rovers/report/560714",
-  "https://www.bbc.co.uk/sport/football/videos/c5x2w4j3xgjro#0",
   "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo#2",
   "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o#6",
   "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
@@ -599,7 +580,26 @@
   "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o#2",
   "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo#4",
   "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo#6",
-  "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two"
+  "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+  "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o#0",
+  "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo#0",
+  "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo#2",
+  "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo#2",
+  "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo#3",
+  "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o#4",
+  "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno#4",
+  "https://www.bbc.co.uk/news/articles/ckg5r44qr111o#4",
+  "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo#4",
+  "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo#6",
+  "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o#6",
+  "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po#6",
+  "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo#6",
+  "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo#14",
+  "https://www.skysports.com/football/live-blog/11095/13621105/fa-cup-third-round-draw-live-fixtures-dates-and-ball-numbers-as-premier-league-and-championship-teams-enter-competition",
+  "https://www.skysports.com/football/hibernian-vs-rangers/live/558432",
+  "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13621105/fa-cup-third-round-draw-live-fixtures-dates-and-ball-numbers-as-premier-league-and-championship-teams-enter-competition"
  ],
  "results": [
   560542,
@@ -622,35 +622,11 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Merson: I can't believe Coventry played the game at Man Utd",
-   "summary": "In his latest Sky Sports column, Paul Merson dissects the dramatic Saturday at Manchester United, who beat Coventry after their fans tried to stop them turning up to Old Trafford.",
-   "link": "https://www.skysports.com/football/news/11095/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays",
-   "source": "Sky Sports",
-   "ts": "2026-12-07T10:37:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Man Utd blame Premier League for Yoro injury",
-   "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-07T12:55:40+00:00",
-   "quote": false
-  },
-  {
-   "title": "Pochettino 'disappointed with Premier League' over Yoro injury",
-   "summary": "Manchester United defender Leny Yoro believes a lack of preparation time following Saturday's delayed kick-off against Coventry contributed to the muscle injury that will keep him sidelined for a number of weeks.",
-   "link": "https://www.skysports.com/football/news/11095/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
-   "source": "Sky Sports",
-   "ts": "2026-12-07T14:15:00+00:00",
-   "quote": true
-  }
- ],
+ "queue": [],
  "slots_done": [
   "2026-12-06-20",
-  "2026-12-07-10"
+  "2026-12-07-10",
+  "2026-12-07-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
