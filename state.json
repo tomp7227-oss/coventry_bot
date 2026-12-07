@@ -1,10 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o#9",
-  "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o#9",
-  "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo#9",
-  "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo#9",
-  "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo#9",
   "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o#12",
   "https://www.bbc.co.uk/sport/football/articles/cm4gn8pneklxo#12",
   "https://www.bbc.co.uk/sport/football/articles/cvgvezj19yyo#12",
@@ -599,7 +594,12 @@
   "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o#3",
   "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo#3",
   "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo#3",
-  "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo#3"
+  "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko#4",
+  "https://www.bbc.co.uk/sport/football/articles/cjr4g166910yo#4",
+  "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo#6"
  ],
  "results": [
   560542,
@@ -623,14 +623,6 @@
  "team_id": 1076,
  "init": true,
  "queue": [
-  {
-   "title": "Man Utd claim first PL win since August after dramatic delays",
-   "summary": "FREE TO WATCH: Highlights from Manchester United’s match against Coventry in the Premier League.",
-   "link": "https://www.skysports.com/watch/video/13620534/manchester-united-3-1-coventry-premier-league-highlights",
-   "source": "Sky Sports",
-   "ts": "2026-12-05T18:45:00+00:00",
-   "quote": false
-  },
   {
    "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
    "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
