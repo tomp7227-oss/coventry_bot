@@ -1,12 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o#1",
-  "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo#1",
-  "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo#3",
-  "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po#5",
-  "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo#5",
-  "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o#5",
-  "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm#15",
   "https://www.bbc.co.uk/sounds/play/p0prh6tq#15",
   "https://www.skysports.com/football/middlesbrough-vs-derby-county/live/560719",
   "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo#0",
@@ -599,7 +592,14 @@
   "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+  "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o#0",
+  "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo#2",
+  "https://www.bbc.co.uk/sport/videos/cr93071yw87jo#14",
+  "https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
+  "https://www.skysports.com/football/news/11095/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake",
+  "https://www.skysports.com/football/live-blog/11661/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
+  "https://www.skysports.com/football/news/11661/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake"
  ],
  "results": [
   560542,
@@ -669,11 +669,13 @@
  ],
  "stats_done": [
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "stats_last": null,
  "rubric_last": {
-  "scorers": "2026-12-06"
+  "scorers": "2026-12-06",
+  "form": "2026-12-07"
  },
  "names": {
   "Jack Rudoni": "Рудони",
