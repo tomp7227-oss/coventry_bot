@@ -1,13 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go#6",
-  "https://www.bbc.co.uk/sport/football/videos/cqrmgdjzdlyyo#6",
-  "https://www.bbc.co.uk/sport/football/videos/cm04wvw7qxg3o#6",
-  "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o#6",
-  "https://www.bbc.co.uk/iplayer/episode/m0035xqb#6",
-  "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo#6",
-  "https://www.bbc.co.uk/sport/football/articles/cw8dv0gzjjvvo#9",
-  "https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo#9",
   "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o#9",
   "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o#9",
   "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo#9",
@@ -599,7 +591,15 @@
   "https://www.bbc.co.uk/sounds/play/p0prvbqn#4",
   "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o#4",
   "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o#6",
-  "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro#9"
+  "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro#9",
+  "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo#0",
+  "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo#1",
+  "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko#1",
+  "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo#1",
+  "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o#3",
+  "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo#3",
+  "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo#3",
+  "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo#3"
  ],
  "results": [
   560542,
@@ -623,30 +623,6 @@
  "team_id": 1076,
  "init": true,
  "queue": [
-  {
-   "title": "Protesters block Man Utd team bus departing for Coventry game",
-   "summary": "Manchester United's team bus has been delayed from leaving its Carrington training base by a group of protesters attempting to get their 3pm kick-off with Coventry called off.",
-   "link": "https://www.skysports.com/football/news/11095/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
-   "source": "Sky Sports",
-   "ts": "2026-12-05T12:54:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Man Utd's game vs Coventry in jeopardy due to fan protests LIVE!",
-   "summary": "",
-   "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
-   "source": "Sky Sports",
-   "ts": "2026-12-05T13:00:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Poch remonstrates with protesters as team bus blocked at Carrington",
-   "summary": "A group of protesters have gathered outside the club's Carrington training ground in an attempt to prevent a bus from leaving ahead of Saturday's Premier League match against Coventry.",
-   "link": "https://www.skysports.com/watch/video/13620237/poch-remonstrates-with-protesters-as-team-bus-blocked-at-carrington",
-   "source": "Sky Sports",
-   "ts": "2026-12-05T12:45:00+00:00",
-   "quote": false
-  },
   {
    "title": "Protest at Manchester United's training ground",
    "summary": "Hugh Ferris on the protests at Manchester United's Carrington training ground",
