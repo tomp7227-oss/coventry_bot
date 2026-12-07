@@ -624,30 +624,6 @@
  "init": true,
  "queue": [
   {
-   "title": "Protest at Manchester United's training ground",
-   "summary": "Hugh Ferris on the protests at Manchester United's Carrington training ground",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmy0xdvy2g7yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-05T14:49:33+00:00",
-   "quote": false
-  },
-  {
-   "title": "The scenes at Carrington as Manchester United fans protest against the club's ownership",
-   "summary": "BBC Sport's Patrick Gearey reports on the scenes at Carrington, where the Manchester United team bus has been prevented from leaving the ground by fans protesting against the club's ownership.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c5x2w4j3xgjro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-05T15:11:19+00:00",
-   "quote": false
-  },
-  {
-   "title": "Coventry latest: Club poke fun at Man Utd protests with new discount code",
-   "summary": "",
-   "link": "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "source": "Sky Sports",
-   "ts": "2026-12-05T15:40:00+00:00",
-   "quote": false
-  },
-  {
    "title": "Man Utd earn first win under Pochettino after protests delay game against Coventry",
    "summary": "Manchester United ended their 11-game winless run with a 3-1 victory over Coventry at Old Trafford despite fan protests delaying the kick-off time.",
    "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
