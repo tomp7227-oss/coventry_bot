@@ -1,20 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/news/11095/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
-  "https://www.skysports.com/football/news/11095/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
-  "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11095/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
-  "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-  "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-  "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-  "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-  "https://www.skysports.com/football/news/11661/13619573/manchester-united-in-the-spotlight-again-and-two-massive-derbies-on-sunday-premier-league-talking-points",
-  "https://www.skysports.com/football/news/11661/13619635/premier-league-predictions-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
-  "https://www.skysports.com/football/news/11661/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
-  "https://www.skysports.com/football/news/11661/13619517/will-man-utd-be-relegated-opta-and-sky-sports-supercomputers-rate-probability-of-going-down-before-coventry-clash",
-  "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/news/11661/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle",
   "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "https://www.skysports.com/football/news/11661/13619677/cole-palmer-struggling-without-joao-pedro-as-estevao-makes-case-to-start-against-liverpool-the-radar",
   "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -599,7 +584,22 @@
   "https://www.bbc.co.uk/bitesize/articles/z84w9ty#14",
   "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo#16",
   "https://www.skysports.com/football/news/11095/13618379/real-betis-beat-atletico-madrid-in-11-goal-classic-inter-stage-latest-comeback-and-schalke-lose-again-in-the-euro-debrief",
-  "https://www.skysports.com/football/news/11095/13612835/stoke-city-mark-robins-potters-in-championship-promotion-race-is-this-finally-the-season-they-secure-premier-league-return"
+  "https://www.skysports.com/football/news/11095/13612835/stoke-city-mark-robins-potters-in-championship-promotion-race-is-this-finally-the-season-they-secure-premier-league-return",
+  "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o#2",
+  "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po#4",
+  "https://www.bbc.co.uk/sport/football/articles/cjr4g166910yo#6",
+  "https://www.bbc.co.uk/sport/football/articles/c6wydypkgdjlo#12",
+  "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#17",
+  "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko#17",
+  "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o#17",
+  "https://www.bbc.co.uk/sport/football/articles/cp3rl709p7xo#17",
+  "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o#17",
+  "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o#17",
+  "https://www.bbc.co.uk/sport/football/articles/cx2jpgj24vlo#17",
+  "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/news/11095/13621096/philippe-clement-norwich-confirm-head-coach-has-returned-to-belgium-to-begin-period-of-medical-leave",
+  "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -664,7 +664,11 @@
  "fact_kind": null,
  "quote_last": null,
  "lineups": [],
- "history_used": {},
- "history_done": [],
+ "history_used": {
+  "top_flight_era": "2026-12-07"
+ },
+ "history_done": [
+  "2026-12-07"
+ ],
  "rubric_key": {}
 }
