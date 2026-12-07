@@ -1,25 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo#5",
-  "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo#16",
-  "https://www.bbc.co.uk/sport/football/articles/c6ly5eknj5vdo#15",
-  "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo#1",
-  "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do#3",
-  "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo#16",
-  "https://www.skysports.com/football/news/11095/13618717/kim-hellberg-interview-middlesbrough-boss-on-his-year-at-the-riverside-and-will-lankshear",
-  "https://www.skysports.com/football/news/11095/13619979/lucy-bronze-world-cup-qualification-a-higher-priority-than-150th-england-cap",
-  "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo#0",
-  "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro#1",
-  "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o#1",
-  "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o#3",
-  "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo#3",
-  "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o#5",
-  "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo#5",
-  "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo#16",
-  "https://www.skysports.com/football/chelsea-vs-liverpool/live/559577",
-  "https://www.skysports.com/football/news/11661/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
-  "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do#0",
   "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o#1",
   "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo#1",
   "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo#3",
@@ -599,7 +579,27 @@
   "https://www.skysports.com/football/news/11095/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays",
   "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more"
+  "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+  "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o#0",
+  "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo#0",
+  "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo#2",
+  "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo#2",
+  "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o#3",
+  "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo#4",
+  "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo#4",
+  "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o#4",
+  "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o#6",
+  "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o#6",
+  "https://www.bbc.co.uk/sounds/play/p0prvbqn#6",
+  "https://www.bbc.co.uk/sport/football/articles/cv2d98z6lr5zo#14",
+  "https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
  ],
  "results": [
   560542,
@@ -630,6 +630,14 @@
    "source": "Sky Sports",
    "ts": "2026-12-07T10:37:00+00:00",
    "quote": false
+  },
+  {
+   "title": "Man Utd blame Premier League for Yoro injury",
+   "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-07T12:55:40+00:00",
+   "quote": false
   }
  ],
  "slots_done": [
@@ -656,7 +664,8 @@
   "Did protest delay help Man Utd 'play angry' against Coventry?",
   "Inside the Man Utd protests: What happened at Carrington?",
   "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
-  "Merson: I can't believe Coventry played the game at Man Utd"
+  "Merson: I can't believe Coventry played the game at Man Utd",
+  "Man Utd blame Premier League for Yoro injury"
  ],
  "stats_done": [
   "2026-12-05",
