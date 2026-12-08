@@ -1,26 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#4",
-  "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#4",
-  "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro#6",
-  "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do#6",
-  "https://www.bbc.co.ukundefined/#6",
-  "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo#6",
-  "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po#6",
-  "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
-  "https://www.skysports.com/football/brentford-vs-manchester-city/live/559576",
-  "https://www.skysports.com/watch/video/13620237/mauricio-pochettino-remonstrates-with-protesters-as-man-utd-team-bus-blocked-at-carrington-training-ground",
-  "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o#0",
-  "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o#2",
-  "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro#3",
-  "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o#4",
-  "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#6",
-  "https://www.bbc.co.uk/iplayer/episode/m0035cpr#15",
-  "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o#16",
-  "https://www.skysports.com/watch/video/13620534/manchester-united-3-1-coventry-premier-league-highlights",
-  "https://www.skysports.com/football/england-women-vs-ukraine-women/report/578867",
-  "https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/report/559582",
   "https://www.skysports.com/football/live-blog/11661/13568761/watch-premier-league-goals-and-highlights-free-online-for-every-match-in-2026-27-season",
   "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o#0",
   "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno#1",
@@ -599,7 +578,28 @@
   "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o#6",
   "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo#14",
   "https://www.skysports.com/football/news/11095/13621258/arsenals-attack-doesnt-scare-you-and-mikel-arteta-should-be-knighted-for-winning-premier-league-with-it-says-paul-merson",
-  "https://www.skysports.com/football/news/11095/13621144/west-ham-hopes-dwindle-while-west-brom-surge-championship-catch-up"
+  "https://www.skysports.com/football/news/11095/13621144/west-ham-hopes-dwindle-while-west-brom-surge-championship-catch-up",
+  "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro#0",
+  "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo#0",
+  "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#1",
+  "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o#2",
+  "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o#2",
+  "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo#4",
+  "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o#4",
+  "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo#4",
+  "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo#4",
+  "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo#6",
+  "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno#6",
+  "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo#6",
+  "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo#6",
+  "https://www.bbc.co.uk/news/articles/ckg5r44qr111o#6",
+  "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#14",
+  "https://www.bbc.co.uk/sounds/play/p0ps1wjw#14"
  ],
  "results": [
   560542,
@@ -622,7 +622,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Pochettino's attacking tactics need time but early signs impressive",
+   "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-08T06:50:32+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-06-20",
   "2026-12-07-10",
@@ -651,7 +660,8 @@
   "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
   "Merson: I can't believe Coventry played the game at Man Utd",
   "Man Utd blame Premier League for Yoro injury",
-  "Pochettino 'disappointed with Premier League' over Yoro injury"
+  "Pochettino 'disappointed with Premier League' over Yoro injury",
+  "Pochettino's attacking tactics need time but early signs impressive"
  ],
  "stats_done": [
   "2026-12-05",
