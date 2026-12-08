@@ -1,12 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/videos/cq4gnl170gz8o#3",
-  "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo#3",
-  "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo#3",
-  "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o#3",
-  "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo#3",
-  "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko#4",
-  "https://www.bbc.co.uk/sport/football/articles/cq4gnjmkz9edo#4",
   "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#4",
   "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#4",
   "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro#6",
@@ -599,7 +592,14 @@
   "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o#0",
   "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo#2",
   "https://www.bbc.co.uk/sounds/play/p0przmj5#4",
-  "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o#8"
+  "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o#8",
+  "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o#4",
+  "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o#6",
+  "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo#14",
+  "https://www.skysports.com/football/news/11095/13621258/arsenals-attack-doesnt-scare-you-and-mikel-arteta-should-be-knighted-for-winning-premier-league-with-it-says-paul-merson",
+  "https://www.skysports.com/football/news/11095/13621144/west-ham-hopes-dwindle-while-west-brom-surge-championship-catch-up"
  ],
  "results": [
   560542,
@@ -626,7 +626,8 @@
  "slots_done": [
   "2026-12-06-20",
   "2026-12-07-10",
-  "2026-12-07-20"
+  "2026-12-07-20",
+  "2026-12-08-10"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
