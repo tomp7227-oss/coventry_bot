@@ -1,13 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo#3",
-  "https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo#3",
-  "https://www.bbc.co.uk/sport/football/videos/c68081zp1x78o#3",
-  "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko#3",
-  "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo#3",
-  "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o#3",
-  "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro#5",
-  "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo#5",
   "https://www.skysports.com/football/newcastle-united-vs-sunderland/report/559581",
   "https://www.skysports.com/football/everton-vs-fulham/report/559578",
   "https://www.skysports.com/football/live-blog/11095/13620815/euro-2028-qualifying-draw-live-england-scotland-wales-northern-ireland-and-republic-of-ireland-to-find-out-opponents",
@@ -599,7 +591,15 @@
   "https://www.skysports.com/football/news/11095/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
   "https://www.skysports.com/football/news/11095/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
   "https://www.skysports.com/football/news/11095/13621981/rangers-boss-derek-mcinnes-questions-outrage-after-penalty-and-var-drama-in-hibs-win-ahead-of-league-cup-final",
-  "https://www.skysports.com/football/news/11661/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027"
+  "https://www.skysports.com/football/news/11661/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+  "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo#4",
+  "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo#4",
+  "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go#6",
+  "https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696",
+  "https://www.skysports.com/football/liverpool-vs-fc-porto/live/577700",
+  "https://www.skysports.com/football/live-blog/11095/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
+  "https://www.skysports.com/football/live-blog/11661/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission"
  ],
  "results": [
   560542,
@@ -629,7 +629,8 @@
   "2026-12-07-20",
   "2026-12-08-10",
   "2026-12-08-20",
-  "2026-12-09-10"
+  "2026-12-09-10",
+  "2026-12-09-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
