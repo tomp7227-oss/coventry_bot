@@ -1,20 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o#0",
-  "https://www.bbc.co.uk/news/articles/cj752qprx6k3o#0",
-  "https://www.bbc.co.uk/sport/football/videos/c6kg7zdg4n9yo#0",
-  "https://www.bbc.co.uk/sport/football/videos/cmn0dzlj2r1no#0",
-  "https://www.bbc.co.uk/sport/football/articles/c678299n1018o#0",
-  "https://www.bbc.co.uk/sport/football/articles/c6y9741qgqggo#0",
-  "https://www.bbc.co.uk/sport/football/videos/cxr5yy5gjlego#0",
-  "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o#0",
-  "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo#0",
-  "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po#2",
-  "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno#2",
-  "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o#2",
-  "https://www.bbc.co.uk/sport/football/articles/cwm2m91612y0o#2",
-  "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo#4",
-  "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo#6",
   "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro#6",
   "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o#6",
   "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o#6",
@@ -599,7 +584,22 @@
   "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC#11",
   "https://www.skysports.com/football/news/11095/13622232/arsenal-were-opened-up-by-real-madrid-but-champions-league-loss-also-highlighted-need-for-attacking-investment",
   "https://www.skysports.com/football/news/11095/13619527/jonathan-burkardt-interview-eintracht-frankfurt-striker-on-his-partnership-with-younes-ebnoutalib-transforming-the-team",
-  "https://www.skysports.com/football/news/11661/13622232/arsenal-were-opened-up-by-real-madrid-but-champions-league-loss-also-highlighted-need-for-attacking-investment"
+  "https://www.skysports.com/football/news/11661/13622232/arsenal-were-opened-up-by-real-madrid-but-champions-league-loss-also-highlighted-need-for-attacking-investment",
+  "https://www.bbc.co.uk/sport/football/videos/cmvg211v157ko#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo#2",
+  "https://www.bbc.co.uk/news/articles/c60742y4ye4ro#2",
+  "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko#5",
+  "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro#5",
+  "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo#7",
+  "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo#9",
+  "https://www.skysports.com/football/news/11095/13621563/real-zaragoza-ibai-gomez-reviving-spains-sleeping-giant-20-managers-and-two-relegations-later-as-barcelona-await",
+  "https://www.skysports.com/football/news/11095/13622323/will-lankshear-transfer-news-middlesbrough-insist-striker-not-for-sale-amid-interest-from-everton-and-newcastle",
+  "https://www.skysports.com/football/news/11661/13622342/man-utd-director-of-football-search-paul-mitchell-and-dougie-freedman-leading-contenders-to-succeed-jason-wilcox",
+  "https://www.skysports.com/football/news/11661/13622323/will-lankshear-transfer-news-middlesbrough-insist-striker-not-for-sale-amid-interest-from-everton-and-newcastle"
  ],
  "results": [
   560542,
@@ -663,14 +663,16 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "stats_last": null,
  "rubric_last": {
   "scorers": "2026-12-06",
   "form": "2026-12-07",
   "calendar": "2026-12-08",
-  "table": "2026-12-09"
+  "table": "2026-12-09",
+  "opponent": "2026-12-10"
  },
  "names": {
   "Jack Rudoni": "Рудони",
@@ -692,5 +694,7 @@
   "2026-12-09",
   "2026-12-10"
  ],
- "rubric_key": {}
+ "rubric_key": {
+  "opponent": 560687
+ }
 }
