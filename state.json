@@ -1,15 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/news/11095/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team",
-  "https://www.skysports.com/football/live-blog/11095/13427059/england-football-news-live-updates-schedule-and-analysis-of-thomas-tuchels-three-lions",
-  "https://www.skysports.com/football/news/11661/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team",
-  "https://www.bbc.co.uk/sport/football/videos/cmvg211v157ko#0",
-  "https://www.bbc.co.uk/iplayer/episode/l00594sr#0",
-  "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o#4",
-  "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo#6",
-  "https://www.bbc.co.uk/sounds/play/p0prtgxy#15",
-  "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
   "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o#0",
   "https://www.bbc.co.uk/news/articles/cj752qprx6k3o#0",
   "https://www.bbc.co.uk/sport/football/videos/c6kg7zdg4n9yo#0",
@@ -599,7 +589,17 @@
   "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do#5",
   "https://www.bbc.co.uk/news/articles/cme87pwy2py7o#5",
   "https://www.skysports.com/football/news/11095/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
-  "https://www.skysports.com/football/news/11661/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031"
+  "https://www.skysports.com/football/news/11661/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
+  "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko#0",
+  "https://www.bbc.co.uk/sport/football/articles/c5zjr2z979vyo#2",
+  "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o#5",
+  "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o#5",
+  "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo#7",
+  "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o#9",
+  "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC#11",
+  "https://www.skysports.com/football/news/11095/13622232/arsenal-were-opened-up-by-real-madrid-but-champions-league-loss-also-highlighted-need-for-attacking-investment",
+  "https://www.skysports.com/football/news/11095/13619527/jonathan-burkardt-interview-eintracht-frankfurt-striker-on-his-partnership-with-younes-ebnoutalib-transforming-the-team",
+  "https://www.skysports.com/football/news/11661/13622232/arsenal-were-opened-up-by-real-madrid-but-champions-league-loss-also-highlighted-need-for-attacking-investment"
  ],
  "results": [
   560542,
@@ -683,12 +683,14 @@
  "history_used": {
   "top_flight_era": "2026-12-07",
   "fa_cup_1987": "2026-12-08",
-  "founding": "2026-12-09"
+  "founding": "2026-12-09",
+  "northampton_exile": "2026-12-10"
  },
  "history_done": [
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "rubric_key": {}
 }
