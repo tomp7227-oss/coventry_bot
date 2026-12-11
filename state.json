@@ -1,25 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/news/articles/ckg5r44qr111o#4",
-  "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo#4",
-  "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo#6",
-  "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o#6",
-  "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po#6",
-  "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo#6",
-  "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo#14",
-  "https://www.skysports.com/football/live-blog/11095/13621105/fa-cup-third-round-draw-live-fixtures-dates-and-ball-numbers-as-premier-league-and-championship-teams-enter-competition",
-  "https://www.skysports.com/football/hibernian-vs-rangers/live/558432",
-  "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11661/13621105/fa-cup-third-round-draw-live-fixtures-dates-and-ball-numbers-as-premier-league-and-championship-teams-enter-competition",
-  "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo#0",
-  "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live#0",
-  "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo#2",
-  "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o#2",
-  "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo#2",
-  "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o#4",
-  "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo#6",
-  "https://www.bbc.co.uk/sport/football/articles/cm4gn847kv49o#6",
-  "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o#8",
   "https://www.skysports.com/football/news/11095/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents",
   "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o#0",
   "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo#4",
@@ -599,7 +579,27 @@
   "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
   "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "https://www.skysports.com/football/live-blog/11661/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+  "https://www.skysports.com/football/live-blog/11661/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.bbc.co.uk/sport/football/videos/cme3d731edj7o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o#0",
+  "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cw1md21zdlg9o#2",
+  "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmy0e6z43zddo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o#15",
+  "https://www.bbc.co.uk/sport/football/articles/cmkgd0glye7no#15",
+  "https://www.skysports.com/football/news/11095/13622700/man-utd-director-of-football-mauricio-pochettino-willing-to-help-as-paul-mitchell-and-dougie-freedman-emerge-as-frontrunners",
+  "https://www.skysports.com/football/news/11095/13622414/arsenal-being-hurt-by-lack-of-dribblers-bournemouths-alex-scott-shows-qualities-their-midfield-still-lacks-the-radar",
+  "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.skysports.com/football/news/11661/13622414/arsenal-being-hurt-by-lack-of-dribblers-bournemouths-alex-scott-shows-qualities-their-midfield-still-lacks-the-radar",
+  "https://www.skysports.com/football/news/11661/13622700/man-utd-director-of-football-mauricio-pochettino-willing-to-help-as-paul-mitchell-and-dougie-freedman-emerge-as-frontrunners",
+  "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -622,7 +622,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Lampard on club dossier over Man Utd delay",
+   "summary": "Coventry boss Frank Lampard says the club is filing a dossier to the Premier League over the delay to their game against Manchester United.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cme3d731edj7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-11T15:23:45+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-06-20",
   "2026-12-07-10",
@@ -658,7 +667,8 @@
   "Merson: I can't believe Coventry played the game at Man Utd",
   "Man Utd blame Premier League for Yoro injury",
   "Pochettino 'disappointed with Premier League' over Yoro injury",
-  "Pochettino's attacking tactics need time but early signs impressive"
+  "Pochettino's attacking tactics need time but early signs impressive",
+  "Lampard on club dossier over Man Utd delay"
  ],
  "stats_done": [
   "2026-12-05",
