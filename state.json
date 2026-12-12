@@ -1,11 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo#4",
-  "https://www.bbc.co.uk/sounds/play/p0ps6r8z#6",
-  "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o#7",
-  "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o#7",
-  "https://www.bbc.co.uk/sport/videos/cr93071yw87jo#7",
-  "https://www.bbc.co.uk/sport/football/videos/cr62pjd87gz6o#7",
   "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo#7",
   "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo#7",
   "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo#7",
@@ -599,7 +593,13 @@
   "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
   "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/report/559590",
   "https://www.skysports.com/football/live-blog/11095/13622874/stoke-vs-west-brom-live-championship-match-updates-score-stream-and-free-highlights",
-  "https://www.skysports.com/football/west-ham-united-vs-bristol-city/report/560748"
+  "https://www.skysports.com/football/west-ham-united-vs-bristol-city/report/560748",
+  "https://www.bbc.co.uk/news/articles/ckreglqz01e2o#5",
+  "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko#5",
+  "https://www.skysports.com/watch/video/13623103/liverpool-0-0-leeds-united-premier-league-highlights",
+  "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
+  "https://www.skysports.com/watch/video/13623090/fulham-0-2-brentford-premier-league-highlights",
+  "https://www.skysports.com/watch/video/13623100/ipswich-0-3-newcastle-premier-league-highlights"
  ],
  "results": [
   560542,
@@ -636,7 +636,8 @@
   "2026-12-10-20",
   "2026-12-11-10",
   "2026-12-11-20",
-  "2026-12-12-10"
+  "2026-12-12-10",
+  "2026-12-12-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
