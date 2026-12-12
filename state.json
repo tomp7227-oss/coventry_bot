@@ -1,22 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/news/11095/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
-  "https://www.skysports.com/football/news/11095/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
-  "https://www.skysports.com/football/news/11661/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
-  "https://www.skysports.com/football/news/11661/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
-  "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cr1ew2q0l65qo#2",
-  "https://www.bbc.co.uk/sport/football/articles/c64gn4xpzy8wo#2",
-  "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro#6",
-  "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o#6",
-  "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC#10",
-  "https://www.skysports.com/football/live-blog/11661/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "https://www.skysports.com/football/live-blog/11661/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-  "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko#0",
-  "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo#0",
-  "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po#0",
-  "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo#0",
-  "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go#2",
   "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo#4",
   "https://www.bbc.co.uk/sounds/play/p0ps6r8z#6",
   "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o#7",
@@ -599,7 +582,24 @@
   "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
   "https://www.skysports.com/football/chelsea-women-vs-london-city-lionesses/report/575834",
   "https://www.skysports.com/football/queens-park-rangers-vs-watford/report/560745",
-  "https://www.skysports.com/football/live-blog/11661/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+  "https://www.skysports.com/football/live-blog/11661/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro#1",
+  "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko#1",
+  "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko#3",
+  "https://www.bbc.co.uk/news/articles/ckreglqz01e2o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po#5",
+  "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o#5",
+  "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo#5",
+  "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo#15",
+  "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+  "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/report/559590",
+  "https://www.skysports.com/football/live-blog/11095/13622874/stoke-vs-west-brom-live-championship-match-updates-score-stream-and-free-highlights",
+  "https://www.skysports.com/football/west-ham-united-vs-bristol-city/report/560748"
  ],
  "results": [
   560542,
@@ -618,7 +618,8 @@
   560673
  ],
  "previews": [
-  560673
+  560673,
+  560687
  ],
  "team_id": 1076,
  "init": true,
