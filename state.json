@@ -1,7 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo#2",
-  "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o#4",
   "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o#4",
   "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo#4",
   "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o#4",
@@ -599,7 +597,9 @@
   "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo#1",
   "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o#2",
   "https://www.bbc.co.uk/sport/football/articles/c64gnv81v858o#14",
-  "https://www.bbc.co.uk/sport/football/articles/cj1dvylllygxo#5"
+  "https://www.bbc.co.uk/sport/football/articles/cj1dvylllygxo#5",
+  "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo#1",
+  "https://www.skysports.com/football/news/11095/13616407/lazio-top-serie-a-under-gennaro-gattuso-despite-boycotts-and-low-expectations-the-new-leicester-says-luca-marchegiani"
  ],
  "results": [
   560542,
@@ -695,14 +695,16 @@
   "fa_cup_1987": "2026-12-08",
   "founding": "2026-12-09",
   "northampton_exile": "2026-12-10",
-  "sky_blue_revolution": "2026-12-11"
+  "sky_blue_revolution": "2026-12-11",
+  "fa_cup_semi_2024": "2026-12-12"
  },
  "history_done": [
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ],
  "rubric_key": {
   "opponent": 560687
