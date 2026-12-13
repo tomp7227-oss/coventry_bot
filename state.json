@@ -1,16 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro#3",
-  "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o#3",
-  "https://www.bbc.co.uk/iplayer/episode/m0036dhq#4",
-  "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#4",
-  "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko#4",
-  "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o#4",
-  "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#4",
-  "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo#5",
-  "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo#5",
-  "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o#5",
-  "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o#7",
   "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo#7",
   "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go#9",
   "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o#9",
@@ -599,7 +588,18 @@
   "https://www.skysports.com/football/brighton-and-hove-albion-vs-everton/live/559585",
   "https://www.skysports.com/football/sunderland-vs-nottingham-forest/live/559593",
   "https://www.skysports.com/football/lincoln-city-vs-norwich-city/live/560742",
-  "https://www.skysports.com/football/hibernian-vs-rangers/live/578395"
+  "https://www.skysports.com/football/hibernian-vs-rangers/live/578395",
+  "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro#2",
+  "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o#4",
+  "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo#4",
+  "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o#6",
+  "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo#6",
+  "https://www.skysports.com/football/crystal-palace-women-vs-manchester-city-women/report/575835",
+  "https://www.skysports.com/watch/video/13623329/manchester-united-1-1-brighton-wsl-highlights",
+  "https://www.skysports.com/watch/video/13623330/crystal-palace-2-2-manchester-city-wsl-highlights"
  ],
  "results": [
   560542,
@@ -675,7 +675,8 @@
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-12"
+  "2026-12-12",
+  "2026-12-13"
  ],
  "stats_last": null,
  "rubric_last": {
