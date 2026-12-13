@@ -1,6 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo#7",
   "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go#9",
   "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o#9",
   "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
@@ -599,7 +598,8 @@
   "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo#6",
   "https://www.skysports.com/football/crystal-palace-women-vs-manchester-city-women/report/575835",
   "https://www.skysports.com/watch/video/13623329/manchester-united-1-1-brighton-wsl-highlights",
-  "https://www.skysports.com/watch/video/13623330/crystal-palace-2-2-manchester-city-wsl-highlights"
+  "https://www.skysports.com/watch/video/13623330/crystal-palace-2-2-manchester-city-wsl-highlights",
+  "https://www.skysports.com/football/coventry-city-vs-aston-villa/live/559586"
  ],
  "results": [
   560542,
@@ -623,7 +623,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Mbaye makes first PL start for Villa at Coventry LIVE!",
+   "summary": "",
+   "link": "https://www.skysports.com/football/coventry-city-vs-aston-villa/live/559586",
+   "source": "Sky Sports",
+   "ts": "2026-12-13T15:00:00+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-06-20",
   "2026-12-07-10",
@@ -665,7 +674,8 @@
   "Pochettino 'disappointed with Premier League' over Yoro injury",
   "Pochettino's attacking tactics need time but early signs impressive",
   "Lampard on club dossier over Man Utd delay",
-  "Coventry to file report over Man Utd delay"
+  "Coventry to file report over Man Utd delay",
+  "Mbaye makes first PL start for Villa at Coventry LIVE!"
  ],
  "stats_done": [
   "2026-12-05",
