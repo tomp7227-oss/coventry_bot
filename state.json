@@ -1,22 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo#5",
-  "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o#5",
-  "https://www.bbc.co.uk/news/articles/c60742y4ye4ro#7",
-  "https://www.bbc.co.uk/sport/football/articles/c5zjr2z979vyo#7",
-  "https://www.skysports.com/football/jagiellonia-bialystok-vs-crystal-palace/report/577839",
-  "https://www.skysports.com/football/omonia-nicosia-vs-celtic/report/577845",
-  "https://www.skysports.com/football/news/11095/13621754/premier-league-predictions-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more",
-  "https://www.skysports.com/football/news/11661/13621754/premier-league-predictions-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more",
-  "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o#5",
-  "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo#9",
-  "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo#9",
-  "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo#16",
-  "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o#2",
-  "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo#2",
-  "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko#2",
   "https://www.bbc.co.uk/sport/football/articles/cjdx1dl4zqgno#5",
   "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po#5",
   "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o#5",
@@ -599,7 +582,24 @@
   "https://www.skysports.com/football/news/11095/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses",
   "https://www.skysports.com/football/news/11095/13623544/manchester-united-legend-bryan-robson-says-the-players-are-in-a-relegation-dogfight-paper-talk",
   "https://www.skysports.com/football/live-blog/11095/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
-  "https://www.skysports.com/football/news/11661/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses"
+  "https://www.skysports.com/football/news/11661/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses",
+  "https://www.bbc.co.uk/sport/football/videos/cmjeq87wl4kvo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o#0",
+  "https://www.bbc.co.uk/sport/football/videos/cme39v4w7ykqo#0",
+  "https://www.bbc.co.uk/news/articles/cm3eg1dw45lyo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6n9r93dnr9do#0",
+  "https://www.bbc.co.uk/news/articles/cr3ele3n30l1o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cr15jj0yy8xeo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cr20w943gvl5o#0",
+  "https://www.bbc.co.uk/iplayer/episode/m0035lq3#0",
+  "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#0",
+  "https://www.bbc.co.uk/sport/football/videos/cqj9mx3vlld9o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cmgqxd04ez1no#3",
+  "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o#4",
+  "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#6",
+  "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo#7",
+  "https://www.skysports.com/football/news/11095/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat",
+  "https://www.skysports.com/football/news/11661/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat"
  ],
  "results": [
   560542,
@@ -664,6 +664,14 @@
    "source": "BBC Sport",
    "ts": "2026-12-13T21:28:12+00:00",
    "quote": false
+  },
+  {
+   "title": "‘As low as I’ve felt as a Coventry fan’",
+   "summary": "Coventry City fan Conna Chahal reflects on their 0-6 loss to Aston Villa.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmjeq87wl4kvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-13T23:00:56+00:00",
+   "quote": false
   }
  ],
  "slots_done": [
@@ -716,7 +724,8 @@
   "Villa thrashing can't define Coventry - Lampard",
   "Emery praises 'angry' Villa after thrashing of Coventry",
   "Hat-trick hero Jackson leads Villa to SIX goal victory at Coventry",
-  "Jackson hits hat-trick as Aston Villa demolish Coventry"
+  "Jackson hits hat-trick as Aston Villa demolish Coventry",
+  "‘As low as I’ve felt as a Coventry fan’"
  ],
  "stats_done": [
   "2026-12-05",
