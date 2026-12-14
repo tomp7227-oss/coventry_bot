@@ -1,7 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cw1md21zdlg9o#2",
   "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo#2",
   "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo#3",
   "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o#3",
@@ -599,7 +597,9 @@
   "https://www.skysports.com/football/news/11095/13623742/gary-neville-man-citys-guilty-verdict-and-uncertainty-over-potential-sanctions-has-to-be-affecting-enzo-marescas-squad",
   "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "https://www.skysports.com/football/news/11661/13623742/gary-neville-man-citys-guilty-verdict-and-uncertainty-over-potential-sanctions-has-to-be-affecting-enzo-marescas-squad",
-  "https://www.skysports.com/watch/video/13623795/will-manchester-united-be-bottom-at-christmas-jamie-carragher-has-his-say"
+  "https://www.skysports.com/watch/video/13623795/will-manchester-united-be-bottom-at-christmas-jamie-carragher-has-his-say",
+  "https://www.bbc.co.uk/sport/football/videos/cme3d731edj7o#0",
+  "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/live/559589"
  ],
  "results": [
   560542,
@@ -624,16 +624,7 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Mayor wants answers over match-day trains",
-   "summary": "Richard Parker calls the absence of trains to and from the Sky Blues' home ground \"unacceptable\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6d018ygkkmpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-14T11:01:33+00:00",
-   "quote": false
-  }
- ],
+ "queue": [],
  "slots_done": [
   "2026-12-06-20",
   "2026-12-07-10",
@@ -650,7 +641,8 @@
   "2026-12-12-20",
   "2026-12-13-10",
   "2026-12-13-20",
-  "2026-12-14-10"
+  "2026-12-14-10",
+  "2026-12-14-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
