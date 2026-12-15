@@ -1,15 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/bitesize/articles/zbhcb7h#13",
-  "https://www.bbc.co.uk/bitesize/articles/zyv846f#13",
-  "https://www.bbc.co.uk/bitesize/articles/z84w9ty#13",
-  "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o#14",
-  "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o#14",
-  "https://www.bbc.co.uk/sport/football/articles/cmkgd0glye7no#14",
-  "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo#14",
-  "https://www.bbc.co.uk/sounds/play/p0psp73b#14",
-  "https://www.bbc.co.uk/sport/football/articles/ckvg2ddd8plpo#14",
-  "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#15",
   "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#15",
   "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o#15",
   "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo#15",
@@ -599,7 +589,17 @@
   "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#2",
   "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo#2",
   "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo#3",
-  "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo#6"
+  "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo#6",
+  "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o#0",
+  "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o#2",
+  "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go#3",
+  "https://www.bbc.co.uk/news/articles/ckeq48p5v379o#3",
+  "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo#9",
+  "https://www.bbc.co.uk/sounds/play/p0pt9vpz#15",
+  "https://www.bbc.co.uk/sport/football/articles/cw8084zgev8eo#15",
+  "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#16"
  ],
  "results": [
   560542,
@@ -642,7 +642,8 @@
   "2026-12-13-10",
   "2026-12-13-20",
   "2026-12-14-10",
-  "2026-12-14-20"
+  "2026-12-14-20",
+  "2026-12-15-10"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
