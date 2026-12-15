@@ -1,16 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#15",
-  "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o#15",
-  "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo#15",
-  "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro#15",
-  "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o#15",
-  "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#16",
-  "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko#16",
-  "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o#16",
-  "https://www.bbc.co.uk/sport/football/articles/cp3rl709p7xo#16",
-  "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o#16",
-  "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o#16",
   "https://www.bbc.co.uk/sport/football/articles/cx2jpgj24vlo#16",
   "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/live/560739",
   "https://www.skysports.com/football/everton-women-vs-arsenal-women/live/575832",
@@ -599,7 +588,18 @@
   "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo#9",
   "https://www.bbc.co.uk/sounds/play/p0pt9vpz#15",
   "https://www.bbc.co.uk/sport/football/articles/cw8084zgev8eo#15",
-  "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#16"
+  "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#16",
+  "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no#0",
+  "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko#3",
+  "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o#6",
+  "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go#6",
+  "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no#15",
+  "https://www.skysports.com/football/news/11095/13624032/steven-pressley-resigns-from-dundee-head-coach-role-after-kilmarnock-defeat-in-scottish-premiership"
  ],
  "results": [
   560542,
@@ -718,7 +718,8 @@
   "northampton_exile": "2026-12-10",
   "sky_blue_revolution": "2026-12-11",
   "fa_cup_semi_2024": "2026-12-12",
-  "promotion_1967": "2026-12-14"
+  "promotion_1967": "2026-12-14",
+  "promotion_2026": "2026-12-15"
  },
  "history_done": [
   "2026-12-07",
@@ -728,7 +729,8 @@
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "rubric_key": {
   "opponent": 560687
