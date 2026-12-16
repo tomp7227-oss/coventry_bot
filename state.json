@@ -1,12 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o#0",
-  "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o#1",
-  "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo#1",
-  "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o#1",
-  "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o#2",
-  "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do#3",
   "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o#3",
   "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo#4",
   "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#4",
@@ -599,7 +592,14 @@
   "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#3",
   "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o#3",
   "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o#5",
-  "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o#5"
+  "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o#5",
+  "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo#0",
+  "https://www.bbc.co.uk/sport/football/articles/ckregy41np91o#1",
+  "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo#5",
+  "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/news/11095/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
+  "https://www.skysports.com/football/news/11661/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
+  "https://www.skysports.com/football/live-blog/11661/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -624,7 +624,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "When is the EFL Cup semi-final draw?",
+   "summary": "The semi-final draw for this season's EFL Cup will take place later this week",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-16T14:02:39+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-06-20",
   "2026-12-07-10",
@@ -683,7 +692,8 @@
   "Jackson hits hat-trick as Aston Villa demolish Coventry",
   "‘As low as I’ve felt as a Coventry fan’",
   "Mayor wants answers over match-day trains",
-  "What's gone wrong for Rushworth in the EPL?"
+  "What's gone wrong for Rushworth in the EPL?",
+  "When is the EFL Cup semi-final draw?"
  ],
  "stats_done": [
   "2026-12-05",
@@ -696,7 +706,8 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "stats_last": null,
  "rubric_last": {
@@ -704,7 +715,7 @@
   "form": "2026-12-15",
   "calendar": "2026-12-12",
   "table": "2026-12-09",
-  "opponent": "2026-12-10",
+  "opponent": "2026-12-16",
   "fact": "2026-12-11"
  },
  "names": {
@@ -739,6 +750,6 @@
   "2026-12-16"
  ],
  "rubric_key": {
-  "opponent": 560687
+  "opponent": 560698
  }
 }
