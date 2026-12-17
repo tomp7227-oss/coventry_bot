@@ -1,13 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/videos/cme39v4w7ykqo#0",
-  "https://www.bbc.co.uk/news/articles/cm3eg1dw45lyo#0",
-  "https://www.bbc.co.uk/sport/football/articles/c6n9r93dnr9do#0",
-  "https://www.bbc.co.uk/news/articles/cr3ele3n30l1o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cr15jj0yy8xeo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cr20w943gvl5o#0",
-  "https://www.bbc.co.uk/iplayer/episode/m0035lq3#0",
-  "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#0",
   "https://www.bbc.co.uk/sport/football/videos/cqj9mx3vlld9o#2",
   "https://www.bbc.co.uk/sport/football/articles/cmgqxd04ez1no#3",
   "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o#4",
@@ -599,7 +591,15 @@
   "https://www.bbc.co.uk/sounds/play/p0ptrhsn#3",
   "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o#3",
   "https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-  "https://www.skysports.com/football/news/11661/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar"
+  "https://www.skysports.com/football/news/11661/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
+  "https://www.bbc.co.uk/sport/football/videos/cmjeq87wl4kvo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no#1",
+  "https://www.bbc.co.uk/sport/football/articles/cq62pp835rr9o#1",
+  "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cjvg22q3g543o#3",
+  "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o#5",
+  "https://www.skysports.com/football/news/11661/13625004/destiny-udogie-two-men-charged-after-tottenham-and-italy-star-threatened-with-gun-by-football-agent"
  ],
  "results": [
   560542,
@@ -624,18 +624,8 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Lampard 'really pleased' with Andrews' loan impact",
-   "summary": "Coventry City boss Frank Lampard says he is 'really is unable to provide an update on whether the midfielder will remain with the U's beyond January.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw33ggzyym2mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-17T08:59:12+00:00",
-   "quote": false
-  }
- ],
+ "queue": [],
  "slots_done": [
-  "2026-12-07-20",
   "2026-12-08-10",
   "2026-12-08-20",
   "2026-12-09-10",
@@ -654,7 +644,8 @@
   "2026-12-15-20",
   "2026-12-16-10",
   "2026-12-16-20",
-  "2026-12-17-10"
+  "2026-12-17-10",
+  "2026-12-17-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
