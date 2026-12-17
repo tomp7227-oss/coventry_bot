@@ -1,10 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#4",
-  "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o#4",
-  "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o#6",
-  "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o#7",
-  "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo#7",
   "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo#9",
   "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo#16",
   "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586",
@@ -599,7 +594,12 @@
   "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo#15",
   "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
   "https://www.skysports.com/football/live-blog/11661/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+  "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.bbc.co.uk/sport/football/articles/cw33ggzyym2mo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no#0",
+  "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po#3",
+  "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#5",
+  "https://www.skysports.com/football/live-blog/11661/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission"
  ],
  "results": [
   560542,
@@ -624,7 +624,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Lampard 'really pleased' with Andrews' loan impact",
+   "summary": "Coventry City boss Frank Lampard says he is 'really is unable to provide an update on whether the midfielder will remain with the U's beyond January.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw33ggzyym2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-17T08:59:12+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-07-20",
   "2026-12-08-10",
@@ -684,7 +693,8 @@
   "‘As low as I’ve felt as a Coventry fan’",
   "Mayor wants answers over match-day trains",
   "What's gone wrong for Rushworth in the EPL?",
-  "When is the EFL Cup semi-final draw?"
+  "When is the EFL Cup semi-final draw?",
+  "Lampard 'really pleased' with Andrews' loan impact"
  ],
  "stats_done": [
   "2026-12-05",
