@@ -1,17 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/crystal-palace-vs-manchester-united/live/559587",
-  "https://www.skysports.com/football/hibernian-vs-rangers/report/578395",
-  "https://www.skysports.com/football/live-blog/11661/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "https://www.skysports.com/football/live-blog/11661/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
-  "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go#0",
-  "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cmgqxd04ez1no#0",
-  "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo#2",
-  "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo#3",
-  "https://www.bbc.co.uk/sport/football/videos/cwnv4l3d146ro#3",
-  "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro#4",
-  "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#4",
   "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#4",
   "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o#4",
   "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o#6",
@@ -599,7 +587,19 @@
   "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o#5",
   "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo#14",
   "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-  "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+  "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo#3",
+  "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro#5",
+  "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#15",
+  "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo#15",
+  "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.skysports.com/football/live-blog/11661/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
  ],
  "results": [
   560542,
@@ -626,7 +626,6 @@
  "init": true,
  "queue": [],
  "slots_done": [
-  "2026-12-07-10",
   "2026-12-07-20",
   "2026-12-08-10",
   "2026-12-08-20",
@@ -645,7 +644,8 @@
   "2026-12-15-10",
   "2026-12-15-20",
   "2026-12-16-10",
-  "2026-12-16-20"
+  "2026-12-16-20",
+  "2026-12-17-10"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
