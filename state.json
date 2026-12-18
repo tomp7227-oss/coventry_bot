@@ -1,8 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#9",
-  "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo#12",
-  "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o#12",
   "https://www.bbc.co.uk/sport/football/articles/cm4gn8pneklxo#12",
   "https://www.bbc.co.uk/bitesize/articles/z3p4g2p#14",
   "https://www.bbc.co.uk/bitesize/articles/zbhcb7h#14",
@@ -599,7 +596,10 @@
   "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no#5",
   "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o#14",
   "https://www.skysports.com/football/news/11095/13624780/scottish-premiership-celtic-go-to-aberdeen-and-rangers-host-hearts-live-on-sky-could-there-be-a-change-at-the-top",
-  "https://www.skysports.com/watch/video/13625250/manchester-utd-latest-will-mauricio-pochettino-have-the-final-say-on-transfers"
+  "https://www.skysports.com/watch/video/13625250/manchester-utd-latest-will-mauricio-pochettino-have-the-final-say-on-transfers",
+  "https://www.skysports.com/football/news/11095/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
+  "https://www.skysports.com/watch/video/13625265/mauricio-pochettino-manchester-united-are-still-an-attractive-club",
+  "https://www.skysports.com/football/news/11661/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window"
  ],
  "results": [
   560542,
@@ -729,7 +729,8 @@
   "promotion_1967": "2026-12-14",
   "promotion_2026": "2026-12-15",
   "stadium_2025": "2026-12-16",
-  "sky_blue_1962": "2026-12-17"
+  "sky_blue_1962": "2026-12-17",
+  "robins_era": "2026-12-18"
  },
  "history_done": [
   "2026-12-07",
@@ -742,7 +743,8 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "rubric_key": {
   "opponent": 560698
