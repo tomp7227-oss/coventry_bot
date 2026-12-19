@@ -1,18 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sounds/play/p0pt7dsp#3",
-  "https://www.skysports.com/football/news/11095/13621563/real-zaragoza-ibai-gomez-reviving-spains-sleeping-giant-20-managers-and-two-relegations-later-as-barcelona-await",
-  "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo#0",
-  "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cmlyd0n7vprdo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko#1",
-  "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo#1",
-  "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo#2",
-  "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo#2",
   "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#3",
   "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo#3",
   "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o#5",
@@ -599,7 +586,20 @@
   "https://www.bbc.co.uk/iplayer/episode/m00361tx#14",
   "https://www.skysports.com/football/birmingham-city-vs-west-ham-united/report/560750",
   "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news"
+  "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+  "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#5",
+  "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do#5",
+  "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o#5",
+  "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#5",
+  "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
+  "https://www.skysports.com/watch/video/13625792/bournemouth-1-1-coventry-premier-league-highlights",
+  "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+  "https://www.skysports.com/football/live-blog/11095/13625569/birmingham-vs-west-ham-live-championship-match-updates-score-stream-and-free-highlights",
+  "https://www.skysports.com/football/live-blog/11661/13568761/watch-premier-league-goals-and-highlights-free-online-for-every-match-in-2026-27-season",
+  "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -626,7 +626,24 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
+   "summary": "Tatsuhiro Sakamoto's late header earned Coventry City a hard-fought 1-1 draw at Bournemouth as Marco Rose's side winless run stretched to five matches in all competitions.",
+   "link": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
+   "source": "Sky Sports",
+   "ts": "2026-12-19T17:00:00+00:00",
+   "quote": false
+  },
+  {
+   "title": "Coventry score late to earn first away point of season at Bournemouth",
+   "summary": "FREE TO WATCH: Highlights from Bournemouth's match against Coventry City in the Premier League.",
+   "link": "https://www.skysports.com/watch/video/13625792/bournemouth-1-1-coventry-premier-league-highlights",
+   "source": "Sky Sports",
+   "ts": "2026-12-19T17:15:00+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-09-20",
   "2026-12-10-10",
@@ -687,7 +704,9 @@
   "Mayor wants answers over match-day trains",
   "What's gone wrong for Rushworth in the EPL?",
   "When is the EFL Cup semi-final draw?",
-  "Lampard 'really pleased' with Andrews' loan impact"
+  "Lampard 'really pleased' with Andrews' loan impact",
+  "Sakamoto's late header earns Coventry crucial point at Bournemouth",
+  "Coventry score late to earn first away point of season at Bournemouth"
  ],
  "stats_done": [
   "2026-12-05",
