@@ -1,10 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/videos/cqj9mx3vlld9o#6",
-  "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo#6",
-  "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo#6",
-  "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo#6",
-  "https://www.bbc.co.uk/sport/football/videos/c9y7r128ge00o#6",
   "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#8",
   "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo#8",
   "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#8",
@@ -599,7 +594,12 @@
   "https://www.bbc.co.uk/sounds/play/p0ptztml#5",
   "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
   "https://www.skysports.com/watch/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
-  "https://www.skysports.com/football/southampton-vs-blackburn-rovers/report/560757"
+  "https://www.skysports.com/football/southampton-vs-blackburn-rovers/report/560757",
+  "https://www.bbc.co.uk/sport/football/videos/cm0jxj6j8zepo#0",
+  "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o#2",
+  "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o#6",
+  "https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal",
+  "https://www.skysports.com/football/burnley-vs-stoke-city/report/560752"
  ],
  "results": [
   560542,
@@ -626,34 +626,8 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
-   "summary": "Tatsuhiro Sakamoto's late header earned Coventry City a hard-fought 1-1 draw at Bournemouth as Marco Rose's side winless run stretched to five matches in all competitions.",
-   "link": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
-   "source": "Sky Sports",
-   "ts": "2026-12-19T17:00:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Coventry score late to earn first away point of season at Bournemouth",
-   "summary": "FREE TO WATCH: Highlights from Bournemouth's match against Coventry City in the Premier League.",
-   "link": "https://www.skysports.com/watch/video/13625792/bournemouth-1-1-coventry-premier-league-highlights",
-   "source": "Sky Sports",
-   "ts": "2026-12-19T17:15:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Lampard pleased with Coventry fightback",
-   "summary": "Coventry City manager Frank Lampard says he was pleased with his side's fightback as they snatched a late 1-1 draw against Bournemouth.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cv36g6rd8jwpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-19T17:38:21+00:00",
-   "quote": false
-  }
- ],
+ "queue": [],
  "slots_done": [
-  "2026-12-09-20",
   "2026-12-10-10",
   "2026-12-10-20",
   "2026-12-11-10",
@@ -672,7 +646,8 @@
   "2026-12-17-20",
   "2026-12-18-10",
   "2026-12-18-20",
-  "2026-12-19-10"
+  "2026-12-19-10",
+  "2026-12-19-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
@@ -715,7 +690,8 @@
   "Lampard 'really pleased' with Andrews' loan impact",
   "Sakamoto's late header earns Coventry crucial point at Bournemouth",
   "Coventry score late to earn first away point of season at Bournemouth",
-  "Lampard pleased with Coventry fightback"
+  "Lampard pleased with Coventry fightback",
+  "'I don't want to blame anyone' - Rose on late Bournemouth draw"
  ],
  "stats_done": [
   "2026-12-05",
