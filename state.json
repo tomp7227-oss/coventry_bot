@@ -1,12 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo#3",
-  "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo#6",
-  "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o#0",
-  "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o#2",
-  "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo#2",
-  "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go#3",
   "https://www.bbc.co.uk/news/articles/ckeq48p5v379o#3",
   "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo#9",
   "https://www.bbc.co.uk/sounds/play/p0pt9vpz#15",
@@ -599,7 +592,14 @@
   "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#8",
   "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#14",
   "https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
-  "https://www.skysports.com/football/news/11661/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion"
+  "https://www.skysports.com/football/news/11661/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
+  "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo#3",
+  "https://www.bbc.co.uk/sounds/play/p0ptztml#3",
+  "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo#3",
+  "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo#5",
+  "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo#14",
+  "https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596"
  ],
  "results": [
   560542,
@@ -746,7 +746,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "rubric_key": {
   "opponent": 560698
