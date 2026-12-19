@@ -1,6 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/videos/cmx29wgj087no#0",
   "https://www.bbc.co.uk/sport/videos/c539g8vkr497o#0",
   "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#0",
   "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo#0",
@@ -599,7 +598,8 @@
   "https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
   "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
   "https://www.skysports.com/watch/video/13625591/brentford-vs-newcastle-why-dango-outtara-goal-was-allowed-to-stand-after-var-check",
-  "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601"
+  "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
+  "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko#3"
  ],
  "results": [
   560542,
@@ -702,7 +702,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "stats_last": null,
  "rubric_last": {
