@@ -1,9 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/news/11661/13624071/jamie-ohara-reacts-to-viral-mask-celebrations-by-hull-citys-oli-mcburnie-and-matt-crooks",
-  "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo#2",
   "https://www.bbc.co.uk/sounds/play/p0pt7dsp#3",
   "https://www.skysports.com/football/news/11095/13621563/real-zaragoza-ibai-gomez-reviving-spains-sleeping-giant-20-managers-and-two-relegations-later-as-barcelona-await",
   "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo#0",
@@ -599,7 +595,11 @@
   "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
   "https://www.skysports.com/football/swansea-city-vs-preston-north-end/report/560758",
   "https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
-  "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600"
+  "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
+  "https://www.bbc.co.uk/iplayer/episode/m00361tx#14",
+  "https://www.skysports.com/football/birmingham-city-vs-west-ham-united/report/560750",
+  "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news"
  ],
  "results": [
   560542,
@@ -616,7 +616,8 @@
   560652,
   560668,
   560673,
-  560687
+  560687,
+  560698
  ],
  "previews": [
   560673,
