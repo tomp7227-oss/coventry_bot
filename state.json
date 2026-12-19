@@ -1,17 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#8",
-  "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo#8",
-  "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#8",
-  "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#8",
-  "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo#8",
-  "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo#8",
-  "https://www.bbc.co.uk/iplayer/episode/m0012wqp/last-christmas?at_mid=ktBlVWN3b2&at_campaign=Last_Christmas&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0012wqp&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Last_Christmas&at_bbc_team=BBC#10",
-  "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo#11",
-  "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o#11",
-  "https://www.bbc.co.uk/sport/football/articles/cm4gn8pneklxo#11",
-  "https://www.bbc.co.uk/bitesize/articles/z3p4g2p#13",
-  "https://www.bbc.co.uk/bitesize/articles/zbhcb7h#13",
   "https://www.bbc.co.uk/bitesize/articles/zyv846f#13",
   "https://www.bbc.co.uk/bitesize/articles/z84w9ty#13",
   "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no#14",
@@ -599,7 +587,19 @@
   "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o#2",
   "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o#6",
   "https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal",
-  "https://www.skysports.com/football/burnley-vs-stoke-city/report/560752"
+  "https://www.skysports.com/football/burnley-vs-stoke-city/report/560752",
+  "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#1",
+  "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo#2",
+  "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo#2",
+  "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo#6",
+  "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o#6",
+  "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o#14",
+  "https://www.skysports.com/watch/video/13625868/goal-c-gakpo-37-liverpool-1-0-tottenham-hotspur",
+  "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights",
+  "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.skysports.com/football/live-blog/11661/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.skysports.com/football/live-blog/11661/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
  ],
  "results": [
   560542,
@@ -626,7 +626,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Coventry latest: 'We showed another side of ourselves at Bournemouth' - Lampard",
+   "summary": "",
+   "link": "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "source": "Sky Sports",
+   "ts": "2026-12-19T18:00:00+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-10-10",
   "2026-12-10-20",
@@ -691,7 +700,8 @@
   "Sakamoto's late header earns Coventry crucial point at Bournemouth",
   "Coventry score late to earn first away point of season at Bournemouth",
   "Lampard pleased with Coventry fightback",
-  "'I don't want to blame anyone' - Rose on late Bournemouth draw"
+  "'I don't want to blame anyone' - Rose on late Bournemouth draw",
+  "Coventry latest: 'We showed another side of ourselves at Bournemouth' - Lampard"
  ],
  "stats_done": [
   "2026-12-05",
