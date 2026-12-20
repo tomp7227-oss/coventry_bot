@@ -1,9 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo#3",
-  "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o#5",
-  "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o#5",
-  "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo#14",
   "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o#14",
   "https://www.skysports.com/football/news/11661/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
   "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo#0",
@@ -599,7 +595,11 @@
   "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o#7",
   "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do#1",
   "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo#6"
+  "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo#6",
+  "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#6",
+  "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#9",
+  "https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo#15"
  ],
  "results": [
   560542,
@@ -626,26 +626,8 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Coventry latest: 'We showed another side of ourselves at Bournemouth' - Lampard",
-   "summary": "",
-   "link": "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "source": "Sky Sports",
-   "ts": "2026-12-19T18:00:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Coventry earn late point to extend Bournemouth's winless run",
-   "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-19T20:00:40+00:00",
-   "quote": false
-  }
- ],
+ "queue": [],
  "slots_done": [
-  "2026-12-10-10",
   "2026-12-10-20",
   "2026-12-11-10",
   "2026-12-11-20",
@@ -664,7 +646,8 @@
   "2026-12-18-10",
   "2026-12-18-20",
   "2026-12-19-10",
-  "2026-12-19-20"
+  "2026-12-19-20",
+  "2026-12-20-10"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
