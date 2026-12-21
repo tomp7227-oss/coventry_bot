@@ -1,12 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/news/articles/cj752qprx6k3o#0",
-  "https://www.bbc.co.uk/sport/football/videos/c6kg7zdg4n9yo#0",
-  "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#0",
-  "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no#1",
-  "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo#3",
   "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo#5",
   "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o#5",
   "https://www.skysports.com/football/news/11095/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
@@ -599,7 +592,14 @@
   "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo#2",
   "https://www.bbc.co.uk/sport/football/articles/cmlyylzw9ywjo#15",
   "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#16",
-  "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
+  "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+  "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o#2",
+  "https://www.bbc.co.uk/sounds/play/p0pv9prx#15",
+  "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+  "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
+  "https://www.skysports.com/football/live-blog/11661/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+  "https://www.skysports.com/football/news/11661/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson"
  ],
  "results": [
   560542,
@@ -628,7 +628,6 @@
  "init": true,
  "queue": [],
  "slots_done": [
-  "2026-12-11-10",
   "2026-12-11-20",
   "2026-12-12-10",
   "2026-12-12-20",
@@ -647,7 +646,8 @@
   "2026-12-19-10",
   "2026-12-19-20",
   "2026-12-20-10",
-  "2026-12-20-20"
+  "2026-12-20-20",
+  "2026-12-21-10"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
