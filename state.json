@@ -1,10 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do#3",
-  "https://www.skysports.com/football/news/11095/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-  "https://www.skysports.com/football/news/11661/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-  "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#0",
-  "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#0",
   "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o#1",
   "https://www.bbc.co.uk/sounds/play/m00361tt#1",
   "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#1",
@@ -599,7 +594,12 @@
   "https://www.bbc.co.uk/sport/football/videos/cmn0dzlj2r1no#0",
   "https://www.bbc.co.uk/sport/football/articles/c678299n1018o#0",
   "https://www.bbc.co.uk/sport/football/articles/c6y9741qgqggo#0",
-  "https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief"
+  "https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
+  "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o#2",
+  "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#9",
+  "https://www.bbc.co.uk/iplayer/episode/m0025gmy/the-making-of-do-they-know-its-christmas?at_mid=Ic6fsbnoVI&at_campaign=The_Making_of_Do_They_Know_Its_Christmas&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0025gmy&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Making_of_Do_They_Know_Its_Christmas&at_bbc_team=BBC#11"
  ],
  "results": [
   560542,
@@ -742,7 +742,8 @@
   "stadium_2025": "2026-12-16",
   "sky_blue_1962": "2026-12-17",
   "robins_era": "2026-12-18",
-  "highfield_road": "2026-12-20"
+  "highfield_road": "2026-12-20",
+  "efl_trophy_2017": "2026-12-21"
  },
  "history_done": [
   "2026-12-07",
@@ -758,7 +759,8 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "rubric_key": {
   "opponent": 560698
