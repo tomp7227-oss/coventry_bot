@@ -1,15 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c6n9r93dnr9do#0",
-  "https://www.bbc.co.uk/news/articles/cr3ele3n30l1o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#1",
-  "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo#3",
-  "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo#5",
-  "https://www.skysports.com/football/fleetwood-town-vs-everton/live/579049",
-  "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/live/577989",
-  "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#0",
-  "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o#1",
-  "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o#1",
   "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o#3",
   "https://www.bbc.co.uk/sport/football/articles/cjvg22q3g543o#5",
   "https://www.skysports.com/football/news/11095/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
@@ -599,7 +589,17 @@
   "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o#0",
   "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo#3",
   "https://www.bbc.co.uk/sport/football/videos/ckx22e43vdl7o#7",
-  "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest"
+  "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+  "https://www.bbc.co.uk/sport/football/videos/cme39v4w7ykqo#0",
+  "https://www.bbc.co.uk/news/articles/cm3eg1dw45lyo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o#2",
+  "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o#4",
+  "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po#4",
+  "https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
+  "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+  "https://www.skysports.com/football/news/11661/13626463/man-utd-transfers"
  ],
  "results": [
   560542,
@@ -711,12 +711,13 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "stats_last": null,
  "rubric_last": {
   "scorers": "2026-12-20",
-  "form": "2026-12-15",
+  "form": "2026-12-21",
   "calendar": "2026-12-17",
   "table": "2026-12-18",
   "opponent": "2026-12-16",
