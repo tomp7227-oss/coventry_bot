@@ -1,12 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#1",
-  "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o#1",
-  "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o#2",
-  "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#3",
-  "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo#3",
-  "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o#3",
-  "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo#3",
   "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#5",
   "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#5",
   "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo#6",
@@ -599,7 +592,14 @@
   "https://www.bbc.co.uk/iplayer/episodes/m0033hjn?at_mid=jQKGOajVA1&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC#11",
   "https://www.bbc.co.uk/iplayer/episode/m0035mky?at_mid=oPm8nUeBBY&at_campaign=Chris_Rea_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035mky&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Chris_Rea_at_the_BBC&at_bbc_team=BBC#11",
   "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+  "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.bbc.co.uk/sport/football/videos/cme33w93e41eo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo#2",
+  "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do#4",
+  "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+  "https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
+  "https://www.skysports.com/football/news/11661/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+  "https://www.skysports.com/football/news/11661/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league"
  ],
  "results": [
   560542,
@@ -626,7 +626,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Why this Coventry fan thinks his side will avoid relegation",
+   "summary": "Coventry fan Conna Chahal says the club will avoid Premier League relegation because of three factors",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cme33w93e41eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-22T13:53:41+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-12-20",
   "2026-12-13-10",
@@ -693,7 +702,8 @@
   "Lampard pleased with Coventry fightback",
   "'I don't want to blame anyone' - Rose on late Bournemouth draw",
   "Coventry latest: 'We showed another side of ourselves at Bournemouth' - Lampard",
-  "Coventry earn late point to extend Bournemouth's winless run"
+  "Coventry earn late point to extend Bournemouth's winless run",
+  "Why this Coventry fan thinks his side will avoid relegation"
  ],
  "stats_done": [
   "2026-12-05",
@@ -712,13 +722,14 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "stats_last": null,
  "rubric_last": {
   "scorers": "2026-12-20",
   "form": "2026-12-21",
-  "calendar": "2026-12-17",
+  "calendar": "2026-12-22",
   "table": "2026-12-18",
   "opponent": "2026-12-16",
   "fact": "2026-12-11"
