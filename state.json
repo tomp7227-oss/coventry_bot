@@ -626,18 +626,8 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Why this Coventry fan thinks his side will avoid relegation",
-   "summary": "Coventry fan Conna Chahal says the club will avoid Premier League relegation because of three factors",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cme33w93e41eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-22T13:53:41+00:00",
-   "quote": false
-  }
- ],
+ "queue": [],
  "slots_done": [
-  "2026-12-12-20",
   "2026-12-13-10",
   "2026-12-13-20",
   "2026-12-14-10",
@@ -656,7 +646,8 @@
   "2026-12-20-20",
   "2026-12-21-10",
   "2026-12-21-20",
-  "2026-12-22-10"
+  "2026-12-22-10",
+  "2026-12-22-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
