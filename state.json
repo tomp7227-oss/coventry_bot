@@ -1,10 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo#8",
-  "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo#8",
-  "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo#11",
-  "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o#11",
   "https://www.bbc.co.uk/sport/football/articles/cm4gn8pneklxo#11",
   "https://www.bbc.co.uk/bitesize/articles/z3p4g2p#13",
   "https://www.bbc.co.uk/bitesize/articles/zbhcb7h#13",
@@ -599,7 +594,12 @@
   "https://www.skysports.com/football/news/11661/13626464/sam-saunders-interview-djurgarden-head-coach-on-his-big-move-to-sweden-after-seven-years-coaching-at-brentford",
   "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo#1",
   "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo#3",
-  "https://www.bbc.co.uk/news/articles/ckz6qq6je168o#5"
+  "https://www.bbc.co.uk/news/articles/ckz6qq6je168o#5",
+  "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#0",
+  "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#1",
+  "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo#3",
+  "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo#5",
+  "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#14"
  ],
  "results": [
   560542,
@@ -766,7 +766,8 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "rubric_key": {
   "opponent": 560698
