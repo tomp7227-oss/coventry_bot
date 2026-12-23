@@ -1,17 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no#1",
-  "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o#2",
-  "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo#3",
-  "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo#3",
-  "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o#3",
-  "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o#3",
-  "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o#3",
-  "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#4",
   "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#4",
   "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#4",
   "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#6",
@@ -599,7 +587,19 @@
   "https://www.bbc.co.uk/sport/football/articles/cm4gn8pneklxo#11",
   "https://www.bbc.co.uk/bitesize/articles/z3p4g2p#13",
   "https://www.bbc.co.uk/bitesize/articles/zbhcb7h#13",
-  "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two"
+  "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+  "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o#1",
+  "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo#3",
+  "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo#5",
+  "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo#8",
+  "https://www.bbc.co.uk/bitesize/articles/zyv846f#13",
+  "https://www.bbc.co.uk/bitesize/articles/z84w9ty#13",
+  "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#14",
+  "https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
  ],
  "results": [
   560542,
@@ -715,7 +715,8 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "stats_last": null,
  "rubric_last": {
@@ -723,7 +724,7 @@
   "form": "2026-12-21",
   "calendar": "2026-12-22",
   "table": "2026-12-18",
-  "opponent": "2026-12-16",
+  "opponent": "2026-12-23",
   "fact": "2026-12-11"
  },
  "names": {
@@ -770,6 +771,6 @@
   "2026-12-23"
  ],
  "rubric_key": {
-  "opponent": 560698
+  "opponent": 560706
  }
 }
