@@ -1,12 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sounds/play/p0ptztml#5",
-  "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
-  "https://www.skysports.com/watch/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
-  "https://www.skysports.com/football/southampton-vs-blackburn-rovers/report/560757",
-  "https://www.bbc.co.uk/sport/football/videos/cm0jxj6j8zepo#0",
-  "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o#2",
-  "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o#6",
   "https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal",
   "https://www.skysports.com/football/burnley-vs-stoke-city/report/560752",
   "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o#0",
@@ -599,7 +592,14 @@
   "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o#3",
   "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko#3",
   "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo#5",
-  "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo#5"
+  "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo#5",
+  "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo#0",
+  "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#15",
+  "https://www.skysports.com/watch/video/13626836/watch-all-eight-braces-from-the-premier-league-this-weekend-a-joint-record-tally",
+  "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+  "https://www.skysports.com/football/news/11661/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+  "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results"
  ],
  "results": [
   560542,
@@ -626,18 +626,8 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Coventry City fans help save rival supporter's life",
-   "summary": "Football rivalries were forgotten as Sky Blues supporters helped the Bournemouth fans in distress.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx2240dg0kno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-23T06:26:51+00:00",
-   "quote": false
-  }
- ],
+ "queue": [],
  "slots_done": [
-  "2026-12-13-10",
   "2026-12-13-20",
   "2026-12-14-10",
   "2026-12-14-20",
@@ -656,7 +646,8 @@
   "2026-12-21-10",
   "2026-12-21-20",
   "2026-12-22-10",
-  "2026-12-22-20"
+  "2026-12-22-20",
+  "2026-12-23-10"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
