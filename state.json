@@ -1,13 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594",
-  "https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
-  "https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843",
-  "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o#2",
-  "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o#4",
-  "https://www.skysports.com/watch/video/13626132/goal-h-armstrong-75-nottm-forest-2-1-everton",
-  "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o#2",
-  "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo#2",
   "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o#2",
   "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o#4",
   "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o#4",
@@ -599,7 +591,15 @@
   "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#5",
   "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
   "https://www.skysports.com/football/news/11661/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
-  "https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+  "https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o#1",
+  "https://www.bbc.co.uk/news/articles/cx988e1vrjreo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o#5",
+  "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o#5",
+  "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#8",
+  "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC#10"
  ],
  "results": [
   560542,
@@ -626,7 +626,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+   "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-24T13:56:24+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-14-20",
   "2026-12-15-10",
@@ -696,7 +705,8 @@
   "Coventry earn late point to extend Bournemouth's winless run",
   "Why this Coventry fan thinks his side will avoid relegation",
   "Coventry City fans help save rival supporter's life",
-  "Coventry latest: Lampard ready for Chelsea reunion"
+  "Coventry latest: Lampard ready for Chelsea reunion",
+  "Sutton's predictions v Everything Everything drummer Michael Spearman"
  ],
  "stats_done": [
   "2026-12-05",
@@ -717,14 +727,15 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "stats_last": null,
  "rubric_last": {
   "scorers": "2026-12-20",
   "form": "2026-12-21",
   "calendar": "2026-12-22",
-  "table": "2026-12-18",
+  "table": "2026-12-24",
   "opponent": "2026-12-23",
   "fact": "2026-12-11"
  },
