@@ -626,18 +626,8 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
-   "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-24T13:56:24+00:00",
-   "quote": false
-  }
- ],
+ "queue": [],
  "slots_done": [
-  "2026-12-14-20",
   "2026-12-15-10",
   "2026-12-15-20",
   "2026-12-16-10",
@@ -656,7 +646,8 @@
   "2026-12-22-20",
   "2026-12-23-10",
   "2026-12-23-20",
-  "2026-12-24-10"
+  "2026-12-24-10",
+  "2026-12-24-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
