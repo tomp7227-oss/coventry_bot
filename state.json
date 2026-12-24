@@ -1,13 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no#2",
-  "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo#4",
-  "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o#6",
-  "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o#1",
-  "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo#15",
-  "https://www.bbc.co.uk/iplayer/episode/m0035znn#1",
-  "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo#1",
-  "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o#2",
   "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#6",
   "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#6",
   "https://www.bbc.co.uk/sounds/play/p0pv6fxx#15",
@@ -599,7 +591,15 @@
   "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#3",
   "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o#5",
   "https://www.skysports.com/football/news/11095/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
-  "https://www.skysports.com/football/news/11661/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026"
+  "https://www.skysports.com/football/news/11661/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+  "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o#0",
+  "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo#1",
+  "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o#1",
+  "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o#5",
+  "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#5",
+  "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo#8"
  ],
  "results": [
   560542,
@@ -628,7 +628,6 @@
  "init": true,
  "queue": [],
  "slots_done": [
-  "2026-12-14-10",
   "2026-12-14-20",
   "2026-12-15-10",
   "2026-12-15-20",
@@ -647,7 +646,8 @@
   "2026-12-22-10",
   "2026-12-22-20",
   "2026-12-23-10",
-  "2026-12-23-20"
+  "2026-12-23-20",
+  "2026-12-24-10"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
