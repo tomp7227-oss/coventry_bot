@@ -700,7 +700,6 @@
   "Sutton's predictions v Everything Everything drummer Michael Spearman"
  ],
  "stats_done": [
-  "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
@@ -719,7 +718,8 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "stats_last": null,
  "rubric_last": {
@@ -728,14 +728,14 @@
   "calendar": "2026-12-22",
   "table": "2026-12-24",
   "opponent": "2026-12-23",
-  "fact": "2026-12-11"
+  "fact": "2026-12-25"
  },
  "names": {
   "Jack Rudoni": "Рудони",
   "Brandon Thomas-Asante": "Томас-Асанте",
   "Tatsuhiro Sakamoto": "Сакамото"
  },
- "fact_kind": "avg",
+ "fact_kind": "half",
  "quote_last": null,
  "lineups": [],
  "history_used": {
