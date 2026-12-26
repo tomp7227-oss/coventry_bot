@@ -1,9 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do#2",
-  "https://www.bbc.co.uk/sounds/play/p0pvhhhd#4",
-  "https://www.bbc.co.uk/sounds/play/p0pvh2t7#6",
-  "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o#0",
   "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#0",
   "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo#2",
   "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo#2",
@@ -599,7 +595,11 @@
   "https://www.skysports.com/football/news/11661/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
   "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "https://www.skysports.com/football/live-blog/11661/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+  "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo#5",
+  "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo#6",
+  "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612"
  ],
  "results": [
   560542,
@@ -629,7 +629,6 @@
  "init": true,
  "queue": [],
  "slots_done": [
-  "2026-12-16-20",
   "2026-12-17-10",
   "2026-12-17-20",
   "2026-12-18-10",
@@ -648,7 +647,8 @@
   "2026-12-24-20",
   "2026-12-25-10",
   "2026-12-25-20",
-  "2026-12-26-10"
+  "2026-12-26-10",
+  "2026-12-26-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
