@@ -1,19 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o#0",
-  "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o#3",
-  "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo#4",
-  "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo#6",
-  "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo#7",
-  "https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
-  "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o#2",
-  "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o#6",
-  "https://www.skysports.com/watch/video/13626525/jamie-carragher-manchester-united-next-two-games-are-massive",
-  "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro#2",
-  "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo#2",
-  "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o#4",
-  "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o#4",
-  "https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598",
   "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do#0",
   "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo#2",
   "https://www.bbc.co.uk/iplayer/episode/m0035lxg#4",
@@ -599,7 +585,21 @@
   "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
   "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
   "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
-  "https://www.skysports.com/football/celtic-vs-motherwell/live/558447"
+  "https://www.skysports.com/football/celtic-vs-motherwell/live/558447",
+  "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o#1",
+  "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo#1",
+  "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o#3",
+  "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo#3",
+  "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o#5",
+  "https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o#5",
+  "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko#9",
+  "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo#9",
+  "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#9",
+  "https://www.bbc.co.uk/sport/football/articles/cy7j72nvzmzo#9",
+  "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o#9",
+  "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o#9",
+  "https://www.bbc.co.uk/sport/football/articles/cp3rl709p7xo#9"
  ],
  "results": [
   560542,
@@ -622,7 +622,8 @@
  "previews": [
   560673,
   560687,
-  560698
+  560698,
+  560706
  ],
  "team_id": 1076,
  "init": true,
@@ -701,7 +702,6 @@
   "Lampard offers Alonso backing ahead of Chelsea reunion"
  ],
  "stats_done": [
-  "2026-12-06",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
@@ -720,13 +720,14 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "stats_last": null,
  "rubric_last": {
   "scorers": "2026-12-20",
   "form": "2026-12-21",
-  "calendar": "2026-12-22",
+  "calendar": "2026-12-26",
   "table": "2026-12-24",
   "opponent": "2026-12-23",
   "fact": "2026-12-25"
