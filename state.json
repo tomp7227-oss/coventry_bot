@@ -1,10 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo#4",
-  "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o#7",
-  "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo#15",
-  "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "https://www.bbc.co.uk/sport/football/videos/cmn0dzlj2r1no#0",
   "https://www.bbc.co.uk/sport/football/articles/c678299n1018o#0",
   "https://www.bbc.co.uk/sport/football/articles/c6y9741qgqggo#0",
   "https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
@@ -599,7 +594,12 @@
   "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o#0",
   "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
   "https://www.bbc.co.uk/news/articles/cj752qprx6k3o#0",
-  "https://www.bbc.co.uk/sport/football/videos/c6kg7zdg4n9yo#0"
+  "https://www.bbc.co.uk/sport/football/videos/c6kg7zdg4n9yo#0",
+  "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#2",
+  "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#4",
+  "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+  "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
+  "https://www.skysports.com/football/news/11095/13618815/jack-moylan-cardiff-city-forwards-rise-from-irish-league-to-championship-star"
  ],
  "results": [
   560542,
@@ -774,7 +774,8 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "rubric_key": {
   "opponent": 560706
