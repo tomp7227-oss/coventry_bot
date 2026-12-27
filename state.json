@@ -1,13 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo#5",
-  "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo#0",
-  "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#15",
-  "https://www.skysports.com/watch/video/13626836/watch-all-eight-braces-from-the-premier-league-this-weekend-a-joint-record-tally",
-  "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-  "https://www.skysports.com/football/news/11661/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
-  "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11661/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
   "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o#14",
   "https://www.bbc.co.uk/sounds/play/p0pvrvgl#14",
   "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#0",
@@ -599,7 +591,15 @@
   "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
   "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo#2",
   "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#16",
-  "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
+  "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+  "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo#0",
+  "https://www.bbc.co.uk/sport/football/videos/cr3wwp8v9nd0o#0",
+  "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo#2",
+  "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo#6",
+  "https://www.bbc.co.uk/sounds/play/p0pwb7xc#16",
+  "https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights",
+  "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -668,6 +668,22 @@
    "source": "Sky Sports",
    "ts": "2026-12-27T16:00:00+00:00",
    "quote": false
+  },
+  {
+   "title": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
+   "summary": "Chelsea head coach Xabi Alonso reacts following his side's much needed win away at Coventry to close the gap on the top four.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-27T16:45:56+00:00",
+   "quote": true
+  },
+  {
+   "title": "Frank Lampard post-match interview - Coventry v Chelsea",
+   "summary": "Frank Lampard post match reaction to his side loss against Chelsea leaving the just above the relegation zone ahead of the new year.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr3wwp8v9nd0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-27T16:45:54+00:00",
+   "quote": true
   }
  ],
  "slots_done": [
@@ -746,7 +762,9 @@
   "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
   "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
   "Joao Pedro and Palmer combine for Chelsea's second",
-  "Joao Pedro hat-trick guides Chelsea to win at Coventry"
+  "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+  "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
+  "Frank Lampard post-match interview - Coventry v Chelsea"
  ],
  "stats_done": [
   "2026-12-08",
