@@ -1,9 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/news/11095/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
-  "https://www.skysports.com/football/news/11661/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
-  "https://www.bbc.co.uk/news/articles/cmx2240dg0kno#0",
-  "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o#0",
   "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo#0",
   "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o#1",
   "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#1",
@@ -599,7 +595,11 @@
   "https://www.bbc.co.uk/sport/videos/cmx29wgj087no#0",
   "https://www.bbc.co.uk/sport/videos/c539g8vkr497o#0",
   "https://www.skysports.com/watch/video/13627836/hearts-vs-hibernian-jordi-altena-curls-sensational-free-kick-to-break-derby-deadlock",
-  "https://www.skysports.com/watch/video/13627831/hearts-vs-hibernian-penalty-drama-var-intervenes-but-hearts-fail-to-capitalise"
+  "https://www.skysports.com/watch/video/13627831/hearts-vs-hibernian-penalty-drama-var-intervenes-but-hearts-fail-to-capitalise",
+  "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
+  "https://www.skysports.com/football/hearts-vs-hibernian/report/558450",
+  "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+  "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -634,6 +634,14 @@
    "link": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
    "source": "Sky Sports",
    "ts": "2026-12-27T12:00:00+00:00",
+   "quote": false
+  },
+  {
+   "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
+   "summary": "Joao Pedro scores early on to silence the home crowd and give Chelsea a 1-0 lead.",
+   "link": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
+   "source": "Sky Sports",
+   "ts": "2026-12-27T14:12:00+00:00",
    "quote": false
   }
  ],
@@ -709,10 +717,10 @@
   "Coventry latest: Lampard ready for Chelsea reunion",
   "Sutton's predictions v Everything Everything drummer Michael Spearman",
   "Lampard offers Alonso backing ahead of Chelsea reunion",
-  "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!"
+  "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
+  "Joao Pedro opens scoring after Chelsea carve through Coventry defence"
  ],
  "stats_done": [
-  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
@@ -731,7 +739,8 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "stats_last": null,
  "rubric_last": {
@@ -739,7 +748,7 @@
   "form": "2026-12-21",
   "calendar": "2026-12-26",
   "table": "2026-12-24",
-  "opponent": "2026-12-23",
+  "opponent": "2026-12-27",
   "fact": "2026-12-25"
  },
  "names": {
@@ -789,6 +798,6 @@
   "2026-12-27"
  ],
  "rubric_key": {
-  "opponent": 560706
+  "opponent": 560713
  }
 }
