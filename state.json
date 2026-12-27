@@ -1,10 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o#3",
-  "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o#5",
-  "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC#10",
-  "https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&at_campaign=Love_Naturally&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033h1s&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Love_Naturally&at_bbc_team=BBC#10",
-  "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
   "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
   "https://www.skysports.com/football/news/11095/13626464/sam-saunders-interview-djurgarden-head-coach-on-his-big-move-to-sweden-after-seven-years-coaching-at-brentford",
   "https://www.skysports.com/football/news/11661/13626464/sam-saunders-interview-djurgarden-head-coach-on-his-big-move-to-sweden-after-seven-years-coaching-at-brentford",
@@ -599,7 +594,12 @@
   "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo#0",
   "https://www.skysports.com/watch/video/13627896/booked-b-fernandes-man-utd-0-0-nottm-forest",
   "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
-  "https://www.bbc.co.uk/sport/football/videos/cmn001qd4xrjo#0"
+  "https://www.bbc.co.uk/sport/football/videos/cmn001qd4xrjo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo#4",
+  "https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest",
+  "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+  "https://www.skysports.com/football/news/11661/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution"
  ],
  "results": [
   560542,
@@ -678,24 +678,15 @@
    "quote": true
   },
   {
-   "title": "Frank Lampard post-match interview - Coventry v Chelsea",
-   "summary": "Frank Lampard post match reaction to his side loss against Chelsea leaving the just above the relegation zone ahead of the new year.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cr3wwp8v9nd0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-27T16:45:54+00:00",
-   "quote": true
-  },
-  {
-   "title": "Coventry fan disappointed by atmosphere during Chelsea defeat",
-   "summary": "Coventry fan Conna Chahal has stressed the need for the Sky Blues faithful to get behind the players after seeing his team lose 3-1 to Chelsea",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmn001qd4xrjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-27T17:28:03+00:00",
+   "title": "Alonso says Joao Pedro among world's best strikers and gives injury update",
+   "summary": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
+   "link": "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+   "source": "Sky Sports",
+   "ts": "2026-12-27T17:13:00+00:00",
    "quote": true
   }
  ],
  "slots_done": [
-  "2026-12-17-20",
   "2026-12-18-10",
   "2026-12-18-20",
   "2026-12-19-10",
@@ -714,7 +705,8 @@
   "2026-12-25-20",
   "2026-12-26-10",
   "2026-12-26-20",
-  "2026-12-27-10"
+  "2026-12-27-10",
+  "2026-12-27-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
@@ -773,7 +765,8 @@
   "Joao Pedro hat-trick guides Chelsea to win at Coventry",
   "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
   "Frank Lampard post-match interview - Coventry v Chelsea",
-  "Coventry fan disappointed by atmosphere during Chelsea defeat"
+  "Coventry fan disappointed by atmosphere during Chelsea defeat",
+  "Alonso says Joao Pedro among world's best strikers and gives injury update"
  ],
  "stats_done": [
   "2026-12-08",
@@ -812,7 +805,7 @@
   "Tatsuhiro Sakamoto": "Сакамото"
  },
  "fact_kind": "half",
- "quote_last": null,
+ "quote_last": "2026-12-27",
  "lineups": [],
  "history_used": {
   "top_flight_era": "2026-12-07",
