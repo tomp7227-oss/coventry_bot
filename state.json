@@ -1,19 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo#5",
-  "https://www.bbc.co.uk/sport/videos/cmx29wgj087no#0",
-  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o#1",
-  "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo#3",
-  "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo#5",
-  "https://www.bbc.co.uk/sport/videos/c539g8vkr497o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo#1",
-  "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo#3",
-  "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o#3",
-  "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo#5",
   "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o#5",
   "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o#8",
   "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -599,7 +585,21 @@
   "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo#1",
   "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo#16",
   "https://www.skysports.com/football/hearts-vs-hibernian/live/558450",
-  "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o#4"
+  "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o#4",
+  "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o#0",
+  "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo#1",
+  "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo#1",
+  "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo#1",
+  "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno#1",
+  "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o#1",
+  "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo#1",
+  "https://www.bbc.co.uk/sport/football/videos/c68x077789pro#1",
+  "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo#2",
+  "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
+  "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -627,7 +627,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
+   "summary": "",
+   "link": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
+   "source": "Sky Sports",
+   "ts": "2026-12-27T12:00:00+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-17-20",
   "2026-12-18-10",
@@ -699,7 +708,8 @@
   "Coventry City fans help save rival supporter's life",
   "Coventry latest: Lampard ready for Chelsea reunion",
   "Sutton's predictions v Everything Everything drummer Michael Spearman",
-  "Lampard offers Alonso backing ahead of Chelsea reunion"
+  "Lampard offers Alonso backing ahead of Chelsea reunion",
+  "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!"
  ],
  "stats_done": [
   "2026-12-07",
