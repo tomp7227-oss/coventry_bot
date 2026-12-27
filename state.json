@@ -1,6 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#1",
   "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o#3",
   "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o#5",
   "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC#10",
@@ -599,7 +598,8 @@
   "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo#0",
   "https://www.skysports.com/watch/video/13627896/booked-b-fernandes-man-utd-0-0-nottm-forest",
-  "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606"
+  "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
+  "https://www.bbc.co.uk/sport/football/videos/cmn001qd4xrjo#0"
  ],
  "results": [
   560542,
@@ -684,6 +684,14 @@
    "source": "BBC Sport",
    "ts": "2026-12-27T16:45:54+00:00",
    "quote": true
+  },
+  {
+   "title": "Coventry fan disappointed by atmosphere during Chelsea defeat",
+   "summary": "Coventry fan Conna Chahal has stressed the need for the Sky Blues faithful to get behind the players after seeing his team lose 3-1 to Chelsea",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmn001qd4xrjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-27T17:28:03+00:00",
+   "quote": true
   }
  ],
  "slots_done": [
@@ -764,7 +772,8 @@
   "Joao Pedro and Palmer combine for Chelsea's second",
   "Joao Pedro hat-trick guides Chelsea to win at Coventry",
   "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
-  "Frank Lampard post-match interview - Coventry v Chelsea"
+  "Frank Lampard post-match interview - Coventry v Chelsea",
+  "Coventry fan disappointed by atmosphere during Chelsea defeat"
  ],
  "stats_done": [
   "2026-12-08",
