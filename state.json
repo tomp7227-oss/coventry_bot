@@ -1,8 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o#3",
-  "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko#3",
-  "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo#5",
   "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo#5",
   "https://www.bbc.co.uk/sport/football/videos/c65y1j3x0p5vo#0",
   "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#15",
@@ -599,7 +596,10 @@
   "https://www.bbc.co.uk/news/articles/cmx2240dg0kno#0",
   "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
   "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
-  "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea"
+  "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
+  "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo#2",
+  "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#16",
+  "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
  ],
  "results": [
   560542,
@@ -659,6 +659,14 @@
    "link": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
    "source": "Sky Sports",
    "ts": "2026-12-27T15:21:00+00:00",
+   "quote": false
+  },
+  {
+   "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+   "summary": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+   "link": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+   "source": "Sky Sports",
+   "ts": "2026-12-27T16:00:00+00:00",
    "quote": false
   }
  ],
@@ -737,7 +745,8 @@
   "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
   "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
   "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
-  "Joao Pedro and Palmer combine for Chelsea's second"
+  "Joao Pedro and Palmer combine for Chelsea's second",
+  "Joao Pedro hat-trick guides Chelsea to win at Coventry"
  ],
  "stats_done": [
   "2026-12-08",
