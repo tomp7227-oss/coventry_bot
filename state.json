@@ -1,7 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#1",
-  "https://www.bbc.co.uk/news/articles/ck0jjwgley8do#1",
   "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o#3",
   "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko#3",
   "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo#5",
@@ -599,7 +597,9 @@
   "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
   "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "https://www.bbc.co.uk/news/articles/cmx2240dg0kno#0",
-  "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611"
+  "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
+  "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
+  "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea"
  ],
  "results": [
   560542,
@@ -617,7 +617,8 @@
   560668,
   560673,
   560687,
-  560698
+  560698,
+  560706
  ],
  "previews": [
   560673,
@@ -642,6 +643,22 @@
    "link": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
    "source": "Sky Sports",
    "ts": "2026-12-27T14:12:00+00:00",
+   "quote": false
+  },
+  {
+   "title": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
+   "summary": "Chelsea forward Joao Pedro completes his hat-trick against Coventry after being put through by Morgan Rogers.",
+   "link": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
+   "source": "Sky Sports",
+   "ts": "2026-12-27T15:23:00+00:00",
+   "quote": false
+  },
+  {
+   "title": "Joao Pedro and Palmer combine for Chelsea's second",
+   "summary": "Joao Pedro gets on the end of a flowing Chelsea move orchestrated by Cole Palmer to score his second at Coventry.",
+   "link": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
+   "source": "Sky Sports",
+   "ts": "2026-12-27T15:21:00+00:00",
    "quote": false
   }
  ],
@@ -718,7 +735,9 @@
   "Sutton's predictions v Everything Everything drummer Michael Spearman",
   "Lampard offers Alonso backing ahead of Chelsea reunion",
   "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
-  "Joao Pedro opens scoring after Chelsea carve through Coventry defence"
+  "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
+  "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
+  "Joao Pedro and Palmer combine for Chelsea's second"
  ],
  "stats_done": [
   "2026-12-08",
