@@ -1,22 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/news/11095/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
-  "https://www.skysports.com/football/news/11095/13621882/quique-sanchez-flores-interview-alaves-coach-on-man-management-tactics-passion-and-jorge-valdanos-influence",
-  "https://www.skysports.com/football/news/11661/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
-  "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#0",
-  "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o#1",
-  "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#3",
-  "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo#5",
-  "https://www.skysports.com/football/news/11095/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-  "https://www.skysports.com/football/news/11661/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-  "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#0",
-  "https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o#0",
-  "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo#0",
-  "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o#1",
-  "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro#1",
-  "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo#3",
-  "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo#3",
-  "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o#3",
   "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#5",
   "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo#5",
   "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo#5",
@@ -599,7 +582,24 @@
   "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo#2",
   "https://www.skysports.com/watch/video/13628048/ref-watch-should-kai-havertz-goal-vs-crystal-palace-have-been-disallowed-for-handball",
   "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
-  "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+  "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#0",
+  "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko#0",
+  "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o#0",
+  "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro#0",
+  "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno#1",
+  "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo#1",
+  "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo#1",
+  "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo#1",
+  "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o#1",
+  "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo#2",
+  "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#4",
+  "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo#6",
+  "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
+  "https://www.skysports.com/football/news/11095/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells",
+  "https://www.skysports.com/football/news/11661/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player"
  ],
  "results": [
   560542,
@@ -722,7 +722,6 @@
   "McNulty's Premier League half-term report: How have teams fared so far?"
  ],
  "stats_done": [
-  "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
@@ -741,11 +740,12 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "stats_last": null,
  "rubric_last": {
-  "scorers": "2026-12-20",
+  "scorers": "2026-12-28",
   "form": "2026-12-21",
   "calendar": "2026-12-26",
   "table": "2026-12-24",
