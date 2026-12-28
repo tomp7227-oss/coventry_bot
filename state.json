@@ -1,11 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
-  "https://www.skysports.com/football/news/11661/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
-  "https://www.skysports.com/football/news/11661/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
-  "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo#1",
-  "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#3",
   "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#5",
   "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o#14",
   "https://www.skysports.com/football/news/11095/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
@@ -599,7 +593,13 @@
   "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
   "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#2",
   "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo#4",
-  "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#17"
+  "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#17",
+  "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo#2",
+  "https://www.skysports.com/watch/video/13628048/ref-watch-should-kai-havertz-goal-vs-crystal-palace-have-been-disallowed-for-handball"
  ],
  "results": [
   560542,
@@ -628,7 +628,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+   "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2026-12-28T12:02:20+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-18-20",
   "2026-12-19-10",
@@ -709,7 +718,8 @@
   "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
   "Frank Lampard post-match interview - Coventry v Chelsea",
   "Coventry fan disappointed by atmosphere during Chelsea defeat",
-  "Alonso says Joao Pedro among world's best strikers and gives injury update"
+  "Alonso says Joao Pedro among world's best strikers and gives injury update",
+  "McNulty's Premier League half-term report: How have teams fared so far?"
  ],
  "stats_done": [
   "2026-12-08",
