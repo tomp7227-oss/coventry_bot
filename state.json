@@ -628,66 +628,8 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
-   "summary": "",
-   "link": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
-   "source": "Sky Sports",
-   "ts": "2026-12-27T12:00:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
-   "summary": "Joao Pedro scores early on to silence the home crowd and give Chelsea a 1-0 lead.",
-   "link": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
-   "source": "Sky Sports",
-   "ts": "2026-12-27T14:12:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
-   "summary": "Chelsea forward Joao Pedro completes his hat-trick against Coventry after being put through by Morgan Rogers.",
-   "link": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
-   "source": "Sky Sports",
-   "ts": "2026-12-27T15:23:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Joao Pedro and Palmer combine for Chelsea's second",
-   "summary": "Joao Pedro gets on the end of a flowing Chelsea move orchestrated by Cole Palmer to score his second at Coventry.",
-   "link": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
-   "source": "Sky Sports",
-   "ts": "2026-12-27T15:21:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
-   "summary": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
-   "link": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
-   "source": "Sky Sports",
-   "ts": "2026-12-27T16:00:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
-   "summary": "Chelsea head coach Xabi Alonso reacts following his side's much needed win away at Coventry to close the gap on the top four.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2026-12-27T16:45:56+00:00",
-   "quote": true
-  },
-  {
-   "title": "Alonso says Joao Pedro among world's best strikers and gives injury update",
-   "summary": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
-   "link": "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
-   "source": "Sky Sports",
-   "ts": "2026-12-27T17:13:00+00:00",
-   "quote": true
-  }
- ],
+ "queue": [],
  "slots_done": [
-  "2026-12-18-10",
   "2026-12-18-20",
   "2026-12-19-10",
   "2026-12-19-20",
@@ -706,7 +648,8 @@
   "2026-12-26-10",
   "2026-12-26-20",
   "2026-12-27-10",
-  "2026-12-27-20"
+  "2026-12-27-20",
+  "2026-12-28-10"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
