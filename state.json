@@ -1,16 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo#4",
-  "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo#4",
-  "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o#4",
-  "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o#4",
-  "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo#6",
-  "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o#6",
-  "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o#6",
-  "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o#6",
-  "https://www.bbc.co.uk/sport/football/articles/cqx2wzmpey9no#0",
-  "https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-  "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live#16",
   "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no#0",
   "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo#0",
   "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o#0",
@@ -599,7 +588,18 @@
   "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o#3",
   "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro#5",
   "https://www.skysports.com/football/news/11095/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
-  "https://www.skysports.com/football/news/11661/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview"
+  "https://www.skysports.com/football/news/11661/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+  "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do#2",
+  "https://www.bbc.co.uk/sport/football/articles/c3j448758708o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o#3",
+  "https://www.bbc.co.uk/sport/football/articles/ckpqqlqw2glgo#5",
+  "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko#5",
+  "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no#16",
+  "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+  "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -714,7 +714,6 @@
   "Sutton's predictions v superstar DJ Paul Oakenfold"
  ],
  "stats_done": [
-  "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
@@ -733,12 +732,13 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "stats_last": null,
  "rubric_last": {
   "scorers": "2026-12-28",
-  "form": "2026-12-21",
+  "form": "2026-12-29",
   "calendar": "2026-12-26",
   "table": "2026-12-24",
   "opponent": "2026-12-27",
