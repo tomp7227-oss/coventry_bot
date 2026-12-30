@@ -1,21 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/news/11661/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-  "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo#0",
-  "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o#1",
-  "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o#3",
-  "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo#3",
-  "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o#7",
-  "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o#7",
-  "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no#6",
-  "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo#9",
-  "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
-  "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo#2",
-  "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o#16",
-  "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o#17",
   "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
   "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo#1",
   "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo#16",
@@ -599,7 +583,23 @@
   "https://www.skysports.com/watch/video/13628681/goal-m-rashford-2-manchester-utd-1-0-sunderland",
   "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o#0",
   "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o#2"
+  "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o#1",
+  "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo#3",
+  "https://www.skysports.com/watch/video/13628707/off-t-mings-40-aston-villa-2-0-liverpool",
+  "https://www.skysports.com/watch/video/13628731/fulham-1-2-arsenal-premier-league-highlights",
+  "https://www.skysports.com/watch/video/13628723/man-utd-2-0-sunderland-premier-league-highlights",
+  "https://www.skysports.com/football/manchester-united-vs-sunderland/report/559621",
+  "https://www.skysports.com/football/fulham-vs-arsenal/report/559618",
+  "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/report/559622",
+  "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615",
+  "https://www.skysports.com/football/crystal-palace-vs-bournemouth/report/559616"
  ],
  "results": [
   560542,
@@ -618,7 +618,8 @@
   560673,
   560687,
   560698,
-  560706
+  560706,
+  560713
  ],
  "previews": [
   560673,
@@ -636,6 +637,14 @@
    "link": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "ts": "2026-12-30T12:18:13+00:00",
+   "quote": false
+  },
+  {
+   "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
+   "summary": "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
+   "link": "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615",
+   "source": "Sky Sports",
+   "ts": "2026-12-30T21:30:00+00:00",
    "quote": false
   }
  ],
@@ -723,7 +732,8 @@
   "McNulty's Premier League half-term report: How have teams fared so far?",
   "Sutton's predictions v superstar DJ Paul Oakenfold",
   "Quiz: How well do you remember the Championship in 2026?",
-  "Coventry vs Brentford team news LIVE!"
+  "Coventry vs Brentford team news LIVE!",
+  "Thiago plays key role as Brentford overcome 10-man Coventry"
  ],
  "stats_done": [
   "2026-12-11",
