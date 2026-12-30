@@ -1,6 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko#10",
   "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo#10",
   "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#10",
   "https://www.bbc.co.uk/sport/football/articles/cy7j72nvzmzo#10",
@@ -599,7 +598,8 @@
   "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o#0",
   "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo#1",
   "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo#8",
-  "https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo#15"
+  "https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo#15",
+  "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC#11"
  ],
  "results": [
   560542,
@@ -725,7 +725,6 @@
   "Quiz: How well do you remember the Championship in 2026?"
  ],
  "stats_done": [
-  "2026-12-10",
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
@@ -744,7 +743,8 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "stats_last": null,
  "rubric_last": {
