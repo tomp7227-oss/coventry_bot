@@ -1,12 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/watch/video/13627732/gianluigi-donnarumma-throws-straight-to-jacob-murphy-for-newcastle-goal",
-  "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-  "https://www.skysports.com/watch/video/13627720/jamie-redknapp-analyses-hulls-controversial-equaliser-after-joe-gomez-told-to-leave-pitch",
-  "https://www.skysports.com/football/news/11661/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-  "https://www.skysports.com/football/news/11661/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-  "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo#0",
-  "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
   "https://www.skysports.com/football/news/11661/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
   "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo#0",
   "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo#1",
@@ -599,7 +592,14 @@
   "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o#0",
   "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o#3",
   "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo#4",
-  "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o#5"
+  "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o#5",
+  "https://www.bbc.co.uk/sport/football/videos/cme33w93e41eo#0",
+  "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno#0",
+  "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+  "https://www.skysports.com/football/news/11661/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+  "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+  "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.skysports.com/football/live-blog/11661/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
  ],
  "results": [
   560542,
@@ -631,7 +631,6 @@
  "init": true,
  "queue": [],
  "slots_done": [
-  "2026-12-20-10",
   "2026-12-20-20",
   "2026-12-21-10",
   "2026-12-21-20",
@@ -650,7 +649,8 @@
   "2026-12-28-10",
   "2026-12-28-20",
   "2026-12-29-10",
-  "2026-12-29-20"
+  "2026-12-29-20",
+  "2026-12-30-10"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
