@@ -1,9 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/live-blog/11661/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
-  "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo#1",
-  "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#2",
-  "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko#17",
   "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
   "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
   "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#2",
@@ -599,7 +595,11 @@
   "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego#4",
   "https://www.skysports.com/football/news/11095/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit",
   "https://www.skysports.com/watch/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident",
-  "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+  "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o#9",
+  "https://www.bbc.co.uk/sport/articles/cxddd927jg13o#16",
+  "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions"
  ],
  "results": [
   560542,
@@ -796,7 +796,6 @@
   "playoff_2018": "2026-12-22"
  },
  "history_done": [
-  "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
@@ -815,7 +814,8 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "rubric_key": {
   "opponent": 560713
