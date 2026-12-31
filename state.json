@@ -1,9 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo#1",
-  "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo#1",
-  "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo#2",
   "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#4",
   "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo#6",
   "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
@@ -599,7 +595,11 @@
   "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o#16",
   "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
   "https://www.skysports.com/football/news/11661/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-  "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+  "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o#0",
+  "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo#2",
+  "https://www.skysports.com/football/news/11095/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+  "https://www.skysports.com/football/news/11661/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029"
  ],
  "results": [
   560542,
@@ -741,7 +741,6 @@
   "Coventry fan 'baffled' by refereeing in defeat to Brentford"
  ],
  "stats_done": [
-  "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
@@ -760,11 +759,12 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "stats_last": null,
  "rubric_last": {
-  "scorers": "2026-12-28",
+  "scorers": "2026-12-31",
   "form": "2026-12-29",
   "calendar": "2026-12-26",
   "table": "2026-12-24",
