@@ -1,10 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/news/11095/13623781/christmas-and-new-year-football-live-on-sky-sports-premier-league-plus-all-108-efl-matches-from-three-festive-rounds",
-  "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo#2",
-  "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o#3",
-  "https://www.bbc.co.uk/sport/football/articles/ckpqqlqw2glgo#3",
   "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo#5",
   "https://www.bbc.co.uk/sport/football/articles/ckpqqlqw2glgo#16",
   "https://www.bbc.co.uk/sounds/play/p0pwhpmk#16",
@@ -599,7 +594,12 @@
   "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o#3",
   "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo#3",
   "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o#4",
-  "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo#8"
+  "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo#8",
+  "https://www.bbc.co.uk/sport/football/videos/cwddd2977jnpo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o#3",
+  "https://www.skysports.com/watch/video/13629076/millwall-open-scoring-with-stunner-against-wolves"
  ],
  "results": [
   560542,
@@ -630,7 +630,16 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [],
+ "queue": [
+  {
+   "title": "Who is getting relegated from the Premier League?",
+   "summary": "Ian Dennis gives his three clubs that he believes are most at risk of relegation from the Premier League.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwddd2977jnpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2027-01-01T13:24:03+00:00",
+   "quote": false
+  }
+ ],
  "slots_done": [
   "2026-12-22-20",
   "2026-12-23-10",
@@ -722,7 +731,8 @@
   "Brentford latest: Carvalho equals PL record with goal vs Coventry",
   "Coventry can't afford defensive errors",
   "Coventry fan 'baffled' by refereeing in defeat to Brentford",
-  "Sutton's predictions v singer-songwriter & Spurs fan Nippa"
+  "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+  "Who is getting relegated from the Premier League?"
  ],
  "stats_done": [
   "2026-12-12",
