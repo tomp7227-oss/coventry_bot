@@ -1,11 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo#5",
-  "https://www.bbc.co.uk/sport/football/articles/ckpqqlqw2glgo#16",
-  "https://www.bbc.co.uk/sounds/play/p0pwhpmk#16",
-  "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro#2",
-  "https://www.bbc.co.uk/sounds/play/p0pwgdry#3",
   "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo#5",
   "https://www.bbc.co.uk/sport/football/articles/cw33ggzyym2mo#0",
   "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o#2",
@@ -599,7 +593,13 @@
   "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo#0",
   "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo#2",
   "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o#3",
-  "https://www.skysports.com/watch/video/13629076/millwall-open-scoring-with-stunner-against-wolves"
+  "https://www.skysports.com/watch/video/13629076/millwall-open-scoring-with-stunner-against-wolves",
+  "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo#3",
+  "https://www.bbc.co.uk/sounds/play/m0035ynj#3",
+  "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo#4",
+  "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
  ],
  "results": [
   560542,
@@ -735,7 +735,6 @@
   "Who is getting relegated from the Premier League?"
  ],
  "stats_done": [
-  "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
@@ -754,7 +753,8 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "stats_last": null,
  "rubric_last": {
@@ -762,7 +762,7 @@
   "form": "2026-12-29",
   "calendar": "2026-12-26",
   "table": "2026-12-24",
-  "opponent": "2026-12-27",
+  "opponent": "2027-01-01",
   "fact": "2026-12-25"
  },
  "names": {
@@ -812,6 +812,6 @@
   "2027-01-01"
  ],
  "rubric_key": {
-  "opponent": 560713
+  "opponent": 560727
  }
 }
