@@ -1,14 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o#9",
-  "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
-  "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro#1",
-  "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o#1",
-  "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o#1",
-  "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do#1",
-  "https://www.bbc.co.uk/sport/football/articles/c3j448758708o#1",
-  "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo#1",
-  "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo#2",
   "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo#4",
   "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o#4",
   "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro#4",
@@ -599,7 +590,16 @@
   "https://www.skysports.com/football/wrexham-vs-bolton-wanderers/report/560797",
   "https://www.skysports.com/football/derby-county-vs-blackburn-rovers/report/560789",
   "https://www.skysports.com/football/watford-vs-queens-park-rangers/report/560795",
-  "https://www.skysports.com/football/birmingham-city-vs-portsmouth/report/560786"
+  "https://www.skysports.com/football/birmingham-city-vs-portsmouth/report/560786",
+  "https://www.bbc.co.uk/sport/football/articles/cqx2wzmpey9no#0",
+  "https://www.bbc.co.uk/sport/football/videos/cmvg211v157ko#0",
+  "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no#0",
+  "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o#2",
+  "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o#4",
+  "https://www.skysports.com/watch/video/13629173/romelle-donovan-doubles-sheffield-utds-lead-with-stunner-over-burnley",
+  "https://www.skysports.com/watch/video/13629169/jordan-ayew-fires-sheffield-utd-into-early-lead-over-burnley",
+  "https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796",
+  "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -638,6 +638,14 @@
    "link": "https://www.bbc.co.uk/sport/football/videos/cwddd2977jnpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "ts": "2027-01-01T13:24:03+00:00",
+   "quote": false
+  },
+  {
+   "title": "Liverpool latest: Van Dijk injury update ahead of Coventry game",
+   "summary": "",
+   "link": "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "ts": "2027-01-01T17:17:00+00:00",
    "quote": false
   }
  ],
@@ -733,7 +741,8 @@
   "Coventry can't afford defensive errors",
   "Coventry fan 'baffled' by refereeing in defeat to Brentford",
   "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-  "Who is getting relegated from the Premier League?"
+  "Who is getting relegated from the Premier League?",
+  "Liverpool latest: Van Dijk injury update ahead of Coventry game"
  ],
  "stats_done": [
   "2026-12-13",
