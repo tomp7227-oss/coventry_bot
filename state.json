@@ -1,18 +1,5 @@
 {
  "news": [
-  "https://www.skysports.com/football/live-blog/11661/13568761/watch-premier-league-goals-and-highlights-free-online-for-every-match-in-2026-27-season",
-  "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o#0",
-  "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o#4",
-  "https://www.bbc.co.uk/sounds/play/p0pwl5np#4",
-  "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o#5",
-  "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo#5",
-  "https://www.skysports.com/football/news/11095/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
-  "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o#0",
-  "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo#2",
-  "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do#3",
-  "https://www.bbc.co.uk/sport/football/articles/cq200gxy4r3jo#3",
-  "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o#4",
   "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o#4",
   "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do#5",
   "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo#5",
@@ -599,7 +586,20 @@
   "https://www.skysports.com/football/brentford-vs-crystal-palace/report/559626",
   "https://www.skysports.com/football/sunderland-vs-hull-city/report/559633",
   "https://www.skysports.com/football/nottingham-forest-vs-fulham/report/559632",
-  "https://www.skysports.com/watch/video/13629427/sunderland-0-1-hull-premier-league-highlights"
+  "https://www.skysports.com/watch/video/13629427/sunderland-0-1-hull-premier-league-highlights",
+  "https://www.bbc.co.uk/sport/football/videos/cq200mx28vllo#0",
+  "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o#0",
+  "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo#1",
+  "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o#3",
+  "https://www.bbc.co.uk/news/articles/cq7771gl5p22o#4",
+  "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o#6",
+  "https://www.skysports.com/watch/video/13629453/liverpool-2-1-coventry-city-premier-league-highlights",
+  "https://www.skysports.com/watch/video/13629444/arsenal-2-0-ipswich-town-premier-league-highlights",
+  "https://www.skysports.com/watch/video/13629464/brentford-4-4-crystal-palace-premier-league-highlights",
+  "https://www.skysports.com/watch/video/13629442/nottingham-forest-1-0-fulham-premier-league-highlights",
+  "https://www.skysports.com/watch/video/13629463/brighton-4-2-manchester-united-what-did-we-learn-from-another-disappointing-display-by-mauricio-pochettinos-side",
+  "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
  ],
  "results": [
   560542,
@@ -639,6 +639,30 @@
    "link": "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630",
    "source": "Sky Sports",
    "ts": "2027-01-02T17:00:00+00:00",
+   "quote": false
+  },
+  {
+   "title": "Lampard proud of Coventry despite Liverpool defeat",
+   "summary": "Frank Lampard feels his side did \"brilliantly\" to stifle Liverpool going forward and were a \"consistent threat\" on the counter attack, despite Coventry City suffering a late 2-1 defeat at Anfield in the Premier League.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq200mx28vllo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2027-01-02T17:37:50+00:00",
+   "quote": false
+  },
+  {
+   "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+   "summary": "Liverpool manager Andoni Iraola praises the impact of teenager Trey Nyoni, who came off the bench to score in a 2-1 win over Coventry City at Anfield in the Premier League.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "ts": "2027-01-02T17:26:11+00:00",
+   "quote": false
+  },
+  {
+   "title": "Liverpool complete late comeback to secure victory over Coventry",
+   "summary": "Highlights from the Premier League match between Liverpool and Coventry.",
+   "link": "https://www.skysports.com/watch/video/13629453/liverpool-2-1-coventry-city-premier-league-highlights",
+   "source": "Sky Sports",
+   "ts": "2027-01-02T17:24:00+00:00",
    "quote": false
   }
  ],
@@ -736,7 +760,10 @@
   "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
   "Who is getting relegated from the Premier League?",
   "Liverpool latest: Van Dijk injury update ahead of Coventry game",
-  "Liverpool come from behind to beat Coventry"
+  "Liverpool come from behind to beat Coventry",
+  "Lampard proud of Coventry despite Liverpool defeat",
+  "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+  "Liverpool complete late comeback to secure victory over Coventry"
  ],
  "stats_done": [
   "2026-12-14",
