@@ -1,17 +1,5 @@
 {
  "news": [
-  "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo#4",
-  "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o#5",
-  "https://www.bbc.co.uk/sport/football/videos/cme33w93e41eo#0",
-  "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno#0",
-  "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-  "https://www.skysports.com/football/news/11661/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-  "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-  "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "https://www.skysports.com/football/live-blog/11661/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego#0",
-  "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o#5",
-  "https://www.bbc.co.uk/sounds/play/p0pwm908#16",
   "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o#16",
   "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
   "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
@@ -599,7 +587,19 @@
   "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o#6",
   "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o#6",
   "https://www.skysports.com/football/news/11095/13629398/man-utd-defensive-problems-why-mauricio-pochettino-needs-january-reinforcements-after-brighton-defeat",
-  "https://www.skysports.com/football/news/11661/13629398/man-utd-defensive-problems-why-mauricio-pochettino-needs-january-reinforcements-after-brighton-defeat"
+  "https://www.skysports.com/football/news/11661/13629398/man-utd-defensive-problems-why-mauricio-pochettino-needs-january-reinforcements-after-brighton-defeat",
+  "https://www.bbc.co.uk/news/articles/c6d018ygkkmpo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cm4ggey14p0wo#0",
+  "https://www.bbc.co.uk/sport/football/articles/cm877jv43422o#0",
+  "https://www.bbc.co.uk/sport/football/videos/c6y9947n8l03o#1",
+  "https://www.bbc.co.uk/sport/football/articles/cq3dd43gml1yo#2",
+  "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o#3",
+  "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo#4",
+  "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no#4",
+  "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo#4",
+  "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o#6",
+  "https://www.bbc.co.uk/sport/football/articles/cq3dd43gml1yo#15",
+  "https://www.bbc.co.uk/sounds/play/p0px2kh9#15"
  ],
  "results": [
   560542,
@@ -632,42 +632,8 @@
  ],
  "team_id": 1076,
  "init": true,
- "queue": [
-  {
-   "title": "Liverpool come from behind to beat Coventry",
-   "summary": "Liverpool completed a stunning second-half turnaround to beat Coventry City 2-1 at Anfield after falling behind to a goalkeeping howler from Alisson.",
-   "link": "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630",
-   "source": "Sky Sports",
-   "ts": "2027-01-02T17:00:00+00:00",
-   "quote": false
-  },
-  {
-   "title": "Lampard proud of Coventry despite Liverpool defeat",
-   "summary": "Frank Lampard feels his side did \"brilliantly\" to stifle Liverpool going forward and were a \"consistent threat\" on the counter attack, despite Coventry City suffering a late 2-1 defeat at Anfield in the Premier League.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq200mx28vllo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2027-01-02T17:37:50+00:00",
-   "quote": false
-  },
-  {
-   "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
-   "summary": "Liverpool manager Andoni Iraola praises the impact of teenager Trey Nyoni, who came off the bench to score in a 2-1 win over Coventry City at Anfield in the Premier League.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "ts": "2027-01-02T17:26:11+00:00",
-   "quote": false
-  },
-  {
-   "title": "Liverpool complete late comeback to secure victory over Coventry",
-   "summary": "Highlights from the Premier League match between Liverpool and Coventry.",
-   "link": "https://www.skysports.com/watch/video/13629453/liverpool-2-1-coventry-city-premier-league-highlights",
-   "source": "Sky Sports",
-   "ts": "2027-01-02T17:24:00+00:00",
-   "quote": false
-  }
- ],
+ "queue": [],
  "slots_done": [
-  "2026-12-23-20",
   "2026-12-24-10",
   "2026-12-24-20",
   "2026-12-25-10",
@@ -686,7 +652,8 @@
   "2026-12-31-20",
   "2027-01-01-10",
   "2027-01-01-20",
-  "2027-01-02-10"
+  "2027-01-02-10",
+  "2027-01-02-20"
  ],
  "titles": [
   "Who has made Troy's Premier League team of the week?",
